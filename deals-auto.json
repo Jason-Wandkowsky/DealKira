@@ -192,14 +192,6 @@
       "preis": "99,00 €"
     },
     {
-      "vorher": "136,00 €",
-      "rabatt": 41,
-      "seit": "2026-12-05",
-      "id": "arctic-xtender-vg-black-clear-glass",
-      "shop": "notebooksbilliger.de",
-      "preis": "79,99 €"
-    },
-    {
       "vorher": "114,90 €",
       "rabatt": 39,
       "seit": "2026-11-25",
@@ -240,14 +232,6 @@
       "id": "be-quiet-light-wings-lx-140mm-pwm-high-speed",
       "shop": "notebooksbilliger.de",
       "preis": "12,90 €"
-    },
-    {
-      "vorher": "59,99 €",
-      "rabatt": 36,
-      "seit": "2026-12-05",
-      "id": "motorola-moto-buds-2-gray-mist",
-      "shop": "notebooksbilliger.de",
-      "preis": "38,68 €"
     },
     {
       "vorher": "199,99 €",
@@ -1084,15 +1068,6 @@
       "preis": "24,90 €"
     },
     {
-      "vorher": "120,99 €",
-      "rabatt": 20,
-      "seit": "2026-11-23",
-      "vergleich_ab": "2026-11-04",
-      "id": "tastaturen-razer-blackwidow-v4",
-      "shop": "notebooksbilliger.de",
-      "preis": "96,90 €"
-    },
-    {
       "vorher": "249,00 €",
       "rabatt": 20,
       "seit": "2026-11-25",
@@ -1230,6 +1205,14 @@
       "id": "jlab-studio-2-wired-on-ear-black",
       "shop": "notebooksbilliger.de",
       "preis": "19,99 €"
+    },
+    {
+      "vorher": "59,99 €",
+      "rabatt": 20,
+      "seit": "2026-12-05",
+      "id": "motorola-moto-buds-2-gray-mist",
+      "shop": "notebooksbilliger.de",
+      "preis": "47,99 €"
     },
     {
       "vorher": "20,90 €",
@@ -1560,6 +1543,14 @@
       "id": "brother-hl-l2865dw-sw-laser",
       "shop": "notebooksbilliger.de",
       "preis": "169,00 €"
+    },
+    {
+      "vorher": "1449,00 €",
+      "rabatt": 17,
+      "seit": "2026-11-28",
+      "id": "samsung-galaxy-tab-s12-plus-5g-gray",
+      "shop": "notebooksbilliger.de",
+      "preis": "1199,00 €"
     },
     {
       "vorher": "699,00 €",
@@ -3345,6 +3336,14 @@
       "preis": "2104,00 €"
     },
     {
+      "vorher": "649,00 €",
+      "rabatt": 8,
+      "seit": "2026-11-28",
+      "id": "optoma-hz147x-full-hd-laser-beamer-mit-4-000",
+      "shop": "notebooksbilliger.de",
+      "preis": "599,00 €"
+    },
+    {
       "vorher": "1629,00 €",
       "rabatt": 8,
       "seit": "2026-11-27",
@@ -3833,6 +3832,14 @@
       "preis": "1399,00 €"
     },
     {
+      "vorher": "1069,00 €",
+      "rabatt": 7,
+      "seit": "2026-12-05",
+      "id": "hp-probook-4-g1i-14-c7sq6es",
+      "shop": "notebooksbilliger.de",
+      "preis": "999,00 €"
+    },
+    {
       "vorher": "159,99 €",
       "rabatt": 6,
       "seit": "2026-11-19",
@@ -4093,14 +4100,6 @@
       "preis": "15,99 €"
     },
     {
-      "vorher": "34,99 €",
-      "rabatt": 6,
-      "seit": "2026-12-05",
-      "id": "hp-65w-usb-c",
-      "shop": "notebooksbilliger.de",
-      "preis": "32,99 €"
-    },
-    {
       "vorher": "1099,00 €",
       "rabatt": 6,
       "seit": "2026-11-20",
@@ -4223,7 +4222,7 @@
       "seit": "2026-12-05",
       "id": "razer-deathadder-v4-pro",
       "shop": "notebooksbilliger.de",
-      "preis": "132,08 €"
+      "preis": "132,11 €"
     },
     {
       "vorher": "148,95 €",
@@ -4553,15 +4552,6 @@
       "preis": "199,00 €"
     },
     {
-      "vorher": "389,90 €",
-      "rabatt": 5,
-      "seit": "2026-11-26",
-      "vergleich_ab": "2026-10-28",
-      "id": "samsung-s32fm801uu",
-      "shop": "notebooksbilliger.de",
-      "preis": "369,90 €"
-    },
-    {
       "vorher": "80,69 €",
       "rabatt": 5,
       "seit": "2026-12-05",
@@ -4834,7 +4824,7 @@
       "seit": "2026-12-05",
       "id": "asus-prime-a520m-k",
       "shop": "notebooksbilliger.de",
-      "preis": "61,92 €"
+      "preis": "61,90 €"
     },
     {
       "vorher": "111,05 €",
@@ -5448,25 +5438,6 @@
         }
       ]
     },
-    "arctic-xtender-vg-black-clear-glass": {
-      "id": "arctic-xtender-vg-black-clear-glass",
-      "name": "Arctic Xtender VG Black Clear Glass",
-      "brand": "Arctic",
-      "kategorie": "gehaeuse",
-      "image": "https://media2.nbb-cdn.de/images/products/Xtender_VG_Black_Clear_unlit_g01_59d1.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "79,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=46415520584&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "250,00 €",
-          "link": "https://www.ebay.de/itm/327367194954?_skw=Arctic+Xtender+VG+Black+Clear+Glass&hash=item4c389af94a%3Ag%3AgjQAAeSwaeVq0hWh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "fractal-design-epoch-black-tg-rgb": {
       "id": "fractal-design-epoch-black-tg-rgb",
       "name": "Fractal Design Epoch Black TG RGB",
@@ -5562,25 +5533,6 @@
         }
       ]
     },
-    "motorola-moto-buds-2-gray-mist": {
-      "id": "motorola-moto-buds-2-gray-mist",
-      "name": "Motorola moto buds 2 Gray Mist",
-      "brand": "Motorola",
-      "kategorie": "kopfhoerer",
-      "image": "https://media2.nbb-cdn.de/images/products/Motorola-PG38C08170_-01_80cc.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "38,68 €",
-          "link": "https://www.awin1.com/pclick.php?p=44484993837&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "47,28 €",
-          "link": "https://www.ebay.de/itm/307318602283?_skw=Motorola+moto+buds+2+Gray+Mist&hash=item478d9dba2b%3Ag%3AqewAAeSw7TdrEu0G&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "corel-coreldraw-graphics-suite-2026-campus-campus-exklusiv": {
       "id": "corel-coreldraw-graphics-suite-2026-campus-campus-exklusiv",
       "name": "Corel CorelDRAW Graphics Suite 2026 CAMPUS Campus Exklusiv",
@@ -5609,7 +5561,7 @@
         },
         {
           "name": "eBay",
-          "price": "171,99 €",
+          "price": "263,99 €",
           "link": "https://www.ebay.de/itm/840044012502?_skw=Netgear+MS305E+Unmanaged+Switch+5x+2.5G+Ethernet&hash=itemc3968663d6%3Ag%3Av34AAeSwjU9rCBtC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -6369,7 +6321,7 @@
         {
           "name": "eBay",
           "price": "459,15 €",
-          "link": "https://www.ebay.de/itm/318856595849?_skw=aosu+SolarCam+T2+Ultra&hash=item4a3d558989%3Ag%3AJb4AAeSwLB5qo%7Ekg&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nQxloFMLxGKgA1uHpokfoTQTpQZzNE3u8NzVpldYOrE9mZqrYvt0OCtg38lX5H5vfhY9xXFeEpf8kD6by05g1M5Q4OA3I2YLPJWyZSLnlLM%2BQ4Sb3d2w%2BDcERHlTtE6gciMCcWqVE98gpCz5gWuixBmsOWRyKEWlRX7acRXyJeuZ3SmBZ0%2FNr5Ew5SYxBepODC7I7CLOixApXUXF51VM4l1S15ur5nwPSFUVDJbsJ3teXgMsCHZvM2EsUWcxvCd92mnC56j0e9y59I1ieMqJfmt0%2FkA93%2ByN1KFmFrf%2B%2B%2BShSfqOssvmupiqRh38wPGt8%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/318856595849?_skw=aosu+SolarCam+T2+Ultra&hash=item4a3d558989%3Ag%3AJb4AAeSwLB5qo%7Ekg&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nQxloFMLxGKgA1uHpokfoTQTpQZzNE3u8NzVpldYOrE9mZqrYvt0OCtg38lX5H5vfhY9xXFeEpf8kD6by05g1M5Q4OA3I2YLPJWyZSLnlLM%2BQ4Sb3d2w%2BDcERHlTtE6geOCbCalLuRizV%2FtfUYUVgpKdeT6zuq0YwUyqeVPhp2LD14lkdrhkrVFA4IFFwZiMKJM0Tt%2BUAGRnpKLJNAWs9vcO4S37rnl3iMgsfTfVZZeH%2Fpi6uK33SkYR9Kv%2Bxz0NkAYHbcYlxJpN%2BW2GrK0r%2BIbAi3Cef%2FcsIp03mM29PlL1oOdBy%2BLokUbnLt9Uj3WRk%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -7309,25 +7261,6 @@
         }
       ]
     },
-    "tastaturen-razer-blackwidow-v4": {
-      "id": "tastaturen-razer-blackwidow-v4",
-      "name": "Razer BlackWidow V4",
-      "brand": "Razer",
-      "kategorie": "tastaturen",
-      "image": "https://media2.nbb-cdn.de/images/products/BlackWidowV42023Render01_8aba.png?size=400",
-      "shops": [
-        {
-          "name": "eBay",
-          "price": "84,99 €",
-          "link": "https://www.ebay.de/itm/177054560252?_skw=Razer+BlackWidow+V4&hash=item2939462ffc%3Ag%3ARPsAAOSwq9loD9k9&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
-        {
-          "name": "notebooksbilliger.de",
-          "price": "96,90 €",
-          "link": "https://www.awin1.com/pclick.php?p=36102853370&a=3110253&m=11348"
-        }
-      ]
-    },
     "lenovo-nvidia-rtx-a400-4gb-gddr6": {
       "id": "lenovo-nvidia-rtx-a400-4gb-gddr6",
       "name": "Lenovo NVIDIA RTX A400 4GB GDDR6",
@@ -7609,6 +7542,25 @@
           "name": "notebooksbilliger.de",
           "price": "19,99 €",
           "link": "https://www.awin1.com/pclick.php?p=43097922465&a=3110253&m=11348"
+        }
+      ]
+    },
+    "motorola-moto-buds-2-gray-mist": {
+      "id": "motorola-moto-buds-2-gray-mist",
+      "name": "Motorola moto buds 2 Gray Mist",
+      "brand": "Motorola",
+      "kategorie": "kopfhoerer",
+      "image": "https://media2.nbb-cdn.de/images/products/Motorola-PG38C08170_-01_80cc.png?size=400",
+      "shops": [
+        {
+          "name": "eBay",
+          "price": "47,28 €",
+          "link": "https://www.ebay.de/itm/307318602283?_skw=Motorola+moto+buds+2+Gray+Mist&hash=item478d9dba2b%3Ag%3AqewAAeSw7TdrEu0G&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
+          "name": "notebooksbilliger.de",
+          "price": "47,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=44484993837&a=3110253&m=11348"
         }
       ]
     },
@@ -8251,7 +8203,7 @@
         },
         {
           "name": "eBay",
-          "price": "2109,85 €",
+          "price": "2102,85 €",
           "link": "https://www.ebay.de/itm/198799285978?_skw=Palit+Pandora&hash=item2e495c5eda%3Ag%3AsEYAAeSwj%7EZq-r%7E9&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -8395,11 +8347,6 @@
           "name": "notebooksbilliger.de",
           "price": "58,99 €",
           "link": "https://www.awin1.com/pclick.php?p=44484993844&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "127,00 €",
-          "link": "https://www.ebay.de/itm/900080043763?_skw=Motorola+moto+buds+2+plus+Bright+White&hash=itemd190f386f3%3Ag%3ACCgAAeSwAGdq8wS%7E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8674,6 +8621,11 @@
           "name": "notebooksbilliger.de",
           "price": "289,00 €",
           "link": "https://www.awin1.com/pclick.php?p=44878303189&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "315,99 €",
+          "link": "https://www.ebay.de/itm/880037837350?_skw=MOZA+R3+Bundle+f%C3%BCr+XBOX+%26+PC+lizensiertes&hash=itemcce657ba26%3Ag%3AFBsAAeSwJxVrDtyj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8919,7 +8871,7 @@
         {
           "name": "eBay",
           "price": "991,99 €",
-          "link": "https://www.ebay.de/itm/840045109387?_skw=MSI+PRO+MAX+27P+Z+8MG-016DE+All-in-One+PC&hash=itemc39697208b%3Ag%3AvyIAAeSw80xrBywj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/840045109387?_skw=MSI+PRO+MAX+27P+Z+8MG-016DE+All-in-One+PC&hash=itemc39697208b%3Ag%3AN9oAAeSw375rElOk&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -9542,14 +9494,14 @@
       "image": "https://media2.nbb-cdn.de/images/products/Mova-V70-Ultra-Complete-White-Hero_1241.jpeg?size=400",
       "shops": [
         {
+          "name": "eBay",
+          "price": "641,00 €",
+          "link": "https://www.ebay.de/itm/147715301385?_skw=Mova+V70+Ultra+Complete+Wei%C3%9F&hash=item226484a009%3Ag%3AmA4AAeSwd4prDkUJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
           "name": "notebooksbilliger.de",
           "price": "699,00 €",
           "link": "https://www.awin1.com/pclick.php?p=44730971985&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "699,00 €",
-          "link": "https://www.ebay.de/itm/257502823818?_skw=Mova+V70+Ultra+Complete+Wei%C3%9F&hash=item3bf45d458a%3Ag%3Al3YAAeSwDQxrANfX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -9959,8 +9911,8 @@
         },
         {
           "name": "eBay",
-          "price": "76,99 €",
-          "link": "https://www.ebay.de/itm/960149813930?_skw=MSI+MPG+Gungnir+110R&hash=itemdf8d637aaa%3Ag%3A-3QAAeSwb3tq6hWF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lfPazEeRS%2Bx0vFnrq3o2E3KE%2BsGm4h%2BVSbzDMhV9QYiUS5AKs309HU1VrLnsNDbd%2FwUhfA1ByVqefe%2BcTh2k6nZRtmZBjZzb2tsFdiIAUyMGnEUUUe2eKFjF6VwCm13fWo8yWol2oCqmKaNo0iWbZl7FK8p%2B6zpFYTT7hr7j%2BdZ6fe2SSUY3riLDkjgLR00dxtHCC1h62pQ0mpSy5nB12moZsEhgFkIg1ddOcUVcH11BV3V0K9bzcJlZIFG3%2FG1Zak2vJKAV%2FgJuG4byvDc6RmDFvILs3Y91VMlLzfYRahnw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "107,99 €",
+          "link": "https://www.ebay.de/itm/960149813930?_skw=MSI+MPG+Gungnir+110R&hash=itemdf8d637aaa%3Ag%3A-3QAAeSwb3tq6hWF&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lfPazEeRS%2Bx0vFnrq3o2E3KE%2BsGm4h%2BVSbzDMhV9QYiUS5AKs309HU1VrLnsNDbd%2FwUhfA1ByVqefe%2BcTh2k6nZRtmZBjZzb2tsFdiIAUyMGnEUUUe2eKFjF6VwCm13fWEjE4GxKOaq4lyrBKblFu%2Bl8x2tHsfWufM2Ik2zLJ8Br5jziS3eq5sJnqQVGST0UY%2B%2FoIwPKvXIv3fzmx3t%2BHmnQDpvPViDBTwdXcA1tV%2F7%2BPG%2BuuPPen3tCVaewpHnmolrqbbH59HjFT64uMNDVntFuA3RlZt7KqWYzQnTPNfxA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -10622,7 +10574,7 @@
         {
           "name": "eBay",
           "price": "1438,99 €",
-          "link": "https://www.ebay.de/itm/900110955202?_skw=Narwal+Freo+20&hash=itemd192cb32c2%3Ag%3AgWYAAeSwnnxrAjqK&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lT%2FfjIB9mskpB%2FfK64GfBwYMn3YoQxRJZsZiUWg4SeQ%2F3mFGU45%2BDKuPUF6Dmpg4EXHV2AS%2FWMgca67XsLLAVcKjnuNKkPtmXgX0f2%2FeNwBIl1GjK%2Bx3eSZCcpYD5nVHw0yZYRgmTtuWI6DbUjCI31bXrs0DPtvGUu6t0866J%2FnPdRwpRtXglJYBMn9qzmEHGTtWqEW2N5lpHTHOB%2FQEbwbM4yIXAEhsGEk5AefKK6lm7bCSKZgN0QjUtaUDYDd2BlEo9OpzWxLHOVRLqmef0r29uSoDsXJnOMjjOeL5Ckkg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/900110955202?_skw=Narwal+Freo+20&hash=itemd192cb32c2%3Ag%3AgWYAAeSwnnxrAjqK&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lT%2FfjIB9mskpB%2FfK64GfBwYMn3YoQxRJZsZiUWg4SeQ%2F3mFGU45%2BDKuPUF6Dmpg4EXHV2AS%2FWMgca67XsLLAVcKjnuNKkPtmXgX0f2%2FeNwBIl1GjK%2Bx3eSZCcpYD5nVHztvBZZ32IRqNhsIvirA9sue5WjISlr6SRkeuMc2QM2UJxexXexFCXgevj0x9RnIzsIT%2F8MsOsnJ8OxDMvurxm0Lp%2BeCaZVTkFDCliwRJP6aH5bx1PG9lzK%2ByFBdBCexvs2XzLYFApVL%2BiypSEuvmqXa7zRAMHq9fHICg%2BRqvlkBA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11332,7 +11284,7 @@
         {
           "name": "eBay",
           "price": "391,99 €",
-          "link": "https://www.ebay.de/itm/880038017218?_skw=MSI+Cubi+5+1MA-673XAT+Intel+Core+3+100U&hash=itemcce65a78c2%3Ag%3AQyUAAeSwPARrBvVD&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/880038017218?_skw=MSI+Cubi+5+1MA-673XAT+Intel+Core+3+100U&hash=itemcce65a78c2%3Ag%3AAaUAAeSwZc5rEkcJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11458,8 +11410,8 @@
         },
         {
           "name": "eBay",
-          "price": "2136,99 €",
-          "link": "https://www.ebay.de/itm/880037793447?_skw=MSI+Prestige+16+Flip+AI%2B+C3MTG-063&hash=itemcce6570ea7%3Ag%3Au2EAAeSwimJrBufj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "1972,99 €",
+          "link": "https://www.ebay.de/itm/880037793447?_skw=MSI+Prestige+16+Flip+AI%2B+C3MTG-063&hash=itemcce6570ea7%3Ag%3AxD0AAeSwXg1rEmKo&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11777,7 +11729,7 @@
         {
           "name": "eBay",
           "price": "173,08 €",
-          "link": "https://www.ebay.de/itm/198485810778?_skw=Netgear+GS110TP+10-Port+Smart+Managed+Switch+%5B8x+Gigabit-LAN&hash=item2e36ad1e5a%3Ag%3Af-IAAeSwD-lqVlh2&amdata=enc%3AAQALAAABIOf5zIIojhOf%2BkQK%2Bxzjn7nEytAJztlFUcbnFY%2Bc8jQqgfLq175g2JSNVlaqRK1qBIMp3TEec%2BYrgywC%2FocXtGSq%2B3C8URLZoQwkiqKuK4mmSEC12s06GhTpjNanPMz4NK4vr9o4MSSB4hdIoxcZrBs1enMsUE0LT5zyVbeskb%2BISrtw%2Fgm1E8I6%2Bz8lg5sEw2vCm7qZWAWDZ5n6JQosrAVIf%2F7e7ZD1ivWH3%2Bt9sZY8ILRZILR6wYjL8nwXuqb%2Fe2rDttRJ2VindyrJ5Zb51GbPD%2FV2JWpNyaNrVtE7qttDxV2zARtcuVrTtYFTPjz5I5D4%2Fi10gMM%2FEbw9us6ppmCf2iM4XGOdLlTgiXDxDZA%2BoItdT8UB6j0xkR%2FGjE82Mg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/198485810778?_skw=Netgear+GS110TP+10-Port+Smart+Managed+Switch+%5B8x+Gigabit-LAN&hash=item2e36ad1e5a%3Ag%3Af-IAAeSwD-lqVlh2&amdata=enc%3AAQALAAABIOf5zIIojhOf%2BkQK%2Bxzjn7nEytAJztlFUcbnFY%2Bc8jQqgfLq175g2JSNVlaqRK1qBIMp3TEec%2BYrgywC%2FocXtGSq%2B3C8URLZoQwkiqKuK4mmSEC12s06GhTpjNanPMz4NK4vr9o4MSSB4hdIoxcZrBsQl85MVOwikewCfRwzNr9HAwMjXPVXdIbEIuKqrVJITSMXoxtCz1A9ErDj%2FX9wIaeSOnSNFb0znQOF99S50YY8H8DSFd46KQAapEVd77nei%2Ba5vuJcjC1IJsbk1af9T48GXA5oCqc6voLxoALg%2BRJZKYukm5%2B7RrDvAEtWyAdxtq1YZovvU4WMCi0PpRiUaoOmFHXHSt%2FnuRf7klxS4bU5mZ2IS5OrEObxuZkqMo8QKw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11871,6 +11823,20 @@
         }
       ]
     },
+    "optoma-hz147x-full-hd-laser-beamer-mit-4-000": {
+      "id": "optoma-hz147x-full-hd-laser-beamer-mit-4-000",
+      "name": "Optoma HZ147X Full HD Laser Beamer mit 4.000",
+      "brand": "Optoma",
+      "kategorie": "projektoren",
+      "image": "https://media2.nbb-cdn.de/images/products/Optoma-E3P7PK1E123-01.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "599,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=45516591563&a=3110253&m=11348"
+        }
+      ]
+    },
     "laptops-apple-macbook-air-13-m4": {
       "id": "laptops-apple-macbook-air-13-m4",
       "name": "Apple MacBook Air 13 M4",
@@ -11881,7 +11847,7 @@
         {
           "name": "eBay",
           "price": "957,69 €",
-          "link": "https://www.ebay.de/itm/136744159023?_skw=Apple+MacBook+Air+13+M4&hash=item1fd696472f%3Ag%3AOmoAAeSwuEJpFw8k&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7keUPB5w%2Fc93iYAgG2eqDBJ5MdcNcr9W3%2FGXyRatm05Z%2FNKMoYhtQ2v49HnkQOGDBnl1rn5XBV6dofwaC0cd8x%2BX4p0VeWdO%2FpzLZva%2FeLZ4kh6qfXiF%2FbrBCxhblZYB%2FwnlcZIyW4PqmgJrklsgaO%2BwxFLp6T3S6L0i0Pvq4uhtCBJfEQg35szn168z1Y8sGJUfBLIgFm4YrMTp8Iffx%2B3A3SJIrJoghFDPSvpiPWJgXnGSPFYePZu6zKa8KDM1YL4adi17PCakDDfbSPtz32bXLRzpwGe5gKo%2F58RP3ndaHj3FuCdKj1sAOeOvkroQbw%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/136744159023?_skw=Apple+MacBook+Air+13+M4&hash=item1fd696472f%3Ag%3AOmoAAeSwuEJpFw8k&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7keUPB5w%2Fc93iYAgG2eqDBJ5MdcNcr9W3%2FGXyRatm05Z%2FNKMoYhtQ2v49HnkQOGDBnl1rn5XBV6dofwaC0cd8x%2BX4p0VeWdO%2FpzLZva%2FeLZ4kh6qfXiF%2FbrBCxhblZYB%2FxlPqIuqTlFLrHggrdOefxjIp3vSNBku1V%2BATjXdzvJg4tbNCz5qzzKFJ%2BCtO9nQxorjDi481XXcyrlm8eh9rlaWJ4OEzNsoN5PMHp499f5Rl6YoIRC27n992HB4AywAjgvKpy0LhU%2B9Eqm%2BUTKS%2FBxLjW81Lm2%2F8MH2AsDEC8oxfsIwDyFhGvozFisudb0OLo%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -12131,7 +12097,7 @@
         },
         {
           "name": "eBay",
-          "price": "947,99 €",
+          "price": "881,99 €",
           "link": "https://www.ebay.de/itm/840046749147?_skw=MSI+PRO+DP180+AI+8HG-1605XAT+Intel+Core+Ultra&hash=itemc396b025db%3Ag%3A1SEAAeSwln9rBy4Q&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -12150,8 +12116,8 @@
         },
         {
           "name": "eBay",
-          "price": "426,99 €",
-          "link": "https://www.ebay.de/itm/287659904940?_skw=MOZA+R12+V2+Lenkradbasis&hash=item42f9ddcfac%3Ag%3Aci8AAeSw045q1prJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "414,99 €",
+          "link": "https://www.ebay.de/itm/206642980030?_skw=MOZA+R12+V2+Lenkradbasis&hash=item301ce1a4be%3Ag%3AlkcAAeSwmnNrDQ07&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -12794,8 +12760,8 @@
         },
         {
           "name": "eBay",
-          "price": "336,99 €",
-          "link": "https://www.ebay.de/itm/840044639580?_skw=MSI+Barebone+Cubi+5+1M-438BEU-B5120UXX+Intel+Core+5&hash=itemc3968ff55c%3Ag%3Acp4AAeSwpj9rBy36&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "314,99 €",
+          "link": "https://www.ebay.de/itm/840044639580?_skw=MSI+Barebone+Cubi+5+1M-438BEU-B5120UXX+Intel+Core+5&hash=itemc3968ff55c%3Ag%3ACAoAAeSwauVrEkZp&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -12891,6 +12857,20 @@
           "name": "eBay",
           "price": "1649,00 €",
           "link": "https://www.ebay.de/itm/286731264340?_skw=Gigabyte+GAMING+A16+CWHI3DEC94SH&hash=item42c283e154%3Ag%3A1XAAAeSwA4RogAkM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "hp-probook-4-g1i-14-c7sq6es": {
+      "id": "hp-probook-4-g1i-14-c7sq6es",
+      "name": "HP ProBook 4 G1i 14 C7SQ6ES",
+      "brand": "HP",
+      "kategorie": "laptops",
+      "image": "https://media2.nbb-cdn.de/images/products/01_25C2_ProBook_4_G1i_Rainbowcake14_W11Pro_Front_dcfc.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "999,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=42793058877&a=3110253&m=11348"
         }
       ]
     },
@@ -13230,8 +13210,8 @@
         },
         {
           "name": "eBay",
-          "price": "1972,99 €",
-          "link": "https://www.ebay.de/itm/206644818292?_skw=MSI+MAG+Infinite+Z+8B+9NVMR5-052AT+AMD+Ryzen&hash=item301cfdb174%3Ag%3AmFQAAeSwDB5rBr6H&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "1863,99 €",
+          "link": "https://www.ebay.de/itm/206644818292?_skw=MSI+MAG+Infinite+Z+8B+9NVMR5-052AT+AMD+Ryzen&hash=item301cfdb174%3Ag%3AxOQAAeSwyblrEt5s&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -13263,8 +13243,8 @@
         },
         {
           "name": "eBay",
-          "price": "326,99 €",
-          "link": "https://www.ebay.de/itm/257807595452?_skw=MOZA+R9+V3+Lenkradbasis&hash=item3c0687b7bc%3Ag%3Ai2wAAeSwn65q1prJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "325,99 €",
+          "link": "https://www.ebay.de/itm/880037437544?_skw=MOZA+R9+V3+Lenkradbasis&hash=itemcce651a068%3Ag%3AAm8AAeSwhpdrEjhy&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -13358,7 +13338,7 @@
         },
         {
           "name": "eBay",
-          "price": "124,04 €",
+          "price": "124,37 €",
           "link": "https://www.ebay.de/itm/206290224223?_skw=MSI+GeForce+GT+1030+2GHD4+LP+OC&hash=item3007db045f%3Ag%3AgwkAAeSw45VrBbl1&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -13436,25 +13416,6 @@
           "name": "notebooksbilliger.de",
           "price": "15,99 €",
           "link": "https://www.awin1.com/pclick.php?p=40151749177&a=3110253&m=11348"
-        }
-      ]
-    },
-    "hp-65w-usb-c": {
-      "id": "hp-65w-usb-c",
-      "name": "HP 65W USB-C",
-      "brand": "HP",
-      "kategorie": "laptop-netzteile",
-      "image": "https://media2.nbb-cdn.de/images/products/500/c08347753_ff25_500.png?size=400",
-      "shops": [
-        {
-          "name": "eBay",
-          "price": "12,85 €",
-          "link": "https://www.ebay.de/itm/147633682878?_skw=HP+65W+USB-C&hash=item225fa739be%3Ag%3AwJ4AAeSwevFqzeGS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
-        {
-          "name": "notebooksbilliger.de",
-          "price": "32,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=40343154200&a=3110253&m=11348"
         }
       ]
     },
@@ -13565,8 +13526,8 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "484,99 €",
-          "link": "https://www.ebay.de/itm/127131014958?_skw=Microsoft+Surface+Pro&hash=item1d9999572e%3Ag%3AcKsAAOSw%7EdNoMLfv&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mfb4fHqeLVBvc5STj5ewkl1SCIiD6QLwHrRTemB7VupSQ5BFuA89x2iVs8NwLOi0tTMVRnnCsN--68MLgXYN7P4qxAhgYYUaXItCvVX%2FYFONZ%2B%2FbRAl7GPvW%2F13Abz45%2F1gJguTRST5167RkGCnRifJUYhFreTJpTYILbhb6FesyfP6iO5deVtw95csUGZfEt%2FGeZ7MRh7pQO6BUR%2FnvQGTG1mbZgNCBaTlaLrSe1Ctup%2BBN1toFTZ4v7yTUOu2%2FORdOB8OBp2RWM%2BF1d3VRGMG3LpGOqkphGxxvnUKR8lKA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "949,99 €",
+          "link": "https://www.ebay.de/itm/267848386817?_skw=Microsoft+Surface+Pro&hash=item3e5d020901%3Ag%3AB1QAAeSwdYhq%7E07b&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -13590,7 +13551,7 @@
         {
           "name": "eBay",
           "price": "1645,99 €",
-          "link": "https://www.ebay.de/itm/840044602965?_skw=MSI+Katana+15+HX+B14WGK-1028&hash=itemc3968f6655%3Ag%3Aul4AAeSw1rBrBuaA&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/840044602965?_skw=MSI+Katana+15+HX+B14WGK-1028&hash=itemc3968f6655%3Ag%3Ac7kAAeSw6WRrEpnN&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -13693,7 +13654,7 @@
         },
         {
           "name": "notebooksbilliger.de",
-          "price": "132,08 €",
+          "price": "132,11 €",
           "link": "https://www.awin1.com/pclick.php?p=41812006986&a=3110253&m=11348"
         }
       ]
@@ -13731,7 +13692,7 @@
         },
         {
           "name": "eBay",
-          "price": "101,99 €",
+          "price": "93,99 €",
           "link": "https://www.ebay.de/itm/840044977559?_skw=MSI+B550M-P&hash=itemc396951d97%3Ag%3ArxgAAeSwvFJqkECZ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -14355,25 +14316,6 @@
         }
       ]
     },
-    "samsung-s32fm801uu": {
-      "id": "samsung-s32fm801uu",
-      "name": "Samsung S32FM801UU",
-      "brand": "Samsung",
-      "kategorie": "bildschirme",
-      "image": "https://media2.nbb-cdn.de/images/products/de-smart-m8-32m80f-ls32fm801uuxen-546908992_942c.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "369,90 €",
-          "link": "https://www.awin1.com/pclick.php?p=44698117112&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "403,77 €",
-          "link": "https://www.ebay.de/itm/136172199427?_skw=Samsung+S32FM801UU&hash=item1fb47ede03%3Ag%3ACCIAAeSwpF9q9R%7E7&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "deepcool-assassin-4s-wh": {
       "id": "deepcool-assassin-4s-wh",
       "name": "DeepCool ASSASSIN 4S WH",
@@ -14487,7 +14429,7 @@
         },
         {
           "name": "eBay",
-          "price": "2409,99 €",
+          "price": "2300,99 €",
           "link": "https://www.ebay.de/itm/206644818280?_skw=MSI+MAG+Infinite+Z+8B+9NVPR7-051AT+AMD+Ryzen&hash=item301cfdb168%3Ag%3AoboAAeSwfGZrBr6E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -14916,7 +14858,7 @@
       "shops": [
         {
           "name": "notebooksbilliger.de",
-          "price": "61,92 €",
+          "price": "61,90 €",
           "link": "https://www.awin1.com/pclick.php?p=35582882792&a=3110253&m=11348"
         },
         {
@@ -14978,8 +14920,8 @@
         },
         {
           "name": "eBay",
-          "price": "261,00 €",
-          "link": "https://www.ebay.de/itm/168299043835?_skw=MSI+MAG+X870E+GAMING+MAX+WIFI&hash=item272f679bfb%3Ag%3AoWkAAeSwhP1qenck&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "252,29 €",
+          "link": "https://www.ebay.de/itm/407061607589?_skw=MSI+MAG+X870E+GAMING+MAX+WIFI&hash=item5ec6c334a5%3Ag%3AQeEAAeSwDH5rEqk7&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -15256,7 +15198,7 @@
         },
         {
           "name": "eBay",
-          "price": "111,15 €",
+          "price": "111,81 €",
           "link": "https://www.ebay.de/itm/157707475319?_skw=MSI+MAG+CORELIQUID+I240&hash=item24b8191977%3Ag%3AUg0AAeSwiuJqekZr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -15294,8 +15236,8 @@
         },
         {
           "name": "eBay",
-          "price": "246,99 €",
-          "link": "https://www.ebay.de/itm/880037786383?_skw=MSI+Barebone+Cubi+5+1M-440BEU-B3100UXX+Intel+Core+3&hash=itemcce656f30f%3Ag%3A1%7EsAAeSwP3prBy4K&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "235,99 €",
+          "link": "https://www.ebay.de/itm/880037786383?_skw=MSI+Barebone+Cubi+5+1M-440BEU-B3100UXX+Intel+Core+3&hash=itemcce656f30f%3Ag%3A8PAAAeSwjqprEka7&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
