@@ -123,14 +123,6 @@
       "preis": "15,00 €"
     },
     {
-      "vorher": "19,99 €",
-      "rabatt": 50,
-      "seit": "2026-12-17",
-      "id": "hyperx-alloy-rise-top-plate",
-      "shop": "notebooksbilliger.de",
-      "preis": "9,99 €"
-    },
-    {
       "vorher": "13,99 €",
       "rabatt": 50,
       "seit": "2026-12-11",
@@ -726,6 +718,14 @@
       "preis": "30,99 €"
     },
     {
+      "vorher": "249,00 €",
+      "rabatt": 28,
+      "seit": "2026-12-18",
+      "id": "adobe-acrobat-pro",
+      "shop": "notebooksbilliger.de",
+      "preis": "179,00 €"
+    },
+    {
       "vorher": "139,66 €",
       "rabatt": 28,
       "seit": "2026-12-17",
@@ -947,14 +947,6 @@
       "preis": "92,35 €"
     },
     {
-      "vorher": "99,90 €",
-      "rabatt": 23,
-      "seit": "2026-12-16",
-      "id": "logitech-eingabestift-crayon-for-education",
-      "shop": "notebooksbilliger.de",
-      "preis": "77,00 €"
-    },
-    {
       "vorher": "82,99 €",
       "rabatt": 23,
       "seit": "2026-12-11",
@@ -1156,6 +1148,14 @@
       "id": "cooler-master-mf120-lite-argb",
       "shop": "notebooksbilliger.de",
       "preis": "12,90 €"
+    },
+    {
+      "vorher": "468,68 €",
+      "rabatt": 21,
+      "seit": "2026-12-18",
+      "id": "asus-proart-x870e-creator-wifi",
+      "shop": "notebooksbilliger.de",
+      "preis": "369,00 €"
     },
     {
       "vorher": "240,19 €",
@@ -1494,14 +1494,6 @@
       "preis": "21,99 €"
     },
     {
-      "vorher": "514,29 €",
-      "rabatt": 19,
-      "seit": "2026-12-17",
-      "id": "samsung-galaxy-watch9-lte-sm-l355-44-mm",
-      "shop": "notebooksbilliger.de",
-      "preis": "418,70 €"
-    },
-    {
       "vorher": "29,89 €",
       "rabatt": 19,
       "seit": "2026-12-08",
@@ -1525,6 +1517,14 @@
       "id": "deepcool-ls520s-zero-dark",
       "shop": "notebooksbilliger.de",
       "preis": "76,34 €"
+    },
+    {
+      "vorher": "35,99 €",
+      "rabatt": 19,
+      "seit": "2026-12-18",
+      "id": "hp-410-slim-schwarz-bluetooth",
+      "shop": "notebooksbilliger.de",
+      "preis": "28,99 €"
     },
     {
       "vorher": "3,90 €",
@@ -1600,14 +1600,6 @@
       "preis": "1399,00 €"
     },
     {
-      "vorher": "1539,00 €",
-      "rabatt": 18,
-      "seit": "2026-11-28",
-      "id": "samsung-galaxy-tab-s12-ultra-wi-fi-gray",
-      "shop": "notebooksbilliger.de",
-      "preis": "1259,00 €"
-    },
-    {
       "vorher": "11,99 €",
       "rabatt": 17,
       "seit": "2026-12-15",
@@ -1642,12 +1634,28 @@
       "preis": "172,99 €"
     },
     {
+      "vorher": "147,58 €",
+      "rabatt": 17,
+      "seit": "2026-12-18",
+      "id": "fractal-design-define-one-light-tg",
+      "shop": "notebooksbilliger.de",
+      "preis": "122,99 €"
+    },
+    {
       "vorher": "88,80 €",
       "rabatt": 17,
       "seit": "2026-12-11",
       "id": "fractal-design-pop-2-vision-black",
       "shop": "notebooksbilliger.de",
       "preis": "73,28 €"
+    },
+    {
+      "vorher": "204,21 €",
+      "rabatt": 17,
+      "seit": "2026-12-18",
+      "id": "fractal-design-summit-ambience-blackout-tg",
+      "shop": "notebooksbilliger.de",
+      "preis": "169,99 €"
     },
     {
       "vorher": "358,95 €",
@@ -1707,6 +1715,14 @@
       "id": "palit-pandora",
       "shop": "notebooksbilliger.de",
       "preis": "999,00 €"
+    },
+    {
+      "vorher": "418,70 €",
+      "rabatt": 17,
+      "seit": "2026-12-18",
+      "id": "samsung-galaxy-watch9-lte-sm-l355-44-mm",
+      "shop": "notebooksbilliger.de",
+      "preis": "346,59 €"
     },
     {
       "vorher": "39,04 €",
@@ -1832,6 +1848,30 @@
       "preis": "199,99 €"
     },
     {
+      "vorher": "168,57 €",
+      "rabatt": 15,
+      "seit": "2026-12-18",
+      "id": "fractal-design-summit-black-solid",
+      "shop": "notebooksbilliger.de",
+      "preis": "143,99 €"
+    },
+    {
+      "vorher": "168,57 €",
+      "rabatt": 15,
+      "seit": "2026-12-18",
+      "id": "fractal-design-summit-black-tg",
+      "shop": "notebooksbilliger.de",
+      "preis": "143,99 €"
+    },
+    {
+      "vorher": "168,57 €",
+      "rabatt": 15,
+      "seit": "2026-12-18",
+      "id": "fractal-design-summit-chalk-white-solid",
+      "shop": "notebooksbilliger.de",
+      "preis": "143,99 €"
+    },
+    {
       "vorher": "60,99 €",
       "rabatt": 15,
       "seit": "2026-11-26",
@@ -1863,14 +1903,6 @@
       "id": "foscam-b4-wlan",
       "shop": "notebooksbilliger.de",
       "preis": "67,15 €"
-    },
-    {
-      "vorher": "269,00 €",
-      "rabatt": 15,
-      "seit": "2026-12-11",
-      "id": "ubiquiti-g5-ptz",
-      "shop": "notebooksbilliger.de",
-      "preis": "228,91 €"
     },
     {
       "vorher": "169,90 €",
@@ -2572,6 +2604,14 @@
       "preis": "1760,00 €"
     },
     {
+      "vorher": "229,90 €",
+      "rabatt": 11,
+      "seit": "2026-12-18",
+      "id": "gigabyte-ud1300gm-pg5",
+      "shop": "notebooksbilliger.de",
+      "preis": "204,35 €"
+    },
+    {
       "vorher": "359,00 €",
       "rabatt": 11,
       "seit": "2026-12-11",
@@ -2628,6 +2668,14 @@
       "id": "icy-box-ib-hub1700-c3-type-c-zu-7-port-usb",
       "shop": "notebooksbilliger.de",
       "preis": "32,99 €"
+    },
+    {
+      "vorher": "36,99 €",
+      "rabatt": 11,
+      "seit": "2026-12-18",
+      "id": "samsung-schnellladeadapter-duo-50-watt-ep-t5020x",
+      "shop": "notebooksbilliger.de",
+      "preis": "32,87 €"
     },
     {
       "vorher": "55,90 €",
@@ -2711,14 +2759,6 @@
       "preis": "89,90 €"
     },
     {
-      "vorher": "87,90 €",
-      "rabatt": 10,
-      "seit": "2026-12-17",
-      "id": "fractal-design-epoch-xl-black-tg",
-      "shop": "notebooksbilliger.de",
-      "preis": "79,30 €"
-    },
-    {
       "vorher": "209,99 €",
       "rabatt": 10,
       "seit": "2026-12-11",
@@ -2798,6 +2838,14 @@
       "id": "msi-mpg-z890i-edge-ti-wifi",
       "shop": "notebooksbilliger.de",
       "preis": "329,00 €"
+    },
+    {
+      "vorher": "89,26 €",
+      "rabatt": 10,
+      "seit": "2026-12-18",
+      "id": "thermaltake-toughpower-gx3-se-850w",
+      "shop": "notebooksbilliger.de",
+      "preis": "79,90 €"
     },
     {
       "vorher": "476,87 €",
@@ -2883,14 +2931,6 @@
       "preis": "44,99 €"
     },
     {
-      "vorher": "29,99 €",
-      "rabatt": 10,
-      "seit": "2026-12-17",
-      "id": "quicksteuer-deluxe-2027",
-      "shop": "notebooksbilliger.de",
-      "preis": "26,99 €"
-    },
-    {
       "vorher": "9,99 €",
       "rabatt": 10,
       "seit": "2026-12-10",
@@ -2950,6 +2990,14 @@
       "id": "speedlink-rait-nx-rgb-gamepad-fuer-pc-android-switch-oled-li",
       "shop": "notebooksbilliger.de",
       "preis": "35,94 €"
+    },
+    {
+      "vorher": "739,00 €",
+      "rabatt": 9,
+      "seit": "2026-12-18",
+      "id": "asus-proart-pa27ucge",
+      "shop": "notebooksbilliger.de",
+      "preis": "669,99 €"
     },
     {
       "vorher": "869,90 €",
@@ -3188,6 +3236,14 @@
       "preis": "85,51 €"
     },
     {
+      "vorher": "729,00 €",
+      "rabatt": 8,
+      "seit": "2026-12-18",
+      "id": "asus-rog-strix-xg27uqdms",
+      "shop": "notebooksbilliger.de",
+      "preis": "669,99 €"
+    },
+    {
       "vorher": "151,83 €",
       "rabatt": 8,
       "seit": "2026-12-06",
@@ -3202,15 +3258,6 @@
       "id": "samsung-odyssey-g80sh-ls32hg800suxen",
       "shop": "notebooksbilliger.de",
       "preis": "878,08 €"
-    },
-    {
-      "vorher": "129,00 €",
-      "rabatt": 8,
-      "seit": "2026-11-26",
-      "vergleich_ab": "2026-10-28",
-      "id": "viewsonic-va3209-mh",
-      "shop": "notebooksbilliger.de",
-      "preis": "119,00 €"
     },
     {
       "vorher": "23,99 €",
@@ -3531,6 +3578,14 @@
       "preis": "129,00 €"
     },
     {
+      "vorher": "159,66 €",
+      "rabatt": 7,
+      "seit": "2026-12-18",
+      "id": "philips-275s9jml",
+      "shop": "notebooksbilliger.de",
+      "preis": "149,00 €"
+    },
+    {
       "vorher": "149,90 €",
       "rabatt": 7,
       "seit": "2026-12-16",
@@ -3700,6 +3755,14 @@
       "preis": "299,00 €"
     },
     {
+      "vorher": "209,93 €",
+      "rabatt": 7,
+      "seit": "2026-12-18",
+      "id": "fsp-hydro-ptm-pro-1350w",
+      "shop": "notebooksbilliger.de",
+      "preis": "194,99 €"
+    },
+    {
       "vorher": "209,99 €",
       "rabatt": 7,
       "seit": "2026-12-07",
@@ -3853,6 +3916,14 @@
       "id": "kaspersky-standard-anti-virus-5-geraete",
       "shop": "notebooksbilliger.de",
       "preis": "24,99 €"
+    },
+    {
+      "vorher": "49,00 €",
+      "rabatt": 7,
+      "seit": "2026-12-18",
+      "id": "fritz-energy-201",
+      "shop": "notebooksbilliger.de",
+      "preis": "45,68 €"
     },
     {
       "vorher": "749,00 €",
@@ -4044,14 +4115,6 @@
       "id": "lenovo-thinkpad-dual-mode-wireless-anc-8550-usb-c",
       "shop": "notebooksbilliger.de",
       "preis": "159,99 €"
-    },
-    {
-      "vorher": "153,99 €",
-      "rabatt": 6,
-      "seit": "2026-12-13",
-      "id": "poly-plantronics-blackwire-8225",
-      "shop": "notebooksbilliger.de",
-      "preis": "143,99 €"
     },
     {
       "vorher": "16,49 €",
@@ -4327,6 +4390,14 @@
       "preis": "41,83 €"
     },
     {
+      "vorher": "599,00 €",
+      "rabatt": 6,
+      "seit": "2026-12-18",
+      "id": "ubiquiti-g6-pro-dome",
+      "shop": "notebooksbilliger.de",
+      "preis": "562,65 €"
+    },
+    {
       "vorher": "948,00 €",
       "rabatt": 6,
       "seit": "2026-12-04",
@@ -4478,20 +4549,20 @@
       "preis": "1199,00 €"
     },
     {
-      "vorher": "769,73 €",
-      "rabatt": 5,
-      "seit": "2026-12-10",
-      "id": "asus-rog-strix-xg27uqdms",
-      "shop": "notebooksbilliger.de",
-      "preis": "729,00 €"
-    },
-    {
       "vorher": "136,50 €",
       "rabatt": 5,
       "seit": "2026-12-15",
       "id": "iiyama-xb2796hsc-b1",
       "shop": "notebooksbilliger.de",
       "preis": "129,00 €"
+    },
+    {
+      "vorher": "780,59 €",
+      "rabatt": 5,
+      "seit": "2026-12-18",
+      "id": "lg-ultragear-34gx900a-b-aeu",
+      "shop": "notebooksbilliger.de",
+      "preis": "739,00 €"
     },
     {
       "vorher": "38,99 €",
@@ -4768,20 +4839,12 @@
       "preis": "209,00 €"
     },
     {
-      "vorher": "924,00 €",
+      "vorher": "10,73 €",
       "rabatt": 5,
-      "seit": "2026-12-03",
-      "id": "synology-diskstation-ds1525neo-plus-nas-5-bay-amd-ryzen-v150",
+      "seit": "2026-12-18",
+      "id": "tp-link-archer-t2u-usb-adapter",
       "shop": "notebooksbilliger.de",
-      "preis": "879,00 €"
-    },
-    {
-      "vorher": "59,00 €",
-      "rabatt": 5,
-      "seit": "2026-12-10",
-      "id": "fritz-stick-6700-wi-fi-7",
-      "shop": "notebooksbilliger.de",
-      "preis": "56,00 €"
+      "preis": "10,17 €"
     },
     {
       "vorher": "69,90 €",
@@ -4924,14 +4987,6 @@
       "preis": "1799,00 €"
     },
     {
-      "vorher": "629,00 €",
-      "rabatt": 5,
-      "seit": "2026-12-13",
-      "id": "ubiquiti-g6-pro-dome",
-      "shop": "notebooksbilliger.de",
-      "preis": "599,00 €"
-    },
-    {
       "vorher": "39,99 €",
       "rabatt": 5,
       "seit": "2026-12-08",
@@ -5002,14 +5057,6 @@
       "id": "samsung-viefinity-s5-ls34h550gauxen",
       "shop": "notebooksbilliger.de",
       "preis": "208,28 €"
-    },
-    {
-      "vorher": "2099,00 €",
-      "rabatt": 5,
-      "seit": "2026-12-08",
-      "id": "msi-infinite-s-ai-2nvp7-005at-desktop-pc-intel",
-      "shop": "notebooksbilliger.de",
-      "preis": "1999,00 €"
     },
     {
       "vorher": "315,95 €",
@@ -5288,25 +5335,6 @@
           "name": "eBay",
           "price": "42,99 €",
           "link": "https://www.ebay.de/itm/840046681443?_skw=Trust+Gaming+GXT122+FELOX%2B+Dual+Wireless&hash=itemc396af1d63%3Ag%3Ag5EAAeSw6eRrBvOV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
-    "hyperx-alloy-rise-top-plate": {
-      "id": "hyperx-alloy-rise-top-plate",
-      "name": "HyperX Alloy Rise Top Plate",
-      "brand": "HyperX",
-      "kategorie": "tastaturen",
-      "image": "https://media2.nbb-cdn.de/images/products/HyperX-85U14AA-01_10e0.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "9,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=39859065569&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "23,69 €",
-          "link": "https://www.ebay.de/itm/860203946081?_skw=HyperX+Alloy+Rise+Top+Plate&hash=itemc848269061%3Ag%3ACPEAAeSwTfhrEuwl&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -6616,6 +6644,25 @@
         }
       ]
     },
+    "adobe-acrobat-pro": {
+      "id": "adobe-acrobat-pro",
+      "name": "Adobe Acrobat Pro",
+      "brand": "Adobe",
+      "kategorie": "software",
+      "image": "https://media2.nbb-cdn.de/images/products/1128337/01_1200x1200_Adobe-AVG_TuneUp_Bundle_Q4_2026.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "179,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=46187114249&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "279,90 €",
+          "link": "https://www.ebay.de/itm/227556743324?_skw=Adobe+Acrobat+Pro&hash=item34fb70589c%3Ag%3AA44AAeSw9HBqxjtD&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
     "deepcool-ls720-schwarz": {
       "id": "deepcool-ls720-schwarz",
       "name": "DeepCool LS720 schwarz",
@@ -6849,7 +6896,7 @@
         {
           "name": "eBay",
           "price": "434,99 €",
-          "link": "https://www.ebay.de/itm/377717553118?_skw=aosu+SolarCam+T2+Ultra&hash=item57f1b877de%3Ag%3AQVQAAeSw1%7ENqftjH&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLSKV8mVU5mLjqxS29ENys4dyiYJGADUTIl4EhJCN1tt2j7SGQPiLlYr52GLSU1i4RqdMsQWhorNaRi22yJAsKg3IIaquhm99vcVQhMQLONV8%2FnbCyauCmjVee1lyuPxb8asbVcVUKo5Vzsa3jam0asJtlwCCPJm4kwsf6dUrFGV8UTBVFdsM8DvfEjPuzHwJ7E1TY21s4QGsDf45wNiQTBt0ik%2BVAByZcx7Uu%2BTs7SFbE5kc%2FqpggqiaANjwBMLsgpO2cw6b55R8ttgJDFUPuG8CWEabF3wev%2Fqm3NVBP3f8ByZri7CCga%2BL%2BqdHDQSVY%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/377717553118?_skw=aosu+SolarCam+T2+Ultra&hash=item57f1b877de%3Ag%3AQVQAAeSw1%7ENqftjH&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLSKV8mVU5mLjqxS29ENys4dyiYJGADUTIl4EhJCN1tt2j7SGQPiLlYr52GLSU1i4RqdMsQWhorNaRi22yJAsKg3IIaquhm99vcVQhMQLONV8%2FnbCyauCmjVee1lyuPxb%2Fh3wi0PvOTqvlHm4%2FgbZI0dccjME7woPHyWTR8lp5CnWa%2B5jVfSG5kUaCTMuCc8PwOfmwvPVhacTeHLTwW2PQ71b8D4mRCzDtQdLXsfKb401Hg5t582luxhr06Zk4FRV%2F3VqGPYL7imTdEyXzG57A%2B9rwAYaMEPVg1Zaa2D6bcNmxWm1fSc1%2Bw%2FhXwJL4y%2Fzw%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -7096,20 +7143,6 @@
           "name": "notebooksbilliger.de",
           "price": "92,35 €",
           "link": "https://www.awin1.com/pclick.php?p=45762434678&a=3110253&m=11348"
-        }
-      ]
-    },
-    "logitech-eingabestift-crayon-for-education": {
-      "id": "logitech-eingabestift-crayon-for-education",
-      "name": "Logitech Eingabestift Crayon for Education",
-      "brand": "Logitech",
-      "kategorie": "grafiktabletts",
-      "image": "https://media2.nbb-cdn.de/images/products/Logi_Crayon_Blau3_228f.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "77,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=42731224495&a=3110253&m=11348"
         }
       ]
     },
@@ -7363,8 +7396,8 @@
         },
         {
           "name": "eBay",
-          "price": "105,03 €",
-          "link": "https://www.ebay.de/itm/266468729977?_skw=Thermaltake+Toughpower+GX3+850W&hash=item3e0ac62479%3Ag%3AscIAAOSwqqRlSrym&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "118,85 €",
+          "link": "https://www.ebay.de/itm/198865123529?_skw=Thermaltake+Toughpower+GX3+850W&hash=item2e4d48f8c9%3Ag%3ArlwAAeSwPo1rHlTe&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -7543,6 +7576,25 @@
         }
       ]
     },
+    "asus-proart-x870e-creator-wifi": {
+      "id": "asus-proart-x870e-creator-wifi",
+      "name": "ASUS PROART X870E-CREATOR WIFI",
+      "brand": "ASUS",
+      "kategorie": "mainboards",
+      "image": "https://media2.nbb-cdn.de/images/products/ProArt_X870E-CREATOR_WIFI_front_view_45_degrees_with_WiFi_antenna_and_color_box_4f48.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "369,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=40717500608&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "511,98 €",
+          "link": "https://www.ebay.de/itm/287188193351?_skw=ASUS+PROART+X870E-CREATOR+WIFI&hash=item42ddc01047%3Ag%3AhsIAAeSwXhZq2ciS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
     "gigabyte-b650-aero-g": {
       "id": "gigabyte-b650-aero-g",
       "name": "Gigabyte B650 Aero G",
@@ -7653,7 +7705,7 @@
         {
           "name": "eBay",
           "price": "41,32 €",
-          "link": "https://www.ebay.de/itm/397849230328?_skw=TP-Link+TL-SF1005P+Netzwerk-Switch+5-Port&hash=item5ca1a97bf8%3Ag%3Axh0AAeSwhtRrFz6T&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/397849230328?_skw=TP-Link+TL-SF1005P+Netzwerk-Switch+5-Port&hash=item5ca1a97bf8%3Ag%3AtcoAAeSwektrJGyS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8252,25 +8304,6 @@
         }
       ]
     },
-    "samsung-galaxy-watch9-lte-sm-l355-44-mm": {
-      "id": "samsung-galaxy-watch9-lte-sm-l355-44-mm",
-      "name": "Samsung Galaxy Watch9 LTE SM-L355 44 mm",
-      "brand": "Samsung",
-      "kategorie": "wearables",
-      "image": "https://media2.nbb-cdn.de/images/products/8c59b289-239f-4005-a13b-a604551222d4_screenGr.jpg?size=400",
-      "shops": [
-        {
-          "name": "eBay",
-          "price": "305,00 €",
-          "link": "https://www.ebay.de/itm/366743448085?_skw=Samsung+Galaxy+Watch9+LTE+SM-L355+44+mm&hash=item55639cea15%3Ag%3A4cQAAeSwzkZq-Y5N&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
-        {
-          "name": "notebooksbilliger.de",
-          "price": "418,70 €",
-          "link": "https://www.awin1.com/pclick.php?p=45359529382&a=3110253&m=11348"
-        }
-      ]
-    },
     "nzxt-f-series-f120-rgb-black": {
       "id": "nzxt-f-series-f120-rgb-black",
       "name": "NZXT F Series F120 RGB Black",
@@ -8320,6 +8353,25 @@
           "name": "notebooksbilliger.de",
           "price": "76,34 €",
           "link": "https://www.awin1.com/pclick.php?p=46655736878&a=3110253&m=11348"
+        }
+      ]
+    },
+    "hp-410-slim-schwarz-bluetooth": {
+      "id": "hp-410-slim-schwarz-bluetooth",
+      "name": "HP 410 Slim schwarz Bluetooth",
+      "brand": "HP",
+      "kategorie": "maeuse",
+      "image": "https://media2.nbb-cdn.de/images/products/Maus_77cd.png?size=400",
+      "shops": [
+        {
+          "name": "eBay",
+          "price": "25,99 €",
+          "link": "https://www.ebay.de/itm/157913475838?_skw=HP+410+Slim+schwarz+Bluetooth&hash=item24c4606afe%3Ag%3AShwAAeSwZXNqB13o&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
+          "name": "notebooksbilliger.de",
+          "price": "28,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=34253816689&a=3110253&m=11348"
         }
       ]
     },
@@ -8493,8 +8545,8 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "8,90 €",
-          "link": "https://www.ebay.de/itm/237243172588?_skw=Samsung+25W+Schnellladeger%C3%A4t&hash=item373ccb86ec%3Ag%3AVikAAeSwgc9rHKJE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "9,99 €",
+          "link": "https://www.ebay.de/itm/137263450831?_skw=Samsung+25W+Schnellladeger%C3%A4t&hash=item1ff58a0acf%3Ag%3AmV0AAeSwIk9rB2GM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -8555,6 +8607,25 @@
         }
       ]
     },
+    "fractal-design-define-one-light-tg": {
+      "id": "fractal-design-define-one-light-tg",
+      "name": "Fractal Design Define One Light TG",
+      "brand": "Fractal",
+      "kategorie": "gehaeuse",
+      "image": "https://media2.nbb-cdn.de/images/products/Define-One_Grey_TGC_Left-Front.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "122,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=45930279016&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "170,07 €",
+          "link": "https://www.ebay.de/itm/206753233433?_skw=Fractal+Design+Define+One+Light+TG&hash=item302373fa19%3Ag%3AzwIAAeSwR%7ElrFtHD&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
     "fractal-design-pop-2-vision-black": {
       "id": "fractal-design-pop-2-vision-black",
       "name": "Fractal Design Pop 2 Vision Black",
@@ -8571,6 +8642,25 @@
           "name": "eBay",
           "price": "83,89 €",
           "link": "https://www.ebay.de/itm/198485796076?_skw=Fractal+Design+Pop+2+Vision+Black&hash=item2e36ace4ec%3Ag%3AfaYAAeSwy1FqtmVC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "fractal-design-summit-ambience-blackout-tg": {
+      "id": "fractal-design-summit-ambience-blackout-tg",
+      "name": "Fractal Design Summit Ambience Blackout TG",
+      "brand": "Fractal",
+      "kategorie": "gehaeuse",
+      "image": "https://media2.nbb-cdn.de/images/products/Summit_Ambience_Black_Black_TGL_Left-Front.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "169,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=45930279010&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "225,41 €",
+          "link": "https://www.ebay.de/itm/168791773318?_skw=Fractal+Design+Summit+Ambience+Blackout+TG&hash=item274cc61086%3Ag%3A9ckAAeSwVS1qz05Y&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8687,6 +8777,25 @@
         }
       ]
     },
+    "samsung-galaxy-watch9-lte-sm-l355-44-mm": {
+      "id": "samsung-galaxy-watch9-lte-sm-l355-44-mm",
+      "name": "Samsung Galaxy Watch9 LTE SM-L355 44 mm",
+      "brand": "Samsung",
+      "kategorie": "wearables",
+      "image": "https://media2.nbb-cdn.de/images/products/8c59b289-239f-4005-a13b-a604551222d4_screenGr.jpg?size=400",
+      "shops": [
+        {
+          "name": "eBay",
+          "price": "305,00 €",
+          "link": "https://www.ebay.de/itm/366743448085?_skw=Samsung+Galaxy+Watch9+LTE+SM-L355+44+mm&hash=item55639cea15%3Ag%3A4cQAAeSwzkZq-Y5N&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
+          "name": "notebooksbilliger.de",
+          "price": "346,59 €",
+          "link": "https://www.awin1.com/pclick.php?p=45359529382&a=3110253&m=11348"
+        }
+      ]
+    },
     "luefter-noctua-nf-a12x25-pwm": {
       "id": "luefter-noctua-nf-a12x25-pwm",
       "name": "Noctua NF-A12x25 PWM",
@@ -8697,7 +8806,7 @@
         {
           "name": "eBay",
           "price": "29,00 €",
-          "link": "https://www.ebay.de/itm/880078142081?_skw=Noctua+NF-A12x25+PWM&hash=itemcce8beba81%3Ag%3AkZsAAeSwNLBq6ZIw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKGMXlW5SEFAxTKkBzZCKKejfzz3gW1zgTcWTn6%2BAdxy1B5uN%2BO3vmigqi9EIqaychBPuR2IO6EbAqPo8mj8tpBb2saBAK9zFPhqltoEjvXcaM89psV9GD93ObghSKTOZahMFloIFKOb%2BlPfxPVKm5XvcNIeKIjBjUVAGfBZJI14pA8hp0lPp0UlxxWA9terEHpDIAgie3X0Nay6jTNEdi842E4c7GILulvf5nvJXC%2FQH2r5hB71LVhwvTblr8shYUg44Z6fewC8LH52oKmVBwjrGObI9vHnuY7pokDbQPtMA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/880078142081?_skw=Noctua+NF-A12x25+PWM&hash=itemcce8beba81%3Ag%3AkZsAAeSwNLBq6ZIw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKGMXlW5SEFAxTKkBzZCKKejfzz3gW1zgTcWTn6%2BAdxy1B5uN%2BO3vmigqi9EIqaychBPuR2IO6EbAqPo8mj8tpBb2saBAK9zFPhqltoEjvXcaM89psV9GD93ObghSKTOZYkaCb85SNRSe%2FQkmSLrox3uIwsiDDssGkALqWY%2F9LKadkvNYNV9%2FyDV%2B2%2BrzsKr%2FU8P5tW%2BanW5g7La%2B7mviBbgq5aiAd4juaMzCTr31xLGQrng%2BcfTSKX2vn3tTRfUSAUE1O%2FfWcJbkeMweRaNS3XGdYhimv78iG%2Bbyn%2B9QnYLQ%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -8720,7 +8829,7 @@
         },
         {
           "name": "eBay",
-          "price": "1658,55 €",
+          "price": "1622,93 €",
           "link": "https://www.ebay.de/itm/366733041820?_skw=Narwal+Flow&hash=item5562fe209c%3Ag%3AD4oAAeSwdYJqDJvs&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -8962,6 +9071,63 @@
         }
       ]
     },
+    "fractal-design-summit-black-solid": {
+      "id": "fractal-design-summit-black-solid",
+      "name": "Fractal Design Summit Black Solid",
+      "brand": "Fractal",
+      "kategorie": "gehaeuse",
+      "image": "https://media2.nbb-cdn.de/images/products/Summit_Black_Walnut_Solid_Left-Front.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "143,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=45930279007&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "188,57 €",
+          "link": "https://www.ebay.de/itm/168791773332?_skw=Fractal+Design+Summit+Black+Solid&hash=item274cc61094%3Ag%3A8UgAAeSwgRFqz05Y&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "fractal-design-summit-black-tg": {
+      "id": "fractal-design-summit-black-tg",
+      "name": "Fractal Design Summit Black TG",
+      "brand": "Fractal",
+      "kategorie": "gehaeuse",
+      "image": "https://media2.nbb-cdn.de/images/products/Summit_Black_Walnut_TGL_Left-Front.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "143,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=45930279008&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "192,36 €",
+          "link": "https://www.ebay.de/itm/960065820620?_skw=Fractal+Design+Summit+Black+TG&hash=itemdf8861d7cc%3Ag%3A9MAAAeSwKvlqz05Z&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "fractal-design-summit-chalk-white-solid": {
+      "id": "fractal-design-summit-chalk-white-solid",
+      "name": "Fractal Design Summit Chalk White Solid",
+      "brand": "Fractal",
+      "kategorie": "gehaeuse",
+      "image": "https://media2.nbb-cdn.de/images/products/Summit_White_Oak_Solid_Left-Front.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "143,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=45930279005&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "188,57 €",
+          "link": "https://www.ebay.de/itm/960065820653?_skw=Fractal+Design+Summit+Chalk+White+Solid&hash=itemdf8861d7ed%3Ag%3AQnAAAeSwsw5qz05c&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
     "verbatim-gnc-140-gan-netzladegeraet-4-port-140w-usb": {
       "id": "verbatim-gnc-140-gan-netzladegeraet-4-port-140w-usb",
       "name": "Verbatim GNC-140 GaN Netzladegerät 4 Port 140W USB",
@@ -9030,25 +9196,6 @@
           "name": "eBay",
           "price": "382,42 €",
           "link": "https://www.ebay.de/itm/117192603508?_skw=Foscam+B4+WLAN&hash=item1b49393774%3Ag%3Av%7EUAAeSwtppqBASe&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
-    "ubiquiti-g5-ptz": {
-      "id": "ubiquiti-g5-ptz",
-      "name": "Ubiquiti G5 PTZ",
-      "brand": "Ubiquiti",
-      "kategorie": "outdoor-kameras",
-      "image": "https://media2.nbb-cdn.de/images/products/Ubiquiti-G5-PTZ-Front_9970.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "228,91 €",
-          "link": "https://www.awin1.com/pclick.php?p=43418968321&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "353,85 €",
-          "link": "https://www.ebay.de/itm/198859714020?_skw=Ubiquiti+G5+PTZ&hash=item2e4cf66de4%3Ag%3ARhIAAeSwDS9rGtDA&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -9744,7 +9891,7 @@
         },
         {
           "name": "eBay",
-          "price": "164,99 €",
+          "price": "135,99 €",
           "link": "https://www.ebay.de/itm/206643193754?_skw=Thermaltake+Germanium+Pro+RGB+1000W&hash=item301ce4e79a%3Ag%3AOckAAeSwMZprBvTU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -10596,6 +10743,25 @@
         }
       ]
     },
+    "gigabyte-ud1300gm-pg5": {
+      "id": "gigabyte-ud1300gm-pg5",
+      "name": "GigaByte UD1300GM PG5",
+      "brand": "GigaByte",
+      "kategorie": "netzteile",
+      "image": "https://media2.nbb-cdn.de/images/products/Gigabyte-UD1300GM_PG5-01_43e2.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "204,35 €",
+          "link": "https://www.awin1.com/pclick.php?p=37741403480&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "261,08 €",
+          "link": "https://www.ebay.de/itm/198823822324?_skw=GigaByte+UD1300GM+PG5&hash=item2e4ad2c3f4%3Ag%3Az%7EEAAeSwDP1rBsuG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
     "ubiquiti-g5-professional": {
       "id": "ubiquiti-g5-professional",
       "name": "Ubiquiti G5 Professional",
@@ -10719,6 +10885,25 @@
         }
       ]
     },
+    "samsung-schnellladeadapter-duo-50-watt-ep-t5020x": {
+      "id": "samsung-schnellladeadapter-duo-50-watt-ep-t5020x",
+      "name": "Samsung Schnellladeadapter Duo 50 Watt EP-T5020X",
+      "brand": "Samsung",
+      "kategorie": "computer-setup-kabel",
+      "image": "https://media2.nbb-cdn.de/images/products/123458_6d9e.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "32,87 €",
+          "link": "https://www.awin1.com/pclick.php?p=38883545060&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "47,30 €",
+          "link": "https://www.ebay.de/itm/880123880934?_skw=Samsung+Schnellladeadapter+Duo+50+Watt+EP-T5020X&hash=itemcceb78a5e6%3Ag%3ApBUAAeSwlHRq-1-R&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
     "thermal-grizzly-conductonaut": {
       "id": "thermal-grizzly-conductonaut",
       "name": "Thermal Grizzly Conductonaut",
@@ -10818,8 +11003,8 @@
         },
         {
           "name": "eBay",
-          "price": "13,30 €",
-          "link": "https://www.ebay.de/itm/404754254376?_skw=TP-Link+UE300&hash=item5e3d3bca28%3Ag%3A2iIAAeSwDCZrDv%7EQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "12,99 €",
+          "link": "https://www.ebay.de/itm/407241876835?_skw=TP-Link+UE300&hash=item5ed181e563%3Ag%3AQg0AAeSwfJNqtTm4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -10886,25 +11071,6 @@
           "name": "notebooksbilliger.de",
           "price": "89,90 €",
           "link": "https://www.awin1.com/pclick.php?p=45311112891&a=3110253&m=11348"
-        }
-      ]
-    },
-    "fractal-design-epoch-xl-black-tg": {
-      "id": "fractal-design-epoch-xl-black-tg",
-      "name": "Fractal Design Epoch XL Black TG",
-      "brand": "Fractal",
-      "kategorie": "gehaeuse",
-      "image": "https://media2.nbb-cdn.de/images/products/01_Epoch_XL_Black_TG_Left-Front_68c9.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "79,30 €",
-          "link": "https://www.awin1.com/pclick.php?p=43484322769&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "134,18 €",
-          "link": "https://www.ebay.de/itm/307286742440?_skw=Fractal+Design+Epoch+XL+Black+TG&hash=item478bb795a8%3Ag%3ARwIAAeSw-kdq%7EC88&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11093,6 +11259,25 @@
         }
       ]
     },
+    "thermaltake-toughpower-gx3-se-850w": {
+      "id": "thermaltake-toughpower-gx3-se-850w",
+      "name": "Thermaltake Toughpower GX3 SE 850W",
+      "brand": "Thermaltake",
+      "kategorie": "netzteile",
+      "image": "https://media2.nbb-cdn.de/images/products/Thermaltake-_GX3_SE_850W-01_7a40.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "79,90 €",
+          "link": "https://www.awin1.com/pclick.php?p=44642212974&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "108,79 €",
+          "link": "https://www.ebay.de/itm/206713934191?_skw=Thermaltake+Toughpower+GX3+SE+850W&hash=item30211c516f%3Ag%3AH2EAAeSw6w5rI-87&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
     "magix-sound-forge-pro-suite-16": {
       "id": "magix-sound-forge-pro-suite-16",
       "name": "Magix SOUND FORGE Pro Suite 16",
@@ -11268,25 +11453,6 @@
         }
       ]
     },
-    "quicksteuer-deluxe-2027": {
-      "id": "quicksteuer-deluxe-2027",
-      "name": "QuickSteuer Deluxe 2027",
-      "brand": "QuickSteuer",
-      "kategorie": "software",
-      "image": "https://media2.nbb-cdn.de/images/products/1128272/QSt-DLX-neutral_3D.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "26,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=46694748235&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "33,99 €",
-          "link": "https://www.ebay.de/itm/178456016013?_skw=QuickSteuer+Deluxe+2027&hash=item298cceb48d%3Ag%3AVtcAAeSw55NrImsF&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "intenso-usb-kabel-a60c-nylon-doppelpack-1m-schwarz": {
       "id": "intenso-usb-kabel-a60c-nylon-doppelpack-1m-schwarz",
       "name": "Intenso USB-Kabel A60C Nylon Doppelpack 1m schwarz",
@@ -11402,6 +11568,25 @@
           "name": "notebooksbilliger.de",
           "price": "35,94 €",
           "link": "https://www.awin1.com/pclick.php?p=43122099484&a=3110253&m=11348"
+        }
+      ]
+    },
+    "asus-proart-pa27ucge": {
+      "id": "asus-proart-pa27ucge",
+      "name": "ASUS ProArt PA27UCGE",
+      "brand": "ASUS",
+      "kategorie": "bildschirme",
+      "image": "https://media2.nbb-cdn.de/images/products/ProArt_Display_PA27UCGE-front_view_with_hood_and_colorimeter_149d.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "669,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=43621996481&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "748,39 €",
+          "link": "https://www.ebay.de/itm/298663506241?_skw=ASUS+ProArt+PA27UCGE&hash=item4589bb7141%3Ag%3AT-MAAeSwv1FrEv2S&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11779,11 +11964,6 @@
           "name": "notebooksbilliger.de",
           "price": "569,00 €",
           "link": "https://www.awin1.com/pclick.php?p=38792356121&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "692,99 €",
-          "link": "https://www.ebay.de/itm/840044288982?_skw=TP-Link+SG3218XP-M2+Omada+Managed+Switch+18-Port&hash=itemc3968a9bd6%3Ag%3AnN4AAeSwA-xrEjiI&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11886,6 +12066,25 @@
         }
       ]
     },
+    "asus-rog-strix-xg27uqdms": {
+      "id": "asus-rog-strix-xg27uqdms",
+      "name": "ASUS ROG Strix XG27UQDMS",
+      "brand": "ASUS",
+      "kategorie": "bildschirme",
+      "image": "https://media2.nbb-cdn.de/images/products/XG27UQDMS_F_with_logo_41fd.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "669,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=45168382896&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "793,00 €",
+          "link": "https://www.ebay.de/itm/206403678815?_skw=ASUS+ROG+Strix+XG27UQDMS&hash=item300e9e325f%3Ag%3A8J0AAeSwoS5rH6XE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
     "asus-tuf-gaming-vg27vq3b": {
       "id": "asus-tuf-gaming-vg27vq3b",
       "name": "ASUS TUF Gaming VG27VQ3B",
@@ -11900,8 +12099,8 @@
         },
         {
           "name": "eBay",
-          "price": "159,90 €",
-          "link": "https://www.ebay.de/itm/147629452811?_skw=ASUS+TUF+Gaming+VG27VQ3B&hash=item225f66ae0b%3Ag%3AvjcAAeSw4dJqyk-f&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "152,99 €",
+          "link": "https://www.ebay.de/itm/206643719131?_skw=ASUS+TUF+Gaming+VG27VQ3B&hash=item301cecebdb%3Ag%3ASeYAAeSwkuNrJQGY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11921,25 +12120,6 @@
           "name": "eBay",
           "price": "966,85 €",
           "link": "https://www.ebay.de/itm/198844926744?_skw=Samsung+Odyssey+G80SH+LS32HG800SUXEN&hash=item2e4c14cb18%3Ag%3ACjcAAeSw%7EVprEuTP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
-    "viewsonic-va3209-mh": {
-      "id": "viewsonic-va3209-mh",
-      "name": "ViewSonic VA3209-MH",
-      "brand": "ViewSonic",
-      "kategorie": "bildschirme",
-      "image": "https://media2.nbb-cdn.de/images/products/VA3209-2K-mhd_F01_pc_f95a.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "119,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=45889926409&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "145,95 €",
-          "link": "https://www.ebay.de/itm/277956137076?_skw=ViewSonic+VA3209-MH&hash=item40b77a1074%3Ag%3A890AAeSw13Zp-KOj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -12473,8 +12653,8 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "902,69 €",
-          "link": "https://www.ebay.de/itm/801051177745?_skw=Apple+MacBook+Air+13+M4&hash=itemba825ef311%3Ag%3A-cAAAeSwReBrIvcY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "857,69 €",
+          "link": "https://www.ebay.de/itm/128257359975?_skw=Apple+MacBook+Air+13+M4&hash=item1ddcbc0067%3Ag%3AJesAAeSwW-trJJej&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -12622,6 +12802,25 @@
           "name": "eBay",
           "price": "147,99 €",
           "link": "https://www.ebay.de/itm/206769689070?_skw=MSI+PRO+MP+273QWDE+E14+Office&hash=item30246f11ee%3Ag%3AlpgAAeSw-PRrIEWF&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "philips-275s9jml": {
+      "id": "philips-275s9jml",
+      "name": "Philips 275S9JML",
+      "brand": "Philips",
+      "kategorie": "bildschirme",
+      "image": "https://media2.nbb-cdn.de/images/products/32f8b393eee94d6bb083b0220093b73c_de59.jpg?size=400",
+      "shops": [
+        {
+          "name": "eBay",
+          "price": "125,90 €",
+          "link": "https://www.ebay.de/itm/117128409744?_skw=Philips+275S9JML&hash=item1b4565b290%3Ag%3Ax48AAeSwaWlp04oe&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
+          "name": "notebooksbilliger.de",
+          "price": "149,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=42856174838&a=3110253&m=11348"
         }
       ]
     },
@@ -12989,6 +13188,25 @@
         }
       ]
     },
+    "fsp-hydro-ptm-pro-1350w": {
+      "id": "fsp-hydro-ptm-pro-1350w",
+      "name": "FSP HYDRO PTM PRO 1350W",
+      "brand": "FSP",
+      "kategorie": "netzteile",
+      "image": "https://media2.nbb-cdn.de/images/products/FSP-PPA13F0101-01_2567.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "194,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=43886568271&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "264,85 €",
+          "link": "https://www.ebay.de/itm/198805796131?_skw=FSP+HYDRO+PTM+PRO+1350W&hash=item2e49bfb523%3Ag%3A2XkAAeSwJitq%7EegU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
     "reolink-go-series-g440-4g": {
       "id": "reolink-go-series-g440-4g",
       "name": "Reolink Go Series G440 4G",
@@ -13258,8 +13476,8 @@
         },
         {
           "name": "eBay",
-          "price": "93,99 €",
-          "link": "https://www.ebay.de/itm/285598851711?_skw=Thermaltake+TH240+ARGB+Sync+V2&hash=item427f04a27f%3Ag%3AJLkAAOSwiy5lckpc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "77,89 €",
+          "link": "https://www.ebay.de/itm/285646900454?_skw=Thermaltake+TH240+ARGB+Sync+V2&hash=item4281e1cce6%3Ag%3ALFQAAOSw8eFlHdxe&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -13307,6 +13525,25 @@
           "name": "notebooksbilliger.de",
           "price": "24,99 €",
           "link": "https://www.awin1.com/pclick.php?p=46575850348&a=3110253&m=11348"
+        }
+      ]
+    },
+    "fritz-energy-201": {
+      "id": "fritz-energy-201",
+      "name": "FRITZ! Energy 201",
+      "brand": "FRITZ!",
+      "kategorie": "heimautomatisierung",
+      "image": "https://media2.nbb-cdn.de/images/products/1130214/FRITZ-Smart-Energy-201-Product-Shot-left-DE_hpr_1.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "45,68 €",
+          "link": "https://www.awin1.com/pclick.php?p=46582640709&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "49,00 €",
+          "link": "https://www.ebay.de/itm/206672286151?_skw=FRITZ%21+Energy+201&hash=item301ea0d1c7%3Ag%3AMtMAAeSwGENq6Z%7Ek&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -13704,25 +13941,6 @@
           "name": "eBay",
           "price": "192,99 €",
           "link": "https://www.ebay.de/itm/840044872593?_skw=Lenovo+ThinkPad+Dual-Mode+Wireless+ANC+8550+USB-C&hash=itemc396938391%3Ag%3A15AAAeSwr%7ERrBwPc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
-    "poly-plantronics-blackwire-8225": {
-      "id": "poly-plantronics-blackwire-8225",
-      "name": "Poly Plantronics Blackwire 8225",
-      "brand": "Poly",
-      "kategorie": "headset",
-      "image": "https://media2.nbb-cdn.de/images/products/899464_bild1_d87d.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "143,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=45858503355&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "164,99 €",
-          "link": "https://www.ebay.de/itm/880038097618?_skw=Poly+Plantronics+Blackwire+8225&hash=itemcce65bb2d2%3Ag%3A024AAeSwtZ1rG2W1&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -14171,7 +14389,7 @@
         {
           "name": "eBay",
           "price": "208,99 €",
-          "link": "https://www.ebay.de/itm/840044435757?_skw=TP-Link+M7650+Mobiler+4G+LTE+WLAN+Router+AC1200&hash=itemc3968cd92d%3Ag%3A02cAAeSw7ldrBx3z&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/840044435757?_skw=TP-Link+M7650+Mobiler+4G+LTE+WLAN+Router+AC1200&hash=itemc3968cd92d%3Ag%3ADqQAAeSwlH5rJMlC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -14314,6 +14532,25 @@
           "name": "notebooksbilliger.de",
           "price": "41,83 €",
           "link": "https://www.awin1.com/pclick.php?p=46511331227&a=3110253&m=11348"
+        }
+      ]
+    },
+    "ubiquiti-g6-pro-dome": {
+      "id": "ubiquiti-g6-pro-dome",
+      "name": "Ubiquiti G6 Pro Dome",
+      "brand": "Ubiquiti",
+      "kategorie": "outdoor-kameras",
+      "image": "https://media2.nbb-cdn.de/images/products/Ubiquiti-U6-Pro-Dome-Black-Hero_e2f8.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "562,65 €",
+          "link": "https://www.awin1.com/pclick.php?p=43435221384&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "659,47 €",
+          "link": "https://www.ebay.de/itm/157946005713?_skw=Ubiquiti+G6+Pro+Dome&hash=item24c650c8d1%3Ag%3AWDoAAeSw9uxrF7YN&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lqxhVhrlnJo9%2FdegacyoeVO%2FAxaUWBIOe%2B6S6VqqZXdJB%2BBwrkfZWRpzKi%2FFmxtbiMz%2Fz94yGc49HnbMW4DCmJI8siWzbvvZqIc12s4OKpGWo5N95VvGGM1pI2XiaFmIbbmOlHA7uHTCDzDXUQRBdTAMczOrs6KJcfb9pQkqfiybCCNhVLph%2BN%2B6TDPoA9N2%2F4chrGPdZHEcOqrWMg%2FZ1oLfdcZfBYNIgNRkPJ6TUg2DgUb%2FS3hhzWKQ187j7qAvucaK6e7Rowl%2B%2BbPE7mKeloArdlH7NHQRgJtDM%2BkbYANw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -14558,25 +14795,6 @@
         }
       ]
     },
-    "asus-rog-strix-xg27uqdms": {
-      "id": "asus-rog-strix-xg27uqdms",
-      "name": "ASUS ROG Strix XG27UQDMS",
-      "brand": "ASUS",
-      "kategorie": "bildschirme",
-      "image": "https://media2.nbb-cdn.de/images/products/XG27UQDMS_F_with_logo_41fd.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "729,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=45168382896&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "793,00 €",
-          "link": "https://www.ebay.de/itm/206403678815?_skw=ASUS+ROG+Strix+XG27UQDMS&hash=item300e9e325f%3Ag%3A8J0AAeSwoS5rH6XE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "iiyama-xb2796hsc-b1": {
       "id": "iiyama-xb2796hsc-b1",
       "name": "Iiyama XB2796HSC-B1",
@@ -14593,6 +14811,25 @@
           "name": "eBay",
           "price": "137,89 €",
           "link": "https://www.ebay.de/itm/287080951959?_skw=Iiyama+XB2796HSC-B1&hash=item42d75bb097%3Ag%3AqgkAAeSwDdBpasPw&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "lg-ultragear-34gx900a-b-aeu": {
+      "id": "lg-ultragear-34gx900a-b-aeu",
+      "name": "LG UltraGear 34GX900A-B.AEU",
+      "brand": "LG",
+      "kategorie": "bildschirme",
+      "image": "https://media2.nbb-cdn.de/images/products/34GX900A-B1_4213.jpeg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "739,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=43598266059&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "746,99 €",
+          "link": "https://www.ebay.de/itm/257086614315?_skw=LG+UltraGear+34GX900A-B.AEU&hash=item3bdb8e6b2b%3Ag%3AgG4AAeSw1KposiRq&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -15157,36 +15394,22 @@
         }
       ]
     },
-    "synology-diskstation-ds1525neo-plus-nas-5-bay-amd-ryzen-v150": {
-      "id": "synology-diskstation-ds1525neo-plus-nas-5-bay-amd-ryzen-v150",
-      "name": "Synology DiskStation DS1525neo+ NAS 5-Bay AMD Ryzen™ V1500B",
-      "brand": "Synology",
-      "kategorie": "nas",
-      "image": "https://media2.nbb-cdn.de/images/products/Synology-DS1525neoplus-Hero.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "879,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=46248002640&a=3110253&m=11348"
-        }
-      ]
-    },
-    "fritz-stick-6700-wi-fi-7": {
-      "id": "fritz-stick-6700-wi-fi-7",
-      "name": "FRITZ! Stick 6700 Wi-Fi 7",
-      "brand": "FRITZ!",
+    "tp-link-archer-t2u-usb-adapter": {
+      "id": "tp-link-archer-t2u-usb-adapter",
+      "name": "TP-Link Archer T2U USB Adapter",
+      "brand": "TP-Link",
       "kategorie": "netzwerk-adapter",
-      "image": "https://media2.nbb-cdn.de/images/products/FRITZ-WLAN-Stick-6700-Hero.jpg?size=400",
+      "image": "https://media2.nbb-cdn.de/images/products/Archer_T2U_1_ce5e.jpg?size=400",
       "shops": [
         {
           "name": "notebooksbilliger.de",
-          "price": "56,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=45178034447&a=3110253&m=11348"
+          "price": "10,17 €",
+          "link": "https://www.awin1.com/pclick.php?p=45278189841&a=3110253&m=11348"
         },
         {
           "name": "eBay",
-          "price": "61,99 €",
-          "link": "https://www.ebay.de/itm/206643617303?_skw=FRITZ%21+Stick+6700+Wi-Fi+7&hash=item301ceb5e17%3Ag%3AaHAAAeSwx7lrGlfv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "11,90 €",
+          "link": "https://www.ebay.de/itm/267807812476?_skw=TP-Link+Archer+T2U+USB+Adapter&hash=item3e5a96eb7c%3Ag%3A2OAAAeSwSrpqx42i&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -15278,14 +15501,14 @@
       "image": "https://media2.nbb-cdn.de/images/products/TP-Link-Deco-XE75-2-Pack-Front_95d1.jpg?size=400",
       "shops": [
         {
-          "name": "eBay",
-          "price": "229,90 €",
-          "link": "https://www.ebay.de/itm/267807853296?_skw=TP-Link+Deco+XE75+WiFi+6E+Mesh+System&hash=item3e5a978af0%3Ag%3A1iMAAeSwniBqx5n7&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
-        {
           "name": "notebooksbilliger.de",
           "price": "239,00 €",
           "link": "https://www.awin1.com/pclick.php?p=35060492533&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "376,94 €",
+          "link": "https://www.ebay.de/itm/287145535452?_skw=TP-Link+Deco+XE75+WiFi+6E+Mesh+System&hash=item42db3527dc%3Ag%3AtfgAAeSwVqtq2hVX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -15468,25 +15691,6 @@
         }
       ]
     },
-    "ubiquiti-g6-pro-dome": {
-      "id": "ubiquiti-g6-pro-dome",
-      "name": "Ubiquiti G6 Pro Dome",
-      "brand": "Ubiquiti",
-      "kategorie": "outdoor-kameras",
-      "image": "https://media2.nbb-cdn.de/images/products/Ubiquiti-U6-Pro-Dome-Black-Hero_e2f8.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "599,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=43435221384&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "659,47 €",
-          "link": "https://www.ebay.de/itm/157946005713?_skw=Ubiquiti+G6+Pro+Dome&hash=item24c650c8d1%3Ag%3AWDoAAeSw9uxrF7YN&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lqxhVhrlnJo9%2FdegacyoeVO%2FAxaUWBIOe%2B6S6VqqZXdJB%2BBwrkfZWRpzKi%2FFmxtbiMz%2Fz94yGc49HnbMW4DCmJI8siWzbvvZqIc12s4OKpGWo5N95VvGGM1pI2XiaFmIbbmOlHA7uHTCDzDXUQRBdTAMczOrs6KJcfb9pQkqfiybCCNhVLph%2BN%2B6TDPoA9N2%2F4chrGPdZHEcOqrWMg%2FZ1oLfdcZfBYNIgNRkPJ6TUg2DgUb%2FS3hhzWKQ187j7qAvucaK6e7Rowl%2B%2BbPE7mKeloArdlH7NHQRgJtDM%2BkbYANw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "kaspersky-premium-total-security-10-geraete": {
       "id": "kaspersky-premium-total-security-10-geraete",
       "name": "Kaspersky Premium Total Security [10 Geräte",
@@ -15635,20 +15839,6 @@
           "name": "notebooksbilliger.de",
           "price": "208,28 €",
           "link": "https://www.awin1.com/pclick.php?p=46582640545&a=3110253&m=11348"
-        }
-      ]
-    },
-    "msi-infinite-s-ai-2nvp7-005at-desktop-pc-intel": {
-      "id": "msi-infinite-s-ai-2nvp7-005at-desktop-pc-intel",
-      "name": "MSI Infinite S AI 2NVP7-005AT Desktop PC Intel",
-      "brand": "MSI",
-      "kategorie": "fertig-pcs",
-      "image": "https://media2.nbb-cdn.de/images/products/MAG_Infinite_S_AI_2nd-FL2.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "1999,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=44988015250&a=3110253&m=11348"
         }
       ]
     },
