@@ -1731,6 +1731,14 @@
       "preis": "1349,00 €"
     },
     {
+      "vorher": "49,99 €",
+      "rabatt": 16,
+      "seit": "2026-12-19",
+      "id": "cherry-mx-lp-2-1-compact-wireless-anti-ghosting",
+      "shop": "notebooksbilliger.de",
+      "preis": "41,89 €"
+    },
+    {
       "vorher": "154,99 €",
       "rabatt": 16,
       "seit": "2026-12-11",
@@ -2558,6 +2566,14 @@
       "id": "icy-box-ib-hub1700-c3-type-c-zu-7-port-usb",
       "shop": "notebooksbilliger.de",
       "preis": "32,99 €"
+    },
+    {
+      "vorher": "45,57 €",
+      "rabatt": 11,
+      "seit": "2026-12-19",
+      "id": "targus-citygear-15-17-3-topload",
+      "shop": "notebooksbilliger.de",
+      "preis": "40,58 €"
     },
     {
       "vorher": "55,90 €",
@@ -3610,14 +3626,6 @@
       "preis": "76,90 €"
     },
     {
-      "vorher": "323,24 €",
-      "rabatt": 7,
-      "seit": "2026-12-15",
-      "id": "msi-mag-x870e-tomahawk-wifi",
-      "shop": "notebooksbilliger.de",
-      "preis": "299,00 €"
-    },
-    {
       "vorher": "209,93 €",
       "rabatt": 7,
       "seit": "2026-12-18",
@@ -3811,15 +3819,6 @@
       "seit": "2026-12-10",
       "vergleich_ab": "2026-11-12",
       "id": "intenso-usb-kabel-a60c-nylon-3ermix-1x0",
-      "shop": "notebooksbilliger.de",
-      "preis": "12,99 €"
-    },
-    {
-      "vorher": "13,99 €",
-      "rabatt": 7,
-      "seit": "2026-12-10",
-      "vergleich_ab": "2026-11-15",
-      "id": "intenso-usb-kabel-c100c-nylon-doppelpack-2m-schwarz",
       "shop": "notebooksbilliger.de",
       "preis": "12,99 €"
     },
@@ -5476,7 +5475,7 @@
         },
         {
           "name": "eBay",
-          "price": "180,99 €",
+          "price": "100,99 €",
           "link": "https://www.ebay.de/itm/206643520758?_skw=Cherry+G80-3000+Standard&hash=item301ce9e4f6%3Ag%3ApWAAAeSwfB9rG3Fj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -6694,7 +6693,7 @@
         {
           "name": "eBay",
           "price": "434,99 €",
-          "link": "https://www.ebay.de/itm/377717553118?_skw=aosu+SolarCam+T2+Ultra&hash=item57f1b877de%3Ag%3AQVQAAeSw1%7ENqftjH&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLSKV8mVU5mLjqxS29ENys4dyiYJGADUTIl4EhJCN1tt2j7SGQPiLlYr52GLSU1i4RqdMsQWhorNaRi22yJAsKg3IIaquhm99vcVQhMQLONV8%2FnbCyauCmjVee1lyuPxb9MRU8g%2F3PG89b%2B4peZXoV%2F6ZlzNZ1zETCiKmOgYQXd%2BHF5fcEw4j6a6%2BbKork0QvOkaebWs0Q%2FSI6rNbG%2FDbhA7T9smN8zGQZbRtzinzL%2BGZgSbMgjXg0du%2BQnP1HC3vjt4LkxVjlPtPZGD6F2Ik88JxFi3M1E26LSJoooT4%2BszOgrxupe75GmugyU3F2WlRY%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/377717553118?_skw=aosu+SolarCam+T2+Ultra&hash=item57f1b877de%3Ag%3AQVQAAeSw1%7ENqftjH&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLSKV8mVU5mLjqxS29ENys4dyiYJGADUTIl4EhJCN1tt2j7SGQPiLlYr52GLSU1i4RqdMsQWhorNaRi22yJAsKg3IIaquhm99vcVQhMQLONV8%2FnbCyauCmjVee1lyuPxb8U1w5bO%2BWKNlJtHfoGqaT4gCHnGRVbUjDqMw0okYG0b66uxXNPVYqkH9DOom5JMgcwpgkonKkWHkwTXYjNecKT0wcb06fdcACL%2B%2FlaGByONOxuF54uoklO8kSN5EulvGafVhNew9tJy%2FlgWcEeLoWOPMyVmmUKf7x63rsUOtk9n%2FgGSNr3omySobao6LdDb3A%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -6895,14 +6894,14 @@
       "image": "https://media2.nbb-cdn.de/images/products/8159fT-89jL._AC_SL1500__7967.jpg?size=400",
       "shops": [
         {
+          "name": "eBay",
+          "price": "34,95 €",
+          "link": "https://www.ebay.de/itm/267876087194?_skw=Amazon+Echo+Dot+Kids&hash=item3e5ea8b59a%3Ag%3AmZsAAeSwLaFrJXXp&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
           "name": "notebooksbilliger.de",
           "price": "34,98 €",
           "link": "https://www.awin1.com/pclick.php?p=43865506253&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "41,19 €",
-          "link": "https://www.ebay.de/itm/960283807764?_skw=Amazon+Echo+Dot+Kids&hash=itemdf95601014%3Ag%3AVTAAAeSwsRlrFqem&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -7440,7 +7439,7 @@
         },
         {
           "name": "eBay",
-          "price": "69,90 €",
+          "price": "44,90 €",
           "link": "https://www.ebay.de/itm/135045662843?_skw=ESET+HOME+Security+Premium+%5B5+Ger%C3%A4te&hash=item1f7159487b%3Ag%3AE0gAAOSwp-ZlbyJM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -8202,8 +8201,8 @@
         },
         {
           "name": "eBay",
-          "price": "94,94 €",
-          "link": "https://www.ebay.de/itm/407345536656?_skw=Foscam+BP4+WLAN&hash=item5ed7af9e90%3Ag%3AxjEAAeSwDZVq%7ETpk&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "72,99 €",
+          "link": "https://www.ebay.de/itm/227663097728?_skw=Foscam+BP4+WLAN&hash=item3501c72f80%3Ag%3AU8sAAeSwzdlrISlu&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIwoobQlfg%2F%2BAyBsx%2FRKfuwztbsqLvHfYiW9RLGAhFdDWDyGdUrv4C0h3HIB0iqocabXnb7L5AKntn0LTstrNgi2GRJFcYXKg4p1VVpHrCubjk4O5qOIAOPcDqlvJFdDTPRzJPGitoExgmM5ig0tgPQVsylzR6O1NskzGe1qRhZxfK%2BRzuw31PNAmPzoxxtaLaHkCMq89%2BeKQ2GWXygWTc5aewt4vb2OxjXAoqHSaJJ1S8vUtCQpV04OL0yrUnAXrHpz1TYuAgDD2xKQiKaPaq8PriomT%2FTC8fJ6bV2TrstPQ%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8254,8 +8253,8 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "8,90 €",
-          "link": "https://www.ebay.de/itm/237243172588?_skw=Samsung+25W+Schnellladeger%C3%A4t&hash=item373ccb86ec%3Ag%3AVikAAeSwgc9rHKJE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "8,99 €",
+          "link": "https://www.ebay.de/itm/126437270325?_skw=Samsung+25W+Schnellladeger%C3%A4t&hash=item1d703fa335%3Ag%3AY-kAAOSw16xmIMln&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -8330,8 +8329,8 @@
         },
         {
           "name": "eBay",
-          "price": "170,07 €",
-          "link": "https://www.ebay.de/itm/206753233433?_skw=Fractal+Design+Define+One+Light+TG&hash=item302373fa19%3Ag%3AzwIAAeSwR%7ElrFtHD&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "178,02 €",
+          "link": "https://www.ebay.de/itm/940006830635?_skw=Fractal+Design+Define+One+Light+TG&hash=itemdadcc5f22b%3Ag%3AkjoAAeSwaaxq0mm5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8475,14 +8474,14 @@
       "image": "https://media2.nbb-cdn.de/images/products/nf_a12_x_25_chromax_black_swap_1_1_dfe2.jpg?size=400",
       "shops": [
         {
+          "name": "eBay",
+          "price": "29,00 €",
+          "link": "https://www.ebay.de/itm/880078142081?_skw=Noctua+NF-A12x25+PWM&hash=itemcce8beba81%3Ag%3AkZsAAeSwNLBq6ZIw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKGMXlW5SEFAxTKkBzZCKKejfzz3gW1zgTcWTn6%2BAdxy1B5uN%2BO3vmigqi9EIqaychBPuR2IO6EbAqPo8mj8tpBb2saBAK9zFPhqltoEjvXcaM89psV9GD93ObghSKTOZbh1wIaLzBhFhR%2BWp9SGzlt9I43ldAiKwCvKbz73iFiIfVlcugDhjl8uPHaVz9mGh4vG3pUU6lDFb5j0FUPunEIM%2FYeKOeIIZN%2B5ssS6EBW67C26CSNn0QG6hSpGduNRjQdW4KguTtGAF9newNI1DSCgSp%2FE0ljCqzIoK5%2BTr077g%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
           "name": "notebooksbilliger.de",
           "price": "32,80 €",
           "link": "https://www.awin1.com/pclick.php?p=34589719721&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "38,92 €",
-          "link": "https://www.ebay.de/itm/205930392672?_skw=Noctua+NF-A12x25+PWM&hash=item2ff2686c60%3Ag%3An08AAeSwnahqyPaK&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8644,6 +8643,20 @@
           "name": "notebooksbilliger.de",
           "price": "1349,00 €",
           "link": "https://www.awin1.com/pclick.php?p=36894063151&a=3110253&m=11348"
+        }
+      ]
+    },
+    "cherry-mx-lp-2-1-compact-wireless-anti-ghosting": {
+      "id": "cherry-mx-lp-2-1-compact-wireless-anti-ghosting",
+      "name": "Cherry MX-LP 2.1 Compact Wireless Anti-Ghosting",
+      "brand": "Cherry",
+      "kategorie": "tastaturen",
+      "image": "https://media2.nbb-cdn.de/images/products/Cherry-G80-3860LVADE-0-1_ceba.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "41,89 €",
+          "link": "https://www.awin1.com/pclick.php?p=35823926974&a=3110253&m=11348"
         }
       ]
     },
@@ -8832,7 +8845,7 @@
         },
         {
           "name": "eBay",
-          "price": "382,42 €",
+          "price": "449,90 €",
           "link": "https://www.ebay.de/itm/117192603508?_skw=Foscam+B4+WLAN&hash=item1b49393774%3Ag%3Av%7EUAAeSwtppqBASe&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -8931,8 +8944,8 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "1565,94 €",
-          "link": "https://www.ebay.de/itm/227623236964?_skw=Acer+Nitro+V+16+AI&hash=item34ff66f564%3Ag%3AxIAAAeSw7AprG3S-&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "1633,99 €",
+          "link": "https://www.ebay.de/itm/237211866931?_skw=Acer+Nitro+V+16+AI&hash=item373aedd733%3Ag%3AFuMAAeSwvo1rCbOr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -8969,8 +8982,8 @@
         },
         {
           "name": "eBay",
-          "price": "74,67 €",
-          "link": "https://www.ebay.de/itm/336492473099?_skw=ACER+Predator+Cestus+335&hash=item4e5883ab0b%3Ag%3AKo0AAeSwnsFrD4%7ER&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "139,00 €",
+          "link": "https://www.ebay.de/itm/327102466526?_skw=ACER+Predator+Cestus+335&hash=item4c28d389de%3Ag%3APmEAAeSwc2FqzXlw&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -10475,6 +10488,20 @@
         }
       ]
     },
+    "targus-citygear-15-17-3-topload": {
+      "id": "targus-citygear-15-17-3-topload",
+      "name": "Targus® CityGear 15-17.3\" Topload",
+      "brand": "Targus®",
+      "kategorie": "laptop-taschen",
+      "image": "https://media2.nbb-cdn.de/images/products/1129991/TCG455GL_8_MAIN1_24754992-da26-486e-b1ca-811b81908588_1024x1024.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "40,58 €",
+          "link": "https://www.awin1.com/pclick.php?p=46621544858&a=3110253&m=11348"
+        }
+      ]
+    },
     "thermal-grizzly-conductonaut": {
       "id": "thermal-grizzly-conductonaut",
       "name": "Thermal Grizzly Conductonaut",
@@ -10711,8 +10738,8 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "1394,07 €",
-          "link": "https://www.ebay.de/itm/327504000793?_skw=Acer+Nitro+V+17&hash=item4c40c27719%3Ag%3ACsYAAeSwiE5rHIXQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "1502,69 €",
+          "link": "https://www.ebay.de/itm/960307239500?_skw=Acer+Nitro+V+17&hash=itemdf96c59a4c%3Ag%3Ao%7EkAAeSwl2xrHohn&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJva7hbakFZCoHMr1QebpKkq2lyBnuj4kyEWTfBZFGj1DPeQSJlaqxBatpa2vrPDqSfwCzLAm%2FBI2RUGkTticySSOxCCTEijTvAiSGrbwvj5dZ6DAbhcs%2FUEFGvNHl6llU%2FwZzfYOBfU3uKn%2BFfthw1vISYsmSifZz58n5DdnQA6kCepycJDbzfsSm%2BDCGd4AwF19%2BkZOlDbvODFspszhOS2KXKpSpPiSU4RuG0SiVTVloeVsbD66DwRKpqDP3IBmuReDW9ur%2BmNd2AOSMlWxZ5jSItb4D0oBNkoxEeqjPPNw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -10996,7 +11023,7 @@
         {
           "name": "eBay",
           "price": "83,89 €",
-          "link": "https://www.ebay.de/itm/198485796076?_skw=Fractal+Design+Pop+2+Vision+Black+RGB&hash=item2e36ace4ec%3Ag%3AfaYAAeSwy1FqtmVC&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7m%2BtkD4RVHc4NgArt%2B9DxOU%2FKReZ%2B19PKS3ijm2SmWMxLsBwfX2%2BO9I1etB7juzzG1%2FMT42MUYAYUmVMsS65HWAR8UoCjgxHAMzSgqzd%2F2Utqeyc49cyQoGrjV3EMoxNCOe0pDbNC3eGk9QrqwRlZvKkU7O0NzV12a9MYZxHUqnNQB9hjZMUSfwyCl3Ujjw5e5v2C7VQrSD6pKLv9%2BXwvn%2BcBZ%2BG03MZCtFe%2F7EOucKmMpfLS3Da4QEbweBVIDBDkjxZYnpxrUVzdxFpF28O1ZEgYUvIczxHfs5MpFlMpCVGAwFBUT4wN9cpA%2BdY9%2FyFlY%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/198485796076?_skw=Fractal+Design+Pop+2+Vision+Black+RGB&hash=item2e36ace4ec%3Ag%3AfaYAAeSwy1FqtmVC&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJvPh%2Fz6j4uuOs4NVsiIilUngSFkRqE3OSNw0Oi7lgFelieLxcZlDZyniJVeimhh73%2FusCVzm0bwxVSma%2F12d8K9cegBmuG5GkBWi5zEb0RDDgrTb%2FAKx6jFTnWkVB0zkfRdVBdo1UV74QhoEWTm1oazIBg%2FtoxDvgedNFTdlfnxIyNrgsb%2BZUagOhX8LLR5W0w2eBLlcfBEoFTOIK%2Fmn4tD5OUZegjGzVVO8faoL9r4aGQQFN83UXurYBr759d4ncYBq9ZWHp9oTJ5aPmPqwE8JIlsd5rXCbDr9jHPnVaIwj7Snia77eTrxZDN%2Fib5ksg%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -12144,8 +12171,8 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "222,00 €",
-          "link": "https://www.ebay.de/itm/307275435077?_skw=Intel+Core+Ultra+7+265KF&hash=item478b0b0c45%3Ag%3AfYsAAeSwsA5q8rma&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "248,00 €",
+          "link": "https://www.ebay.de/itm/327088454320?_skw=Intel+Core+Ultra+7+265KF&hash=item4c27fdbab0%3Ag%3ANpsAAeSwQONp057z&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -12241,6 +12268,11 @@
           "name": "notebooksbilliger.de",
           "price": "699,00 €",
           "link": "https://www.awin1.com/pclick.php?p=45371974249&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "1120,73 €",
+          "link": "https://www.ebay.de/itm/940008755911?_skw=Acer+Nitro+XZ3&hash=itemdadce352c7%3Ag%3ADpwAAeSwY3xq14QJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -12258,8 +12290,8 @@
         },
         {
           "name": "eBay",
-          "price": "351,91 €",
-          "link": "https://www.ebay.de/itm/307284955046?_skw=Acer+PD3&hash=item478b9c4fa6%3Ag%3A3Y8AAeSwjh5rDb3T&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "363,08 €",
+          "link": "https://www.ebay.de/itm/307338027825?_skw=Acer+PD3&hash=item478ec62331%3Ag%3AjSoAAeSwQa1rI8ZC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -12466,8 +12498,8 @@
         },
         {
           "name": "eBay",
-          "price": "159,99 €",
-          "link": "https://www.ebay.de/itm/880038981348?_skw=Fractal+Design+North+XL+Chalk+White+TG&hash=itemcce6692ee4%3Ag%3AQg0AAeSwdaZrGoMR&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "172,72 €",
+          "link": "https://www.ebay.de/itm/307337813603?_skw=Fractal+Design+North+XL+Chalk+White+TG&hash=item478ec2de63%3Ai%3A307337813603&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -12717,25 +12749,6 @@
         }
       ]
     },
-    "msi-mag-x870e-tomahawk-wifi": {
-      "id": "msi-mag-x870e-tomahawk-wifi",
-      "name": "MSI MAG X870E TOMAHAWK WIFI",
-      "brand": "MSI",
-      "kategorie": "mainboards",
-      "image": "https://media2.nbb-cdn.de/images/products/msi-mag-x870e-tomahawk-wifi_0b2e.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "299,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=40353166752&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "375,09 €",
-          "link": "https://www.ebay.de/itm/206730595627?_skw=MSI+MAG+X870E+TOMAHAWK+WIFI&hash=item30221a8d2b%3Ag%3A4aUAAeSwIf1rCZNc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "fsp-hydro-ptm-pro-1350w": {
       "id": "fsp-hydro-ptm-pro-1350w",
       "name": "FSP HYDRO PTM PRO 1350W",
@@ -12794,11 +12807,6 @@
           "name": "notebooksbilliger.de",
           "price": "839,00 €",
           "link": "https://www.awin1.com/pclick.php?p=42445768002&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "991,99 €",
-          "link": "https://www.ebay.de/itm/206643073537?_skw=Epson+EH-TW7000+4K-Beamer&hash=item301ce31201%3Ag%3AMJgAAeSwARhrFjs3&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -13139,20 +13147,6 @@
           "name": "notebooksbilliger.de",
           "price": "12,99 €",
           "link": "https://www.awin1.com/pclick.php?p=46743268280&a=3110253&m=11348"
-        }
-      ]
-    },
-    "intenso-usb-kabel-c100c-nylon-doppelpack-2m-schwarz": {
-      "id": "intenso-usb-kabel-c100c-nylon-doppelpack-2m-schwarz",
-      "name": "Intenso USB-Kabel C100C Nylon Doppelpack 2m schwarz",
-      "brand": "Intenso",
-      "kategorie": "computer-setup-kabel",
-      "image": "https://media2.nbb-cdn.de/images/products/1130542/7914020_Main.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "12,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=46743268284&a=3110253&m=11348"
         }
       ]
     },
@@ -14120,8 +14114,8 @@
         },
         {
           "name": "eBay",
-          "price": "270,94 €",
-          "link": "https://www.ebay.de/itm/385327821585?_skw=Brother+DCP-J1800DW&hash=item59b753f311%3Ag%3A9XYAAOSwGhNjspbC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "271,50 €",
+          "link": "https://www.ebay.de/itm/198493185984?_skw=Brother+DCP-J1800DW&hash=item2e371da7c0%3Ag%3AUUgAAeSwhK9q%7ErUc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -14245,11 +14239,6 @@
           "name": "notebooksbilliger.de",
           "price": "799,00 €",
           "link": "https://www.awin1.com/pclick.php?p=46118883225&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "1216,00 €",
-          "link": "https://www.ebay.de/itm/327488550222?_skw=Lenovo+ThinkBook+14x+Gen1&hash=item4c3fd6b54e%3Ag%3Aq6UAAeSwpKBrEBDx&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
