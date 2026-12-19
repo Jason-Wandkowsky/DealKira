@@ -82,6 +82,23 @@
       "preis": "3,99 €"
     },
     {
+      "vorher": "11,00 €",
+      "rabatt": 55,
+      "seit": "2026-11-24",
+      "vergleich_ab": "2026-10-28",
+      "id": "acer-amr800-wireless",
+      "shop": "notebooksbilliger.de",
+      "preis": "5,00 €"
+    },
+    {
+      "vorher": "13,99 €",
+      "rabatt": 50,
+      "seit": "2026-12-19",
+      "id": "displex-camglass-all-in-one-samsung-gal-s26-ultra-2",
+      "shop": "notebooksbilliger.de",
+      "preis": "6,99 €"
+    },
+    {
       "vorher": "79,99 €",
       "rabatt": 50,
       "seit": "2026-11-24",
@@ -201,6 +218,22 @@
       "id": "brennenstuhl-connect-zigbee-bewegungsmelder",
       "shop": "notebooksbilliger.de",
       "preis": "9,99 €"
+    },
+    {
+      "vorher": "32,07 €",
+      "rabatt": 44,
+      "seit": "2026-12-19",
+      "id": "arctic-p14-pro-reverse-a-rgb-weiss-3er-pack",
+      "shop": "notebooksbilliger.de",
+      "preis": "17,99 €"
+    },
+    {
+      "vorher": "41,61 €",
+      "rabatt": 44,
+      "seit": "2026-12-19",
+      "id": "seasonic-magflow-argb-3er-pack",
+      "shop": "notebooksbilliger.de",
+      "preis": "23,16 €"
     },
     {
       "vorher": "886,88 €",
@@ -817,6 +850,14 @@
       "preis": "89,99 €"
     },
     {
+      "vorher": "78,17 €",
+      "rabatt": 25,
+      "seit": "2026-12-19",
+      "id": "adata-xpg-starker-air-btf-black",
+      "shop": "notebooksbilliger.de",
+      "preis": "58,99 €"
+    },
+    {
       "vorher": "39,99 €",
       "rabatt": 25,
       "seit": "2026-11-24",
@@ -1379,14 +1420,6 @@
       "preis": "79,99 €"
     },
     {
-      "vorher": "30,99 €",
-      "rabatt": 19,
-      "seit": "2026-12-17",
-      "id": "hyperx-cloudx-stinger-2-core",
-      "shop": "notebooksbilliger.de",
-      "preis": "24,99 €"
-    },
-    {
       "vorher": "24,50 €",
       "rabatt": 19,
       "seit": "2026-12-07",
@@ -1434,6 +1467,14 @@
       "id": "hp-410-slim-schwarz-bluetooth",
       "shop": "notebooksbilliger.de",
       "preis": "28,99 €"
+    },
+    {
+      "vorher": "218,23 €",
+      "rabatt": 18,
+      "seit": "2026-12-19",
+      "id": "philips-273s1",
+      "shop": "notebooksbilliger.de",
+      "preis": "179,74 €"
     },
     {
       "vorher": "3,90 €",
@@ -1772,6 +1813,14 @@
       "preis": "67,15 €"
     },
     {
+      "vorher": "207,57 €",
+      "rabatt": 15,
+      "seit": "2026-12-19",
+      "id": "philips-24b2g5200-00",
+      "shop": "notebooksbilliger.de",
+      "preis": "175,52 €"
+    },
+    {
       "vorher": "6,99 €",
       "rabatt": 14,
       "seit": "2026-12-08",
@@ -1916,15 +1965,6 @@
       "id": "razer-huntsman-v3-pro-mini-white",
       "shop": "notebooksbilliger.de",
       "preis": "85,00 €"
-    },
-    {
-      "vorher": "84,99 €",
-      "rabatt": 14,
-      "seit": "2026-11-26",
-      "vergleich_ab": "2026-10-28",
-      "id": "surface-go-type-cover-schwarz",
-      "shop": "notebooksbilliger.de",
-      "preis": "72,99 €"
     },
     {
       "vorher": "171,47 €",
@@ -3092,6 +3132,14 @@
       "preis": "23,99 €"
     },
     {
+      "vorher": "37,99 €",
+      "rabatt": 8,
+      "seit": "2026-12-19",
+      "id": "satechi-usb-c-magnetic-fast-charging-cable-for-apple",
+      "shop": "notebooksbilliger.de",
+      "preis": "34,99 €"
+    },
+    {
       "vorher": "12,99 €",
       "rabatt": 8,
       "seit": "2026-12-17",
@@ -3254,6 +3302,14 @@
       "preis": "144,99 €"
     },
     {
+      "vorher": "1036,90 €",
+      "rabatt": 8,
+      "seit": "2026-12-19",
+      "id": "samsung-odyssey-oled-g9-s49dg954su",
+      "shop": "notebooksbilliger.de",
+      "preis": "949,00 €"
+    },
+    {
       "vorher": "98,50 €",
       "rabatt": 8,
       "seit": "2026-12-17",
@@ -3318,14 +3374,6 @@
       "id": "apple-ipad-pro-13-wi-fi-256gb-silber-m5",
       "shop": "notebooksbilliger.de",
       "preis": "1499,00 €"
-    },
-    {
-      "vorher": "1229,00 €",
-      "rabatt": 7,
-      "seit": "2026-11-24",
-      "id": "laptops-apple-macbook-air-13-m4",
-      "shop": "notebooksbilliger.de",
-      "preis": "1149,00 €"
     },
     {
       "vorher": "269,00 €",
@@ -4084,14 +4132,6 @@
       "preis": "139,90 €"
     },
     {
-      "vorher": "75,87 €",
-      "rabatt": 6,
-      "seit": "2026-12-08",
-      "id": "gigabyte-b760m-h-v2",
-      "shop": "notebooksbilliger.de",
-      "preis": "71,50 €"
-    },
-    {
       "vorher": "90,80 €",
       "rabatt": 6,
       "seit": "2026-12-02",
@@ -4322,6 +4362,14 @@
       "id": "apple-ipad-air-11-wi-fi-128gb-m3-blau",
       "shop": "notebooksbilliger.de",
       "preis": "649,00 €"
+    },
+    {
+      "vorher": "1248,00 €",
+      "rabatt": 6,
+      "seit": "2026-12-17",
+      "id": "apple-ipad-pro-11-wi-fi-256gb-silber-m5",
+      "shop": "notebooksbilliger.de",
+      "preis": "1175,00 €"
     },
     {
       "vorher": "119,99 €",
@@ -5022,6 +5070,39 @@
         }
       ]
     },
+    "acer-amr800-wireless": {
+      "id": "acer-amr800-wireless",
+      "name": "Acer AMR800 Wireless",
+      "brand": "Acer",
+      "kategorie": "maeuse",
+      "image": "https://media2.nbb-cdn.de/images/products/Acer_AMR800_Maus_kabellos_1_f9c4.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "5,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=43941706750&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "11,95 €",
+          "link": "https://www.ebay.de/itm/267180036534?_skw=Acer+AMR800+Wireless&hash=item3e352bd1b6%3Ag%3A940AAOSw9hJnyX%7Eg&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "displex-camglass-all-in-one-samsung-gal-s26-ultra-2": {
+      "id": "displex-camglass-all-in-one-samsung-gal-s26-ultra-2",
+      "name": "Displex CamGlass All-In-One Samsung Gal. S26 Ultra 2",
+      "brand": "Displex",
+      "kategorie": "displayschutz",
+      "image": "https://media2.nbb-cdn.de/images/products/02243-Samsung-Galaxy-S26-Ultra-CamGlass-All-In-One_c997.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "6,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=44235416558&a=3110253&m=11348"
+        }
+      ]
+    },
     "jlab-jbuds-pods-anc-tws-black": {
       "id": "jlab-jbuds-pods-anc-tws-black",
       "name": "Jlab JBuds Pods ANC TWS Black",
@@ -5269,6 +5350,44 @@
           "name": "notebooksbilliger.de",
           "price": "9,99 €",
           "link": "https://www.awin1.com/pclick.php?p=45044129380&a=3110253&m=11348"
+        }
+      ]
+    },
+    "arctic-p14-pro-reverse-a-rgb-weiss-3er-pack": {
+      "id": "arctic-p14-pro-reverse-a-rgb-weiss-3er-pack",
+      "name": "Arctic P14 PRO Reverse A-RGB weiß 3er-Pack",
+      "brand": "Arctic",
+      "kategorie": "luefter",
+      "image": "https://media2.nbb-cdn.de/images/products/P14_Pro_Reverse_ARGB_white_rainbow_3Pack_g00_b530.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "17,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=43998255520&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "44,44 €",
+          "link": "https://www.ebay.de/itm/389807080005?_skw=Arctic+P14+PRO+Reverse+A-RGB+wei%C3%9F+3er-Pack&hash=item5ac2500245%3Ag%3Anf0AAeSwajlpxpsh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "seasonic-magflow-argb-3er-pack": {
+      "id": "seasonic-magflow-argb-3er-pack",
+      "name": "Seasonic MagFlow ARGB 3er-Pack",
+      "brand": "Seasonic",
+      "kategorie": "luefter",
+      "image": "https://media2.nbb-cdn.de/images/products/MagFlow-ARGB-light-3-pack_58cd.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "23,16 €",
+          "link": "https://www.awin1.com/pclick.php?p=38983561265&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "69,89 €",
+          "link": "https://www.ebay.de/itm/177130860912?_skw=Seasonic+MagFlow+ARGB+3er-Pack&hash=item293dd27170%3Ag%3AEIwAAOSwC%7EhoNiGz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -6237,8 +6356,8 @@
         },
         {
           "name": "eBay",
-          "price": "101,80 €",
-          "link": "https://www.ebay.de/itm/940050771230?_skw=Endorfy+Arx+500+Core&hash=itemdadf646d1e%3Ag%3AzYgAAeSwaK9q4%7EzF&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "96,85 €",
+          "link": "https://www.ebay.de/itm/147726157193?_skw=Endorfy+Arx+500+Core&hash=item22652a4589%3Ag%3AN6sAAeSwJlNrHWDQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -6314,7 +6433,7 @@
         {
           "name": "eBay",
           "price": "164,99 €",
-          "link": "https://www.ebay.de/itm/880039369972?_skw=Verbatim+SnapBack+Ultra+Slim&hash=itemcce66f1cf4%3Ag%3Az64AAeSwlgRrGpHd&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/880039369972?_skw=Verbatim+SnapBack+Ultra+Slim&hash=itemcce66f1cf4%3Ag%3AVjoAAeSwZehrJHJI&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -6422,8 +6541,8 @@
         },
         {
           "name": "eBay",
-          "price": "70,99 €",
-          "link": "https://www.ebay.de/itm/336927921273?_skw=devolo+Magic+1+WiFi+mini+Powerline+Adapter+Powerline&hash=item4e72781479%3Ag%3AMXgAAeSwJZZrEcPv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "57,47 €",
+          "link": "https://www.ebay.de/itm/267785098767?_skw=devolo+Magic+1+WiFi+mini+Powerline+Adapter+Powerline&hash=item3e593c560f%3Ag%3A%7EggAAeSwYjtqp%7E7C&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -6575,7 +6694,7 @@
         {
           "name": "eBay",
           "price": "434,99 €",
-          "link": "https://www.ebay.de/itm/377717553118?_skw=aosu+SolarCam+T2+Ultra&hash=item57f1b877de%3Ag%3AQVQAAeSw1%7ENqftjH&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLSKV8mVU5mLjqxS29ENys4dyiYJGADUTIl4EhJCN1tt2j7SGQPiLlYr52GLSU1i4RqdMsQWhorNaRi22yJAsKg3IIaquhm99vcVQhMQLONV8%2FnbCyauCmjVee1lyuPxb8Wh%2BihHNEf14W54HvyQEx9CE1oWMeYtKndntfGceLGQOonHUBOQk%2F1hdl6GRz0JjNZItoj4jTJslDEFH7aJyMoHvYRo%2BMnSP8RWk%2FwZbF76EgD%2FEHwfscxxNPk0b0AdvZEr56w9n%2FMyCSeaanjQ2DAelREdYRQ8wppzzR1F%2BafClizuVPz0U8lp8aPwFzU9X0%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/377717553118?_skw=aosu+SolarCam+T2+Ultra&hash=item57f1b877de%3Ag%3AQVQAAeSw1%7ENqftjH&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLSKV8mVU5mLjqxS29ENys4dyiYJGADUTIl4EhJCN1tt2j7SGQPiLlYr52GLSU1i4RqdMsQWhorNaRi22yJAsKg3IIaquhm99vcVQhMQLONV8%2FnbCyauCmjVee1lyuPxb9MRU8g%2F3PG89b%2B4peZXoV%2F6ZlzNZ1zETCiKmOgYQXd%2BHF5fcEw4j6a6%2BbKork0QvOkaebWs0Q%2FSI6rNbG%2FDbhA7T9smN8zGQZbRtzinzL%2BGZgSbMgjXg0du%2BQnP1HC3vjt4LkxVjlPtPZGD6F2Ik88JxFi3M1E26LSJoooT4%2BszOgrxupe75GmugyU3F2WlRY%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -6623,6 +6742,20 @@
           "name": "notebooksbilliger.de",
           "price": "89,99 €",
           "link": "https://www.awin1.com/pclick.php?p=45762434677&a=3110253&m=11348"
+        }
+      ]
+    },
+    "adata-xpg-starker-air-btf-black": {
+      "id": "adata-xpg-starker-air-btf-black",
+      "name": "Adata XPG STARKER AIR BTF Black",
+      "brand": "Adata",
+      "kategorie": "gehaeuse",
+      "image": "https://media2.nbb-cdn.de/images/products/starker_air_btf_black_2_light1732247078.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "58,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=45852783836&a=3110253&m=11348"
         }
       ]
     },
@@ -6900,8 +7033,8 @@
         },
         {
           "name": "eBay",
-          "price": "129,00 €",
-          "link": "https://www.ebay.de/itm/880186278944?_skw=Verbatim+Pocket&hash=itemccef30c420%3Ag%3A6A8AAeSwsk5rGm8w&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "117,85 €",
+          "link": "https://www.ebay.de/itm/198861092063?_skw=Verbatim+Pocket&hash=item2e4d0b74df%3Ag%3AjZMAAeSwuzprG7J2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -6999,8 +7132,8 @@
         },
         {
           "name": "eBay",
-          "price": "79,99 €",
-          "link": "https://www.ebay.de/itm/236818409819?_skw=Wacom+One+pen+tablet+small&hash=item37237a295b%3Ag%3An00AAeSwYHhqqogO&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "127,00 €",
+          "link": "https://www.ebay.de/itm/900117684909?_skw=Wacom+One+pen+tablet+small&hash=itemd19331e2ad%3Ag%3AWp8AAeSwerdrBYJS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -7526,7 +7659,7 @@
         {
           "name": "eBay",
           "price": "28,99 €",
-          "link": "https://www.ebay.de/itm/880037792863?_skw=Dicota+Eco+Multi+Plus+SCALE+14-15.6%22&hash=itemcce6570c5f%3Ag%3A5-wAAeSwK9trGnOa&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/880037792863?_skw=Dicota+Eco+Multi+Plus+SCALE+14-15.6%22&hash=itemcce6570c5f%3Ag%3Adi0AAeSwy2BrJLvi&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -7837,20 +7970,6 @@
         }
       ]
     },
-    "hyperx-cloudx-stinger-2-core": {
-      "id": "hyperx-cloudx-stinger-2-core",
-      "name": "HyperX CloudX Stinger 2 Core",
-      "brand": "HyperX",
-      "kategorie": "headset",
-      "image": "https://media2.nbb-cdn.de/images/products/CloudXBlack_1_c6b7.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "24,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=43996818715&a=3110253&m=11348"
-        }
-      ]
-    },
     "vale-micathermic-heater": {
       "id": "vale-micathermic-heater",
       "name": "VALE Micathermic Heater",
@@ -7957,6 +8076,25 @@
           "name": "notebooksbilliger.de",
           "price": "28,99 €",
           "link": "https://www.awin1.com/pclick.php?p=34253816689&a=3110253&m=11348"
+        }
+      ]
+    },
+    "philips-273s1": {
+      "id": "philips-273s1",
+      "name": "Philips 273S1",
+      "brand": "Philips",
+      "kategorie": "bildschirme",
+      "image": "https://media2.nbb-cdn.de/images/products/b1857ac416224c5192d1b012008d47e2_9632.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "179,74 €",
+          "link": "https://www.awin1.com/pclick.php?p=40783901493&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "230,00 €",
+          "link": "https://www.ebay.de/itm/227664492615?_skw=Philips+273S1&hash=item3501dc7847%3Ag%3AEMsAAeSweGNrImgR&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8116,8 +8254,8 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "9,99 €",
-          "link": "https://www.ebay.de/itm/137263450831?_skw=Samsung+25W+Schnellladeger%C3%A4t&hash=item1ff58a0acf%3Ag%3AmV0AAeSwIk9rB2GM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "8,90 €",
+          "link": "https://www.ebay.de/itm/237243172588?_skw=Samsung+25W+Schnellladeger%C3%A4t&hash=item373ccb86ec%3Ag%3AVikAAeSwgc9rHKJE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -8337,14 +8475,14 @@
       "image": "https://media2.nbb-cdn.de/images/products/nf_a12_x_25_chromax_black_swap_1_1_dfe2.jpg?size=400",
       "shops": [
         {
-          "name": "eBay",
-          "price": "29,00 €",
-          "link": "https://www.ebay.de/itm/880078142081?_skw=Noctua+NF-A12x25+PWM&hash=itemcce8beba81%3Ag%3AkZsAAeSwNLBq6ZIw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKGMXlW5SEFAxTKkBzZCKKejfzz3gW1zgTcWTn6%2BAdxy1B5uN%2BO3vmigqi9EIqaychBPuR2IO6EbAqPo8mj8tpBb2saBAK9zFPhqltoEjvXcaM89psV9GD93ObghSKTOZY7wISm46zPSb%2FmO0jIih%2FZb3U5fY%2F%2BpiyJgA4FWyyk1ULB5oR6VW0YQCIlhXJFEwIfaTLXG7WnFacco2qua%2BstT5RtNZoLeKHQ6Vq2XrPAaGe19ESMOAhXfwpkCv0FywXSEcCuDPGGLra%2BKYCdLVUnH0ocNy%2B5GJt7WlTb4upQvw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
-        {
           "name": "notebooksbilliger.de",
           "price": "32,80 €",
           "link": "https://www.awin1.com/pclick.php?p=34589719721&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "38,92 €",
+          "link": "https://www.ebay.de/itm/205930392672?_skw=Noctua+NF-A12x25+PWM&hash=item2ff2686c60%3Ag%3An08AAeSwnahqyPaK&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8699,6 +8837,25 @@
         }
       ]
     },
+    "philips-24b2g5200-00": {
+      "id": "philips-24b2g5200-00",
+      "name": "Philips 24B2G5200/00",
+      "brand": "Philips",
+      "kategorie": "bildschirme",
+      "image": "https://media2.nbb-cdn.de/images/products/99f370044529456ea5bbb1ce00a3cc11_b6f0.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "175,52 €",
+          "link": "https://www.awin1.com/pclick.php?p=46257974497&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "192,85 €",
+          "link": "https://www.ebay.de/itm/198843990205?_skw=Philips+24B2G5200%2F00&hash=item2e4c0680bd%3Ag%3AIx0AAeSwZpZrEnAx&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
     "nedis-usb-2-0-verlaengerungskabel-a-stecker": {
       "id": "nedis-usb-2-0-verlaengerungskabel-a-stecker",
       "name": "Nedis USB 2.0-Verlängerungskabel A-Stecker",
@@ -8902,8 +9059,8 @@
         },
         {
           "name": "eBay",
-          "price": "71,99 €",
-          "link": "https://www.ebay.de/itm/206643667734?_skw=Verbatim+8GB+DDR4-3200+SODIMM&hash=item301cec2316%3Ag%3AndUAAeSw2qdrBrvb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "71,40 €",
+          "link": "https://www.ebay.de/itm/327292946225?_skw=Verbatim+8GB+DDR4-3200+SODIMM&hash=item4c342e0731%3Ag%3AU8EAAeSwmH9p4wys&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJQC87a%2F3p0rJuFCjfFgY7Yz2G%2BE6D6bKzGnNR8fLbPxoASjZQ3cf2bqZlVm5X2RjF0tBRg0B%2B311xvYbhL2EJzQlN68pKKl%2BnkDvuakAyjxmCbXhpi0kXkDzAhA3VacwRDGFcxDQ9aRf1X5EsliEvJ3dUXvzP9GWvbUQGX%2BTxpOyQUBwwGwz4vcFFM382HhEbdVsc%2BBvJ6jfvqaYJATl1QDa4AQzBVRUGSS%2FbINtPLMGPVNFZtlhsays9Ij9XYEvZDKNcH7whyNn4PPTxQ%2F8eXbRhGN8Mw86u6CpQsn5TBizXNYkgTybHAUg3f3cLs92g%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -9021,25 +9178,6 @@
         }
       ]
     },
-    "surface-go-type-cover-schwarz": {
-      "id": "surface-go-type-cover-schwarz",
-      "name": "Surface Go Type Cover schwarz",
-      "brand": "Surface",
-      "kategorie": "tastaturen",
-      "image": "https://media2.nbb-cdn.de/images/products/dced7f32ea3840c9b56aac168bc6394d_b5fb.png?size=400",
-      "shops": [
-        {
-          "name": "eBay",
-          "price": "69,99 €",
-          "link": "https://www.ebay.de/itm/840224197115?_skw=Surface+Go+Type+Cover+schwarz&hash=itemc3a143c9fb%3Ag%3A7tsAAeSwi0hq2K9x&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
-        {
-          "name": "notebooksbilliger.de",
-          "price": "72,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=43700417630&a=3110253&m=11348"
-        }
-      ]
-    },
     "be-quiet-light-loop-io-lcd-240mm-white": {
       "id": "be-quiet-light-loop-io-lcd-240mm-white",
       "name": "be quiet! LIGHT LOOP IO LCD 240mm White",
@@ -9112,7 +9250,7 @@
         {
           "name": "eBay",
           "price": "38,99 €",
-          "link": "https://www.ebay.de/itm/880064248113?_skw=Rapoo+Kabellose+Multi-Mode-Maus+%22MT760M%22&hash=itemcce7eab931%3Ag%3ARjsAAeSw54Vq5GHC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/880204922665?_skw=Rapoo+Kabellose+Multi-Mode-Maus+%22MT760M%22&hash=itemccf04d3f29%3Ag%3ArAwAAeSwoydrH7f6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -10844,7 +10982,7 @@
         {
           "name": "eBay",
           "price": "202,99 €",
-          "link": "https://www.ebay.de/itm/840164250350?_skw=Verbatim+Store+%27n%27+Go+Gen2+4TB+Schwarz&hash=itemc39db112ee%3Ag%3A8D8AAeSwPQFrF9Cj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/840164250350?_skw=Verbatim+Store+%27n%27+Go+Gen2+4TB+Schwarz&hash=itemc39db112ee%3Ag%3AWH8AAeSwi2lrIc8t&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11547,6 +11685,25 @@
         }
       ]
     },
+    "satechi-usb-c-magnetic-fast-charging-cable-for-apple": {
+      "id": "satechi-usb-c-magnetic-fast-charging-cable-for-apple",
+      "name": "Satechi USB-C Magnetic Fast Charging Cable for Apple",
+      "brand": "Satechi",
+      "kategorie": "computer-setup-kabel",
+      "image": "https://media2.nbb-cdn.de/images/products/112928_Satechi_USB-C_Magnetic_Fast_Charging_Cable_for_Apple_Watch_01_1290.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "34,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=40291557510&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "46,69 €",
+          "link": "https://www.ebay.de/itm/357633007318?_skw=Satechi+USB-C+Magnetic+Fast+Charging+Cable+for+Apple&hash=item5344969ed6%3Ag%3AtBYAAeSwrXtqNIjv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
     "ugreen-nexode-pro-x703-gan-fast-charger-30w": {
       "id": "ugreen-nexode-pro-x703-gan-fast-charger-30w",
       "name": "Ugreen Nexode Pro X703 GaN Fast Charger 30W",
@@ -11580,7 +11737,7 @@
         },
         {
           "name": "eBay",
-          "price": "165,99 €",
+          "price": "152,99 €",
           "link": "https://www.ebay.de/itm/880037416725?_skw=Xerox+B230+Laserdrucker+S%2FW+Xerox+B230%2FDNI&hash=itemcce6514f15%3Am%3AmwCmfMxd1_5MS8FvVij0Akg&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -11907,6 +12064,25 @@
         }
       ]
     },
+    "samsung-odyssey-oled-g9-s49dg954su": {
+      "id": "samsung-odyssey-oled-g9-s49dg954su",
+      "name": "Samsung Odyssey OLED G9 S49DG954SU",
+      "brand": "Samsung",
+      "kategorie": "bildschirme",
+      "image": "https://media2.nbb-cdn.de/images/products/ch-odyssey-oled-g9-g95sd-ls49dg954suxen-544154260_1a64.jpg?size=400",
+      "shops": [
+        {
+          "name": "eBay",
+          "price": "839,90 €",
+          "link": "https://www.ebay.de/itm/306783894568?_skw=Samsung+Odyssey+OLED+G9+S49DG954SU&hash=item476dbebc28%3Ag%3Aj3kAAeSwx-5pmlLB&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
+          "name": "notebooksbilliger.de",
+          "price": "949,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=46572850098&a=3110253&m=11348"
+        }
+      ]
+    },
     "thermaltake-th360-v2-ultra-argb": {
       "id": "thermaltake-th360-v2-ultra-argb",
       "name": "Thermaltake TH360 V2 Ultra ARGB",
@@ -12032,25 +12208,6 @@
           "name": "eBay",
           "price": "599,99 €",
           "link": "https://www.ebay.de/itm/206644306067?_skw=Acer+H6815P+4K-Beamer&hash=item301cf5e093%3Ag%3AwxEAAeSw5GlrIeyz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
-    "laptops-apple-macbook-air-13-m4": {
-      "id": "laptops-apple-macbook-air-13-m4",
-      "name": "Apple MacBook Air 13 M4",
-      "brand": "Apple",
-      "kategorie": "laptops",
-      "image": "https://media2.nbb-cdn.de/images/products/MacBook_Air_13-in_Midnight_Pure_Front_Print__USEN_46d3.jpg?size=400",
-      "shops": [
-        {
-          "name": "eBay",
-          "price": "957,00 €",
-          "link": "https://www.ebay.de/itm/117567374299?_skw=Apple+MacBook+Air+13+M4&hash=item1b5f8fc3db%3Ag%3ATAcAAeSw%7EG1rFS8%7E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
-        {
-          "name": "notebooksbilliger.de",
-          "price": "1149,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=44133771657&a=3110253&m=11348"
         }
       ]
     },
@@ -13651,25 +13808,6 @@
         }
       ]
     },
-    "gigabyte-b760m-h-v2": {
-      "id": "gigabyte-b760m-h-v2",
-      "name": "Gigabyte B760M H V2",
-      "brand": "Gigabyte",
-      "kategorie": "mainboards",
-      "image": "https://media2.nbb-cdn.de/images/products/a7bf8609db091205-l_49fa.webp?size=400",
-      "shops": [
-        {
-          "name": "eBay",
-          "price": "66,19 €",
-          "link": "https://www.ebay.de/itm/198754361870?_skw=Gigabyte+B760M+H+V2&hash=item2e46aee20e%3Ag%3AHRsAAeSwdy1q4yrS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
-        {
-          "name": "notebooksbilliger.de",
-          "price": "71,50 €",
-          "link": "https://www.awin1.com/pclick.php?p=44329187201&a=3110253&m=11348"
-        }
-      ]
-    },
     "msi-b550m-p": {
       "id": "msi-b550m-p",
       "name": "MSI B550M-P",
@@ -13845,7 +13983,7 @@
         },
         {
           "name": "eBay",
-          "price": "20,85 €",
+          "price": "22,85 €",
           "link": "https://www.ebay.de/itm/147723917092?_skw=Displex+Real+Glass+MM+Apple+iPhone+16e%2F17e&hash=item2265081724%3Ag%3AxtEAAeSw5mFrG8WE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -14899,7 +15037,7 @@
         {
           "name": "eBay",
           "price": "132,99 €",
-          "link": "https://www.ebay.de/itm/880037369752?_skw=Verbatim+Store+%27n%27+Save+Gen2+2TB+Schwarz&hash=itemcce6509798%3Ag%3Az24AAeSweddrG2Vx&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/880037369752?_skw=Verbatim+Store+%27n%27+Save+Gen2+2TB+Schwarz&hash=itemcce6509798%3Ag%3AwNIAAeSwgyFrIW5p&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
