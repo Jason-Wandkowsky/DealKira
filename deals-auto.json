@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-20",
+  "stand": "2026-12-21",
   "deals": [
     {
       "vorher": "109,00 €",
@@ -986,15 +986,6 @@
       "preis": "19,67 €"
     },
     {
-      "vorher": "70,69 €",
-      "rabatt": 23,
-      "seit": "2026-11-20",
-      "vergleich_ab": "2026-11-03",
-      "id": "mycenter-lizenzen-std-plus-2027-5-lizenzen",
-      "shop": "notebooksbilliger.de",
-      "preis": "54,68 €"
-    },
-    {
       "vorher": "51,90 €",
       "rabatt": 23,
       "seit": "2026-12-15",
@@ -1578,15 +1569,6 @@
       "id": "fractal-design-summit-ambience-blackout-tg",
       "shop": "notebooksbilliger.de",
       "preis": "169,99 €"
-    },
-    {
-      "vorher": "358,95 €",
-      "rabatt": 17,
-      "seit": "2026-11-20",
-      "vergleich_ab": "2026-10-28",
-      "id": "wacom-intuos-pro-pen-tablet-medium-stifttablett",
-      "shop": "notebooksbilliger.de",
-      "preis": "299,00 €"
     },
     {
       "vorher": "11,99 €",
@@ -2310,15 +2292,6 @@
       "preis": "126,60 €"
     },
     {
-      "vorher": "97,29 €",
-      "rabatt": 12,
-      "seit": "2026-11-20",
-      "vergleich_ab": "2026-10-31",
-      "id": "aoc-24g50f",
-      "shop": "notebooksbilliger.de",
-      "preis": "85,98 €"
-    },
-    {
       "vorher": "109,29 €",
       "rabatt": 12,
       "seit": "2026-12-04",
@@ -2487,15 +2460,6 @@
       "id": "ubiquiti-g5-professional",
       "shop": "notebooksbilliger.de",
       "preis": "318,80 €"
-    },
-    {
-      "vorher": "899,00 €",
-      "rabatt": 11,
-      "seit": "2026-11-20",
-      "vergleich_ab": "2026-10-28",
-      "id": "optoma-hz151x-full-hd-laser-beamer-mit-5-000",
-      "shop": "notebooksbilliger.de",
-      "preis": "799,00 €"
     },
     {
       "vorher": "78,15 €",
@@ -3595,15 +3559,6 @@
       "preis": "839,00 €"
     },
     {
-      "vorher": "699,00 €",
-      "rabatt": 7,
-      "seit": "2026-11-20",
-      "vergleich_ab": "2026-10-28",
-      "id": "optoma-hz41hdr-full-hd-laser-beamer-mit-4-400",
-      "shop": "notebooksbilliger.de",
-      "preis": "649,00 €"
-    },
-    {
       "vorher": "1499,00 €",
       "rabatt": 7,
       "seit": "2026-11-25",
@@ -3890,15 +3845,6 @@
       "preis": "1499,99 €"
     },
     {
-      "vorher": "94,99 €",
-      "rabatt": 6,
-      "seit": "2026-11-20",
-      "vergleich_ab": "2026-10-28",
-      "id": "msi-geforce-gt-1030-2ghd4-lp-oc",
-      "shop": "notebooksbilliger.de",
-      "preis": "89,00 €"
-    },
-    {
       "vorher": "169,99 €",
       "rabatt": 6,
       "seit": "2026-12-17",
@@ -4081,15 +4027,6 @@
       "id": "reolink-floodlight-series-f850w",
       "shop": "notebooksbilliger.de",
       "preis": "209,99 €"
-    },
-    {
-      "vorher": "319,00 €",
-      "rabatt": 6,
-      "seit": "2026-11-20",
-      "vergleich_ab": "2026-10-28",
-      "id": "optoma-h190x-heller-hd-ready-home-entertainment-projektor",
-      "shop": "notebooksbilliger.de",
-      "preis": "299,00 €"
     },
     {
       "vorher": "89,90 €",
@@ -5171,7 +5108,7 @@
         },
         {
           "name": "eBay",
-          "price": "512,99 €",
+          "price": "981,99 €",
           "link": "https://www.ebay.de/itm/840046550817?_skw=Mova+Z60+Ultra+Roller+Standalone&hash=itemc396ad1f21%3Ag%3AZkQAAeSwXm9rBxGR&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -6606,7 +6543,7 @@
         {
           "name": "eBay",
           "price": "434,99 €",
-          "link": "https://www.ebay.de/itm/377717553118?_skw=aosu+SolarCam+T2+Ultra&hash=item57f1b877de%3Ag%3AQVQAAeSw1%7ENqftjH&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLSKV8mVU5mLjqxS29ENys4dyiYJGADUTIl4EhJCN1tt2j7SGQPiLlYr52GLSU1i4RqdMsQWhorNaRi22yJAsKg3IIaquhm99vcVQhMQLONV8%2FnbCyauCmjVee1lyuPxb%2BbLMISqt8MqIHmdC8XoPtonBPru5EUJnmuBAnJH9g1g6x%2BckXknhTBYe4H37KoZacPgAvgGOp9Pzwi8cfQnWrWs8A6H6OoRhGZBCAjAev82lAiG0Nvqw5hNUlwPz8t3L%2BntjrsitCNBC4eej6S7RW8pSSZSiQz5LZowUi1Sc9gBETn7PG3N1Wnm4L2wMwINvk%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/377717553118?_skw=aosu+SolarCam+T2+Ultra&hash=item57f1b877de%3Ag%3AQVQAAeSw1%7ENqftjH&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLSKV8mVU5mLjqxS29ENys4dyiYJGADUTIl4EhJCN1tt2j7SGQPiLlYr52GLSU1i4RqdMsQWhorNaRi22yJAsKg3IIaquhm99vcVQhMQLONV8%2FnbCyauCmjVee1lyuPxb9a4U4%2B%2FKRKCe6zfMEbOVxlhfdbaLLguEo6%2BhXNbIBeXCJL%2BQDAtyz7EbIQbzxgbsYA79HZFoyKfIxehCRtq%2BJVngrP1OtAsV%2FtgbA9gGB4abZDHJYaOSUEoHoQdBI8UQuO8UR4k9iZNTYwpCkb21DSF9GiQK%2F92pTN%2FcZ50Fvwza6xqvit7kfuPB0XC3aZQcM%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -6969,20 +6906,6 @@
         }
       ]
     },
-    "mycenter-lizenzen-std-plus-2027-5-lizenzen": {
-      "id": "mycenter-lizenzen-std-plus-2027-5-lizenzen",
-      "name": "myCenter Lizenzen std/plus 2027 5 Lizenzen",
-      "brand": "myCenter",
-      "kategorie": "software",
-      "image": "https://media2.nbb-cdn.de/images/products/myCenter_Intranetlizenz_ESD_87d8.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "54,68 €",
-          "link": "https://www.awin1.com/pclick.php?p=46575851127&a=3110253&m=11348"
-        }
-      ]
-    },
     "corsair-k55-core-tkl-rgb": {
       "id": "corsair-k55-core-tkl-rgb",
       "name": "Corsair K55 CORE TKL RGB",
@@ -7172,8 +7095,8 @@
         },
         {
           "name": "eBay",
-          "price": "14,99 €",
-          "link": "https://www.ebay.de/itm/366847251607?_skw=Nedis+Telefonkabel&hash=item5569ccd497%3Ag%3A2wEAAeSwUCJrH7wG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "28,00 €",
+          "link": "https://www.ebay.de/itm/298496559517?_skw=Nedis+Telefonkabel&hash=item457fc8099d%3Ag%3Aq%7EgAAeSwrBNqURjz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8266,20 +8189,6 @@
         }
       ]
     },
-    "wacom-intuos-pro-pen-tablet-medium-stifttablett": {
-      "id": "wacom-intuos-pro-pen-tablet-medium-stifttablett",
-      "name": "Wacom Intuos Pro Pen Tablet Medium Stifttablett",
-      "brand": "Wacom",
-      "kategorie": "grafiktabletts",
-      "image": "https://media2.nbb-cdn.de/images/products/uwbufuyhxtjfmhshzu4h_379d.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "299,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=43317065179&a=3110253&m=11348"
-        }
-      ]
-    },
     "samsung-schnellladegeraet": {
       "id": "samsung-schnellladegeraet",
       "name": "Samsung Schnellladegerät",
@@ -8778,7 +8687,7 @@
         {
           "name": "eBay",
           "price": "7,24 €",
-          "link": "https://www.ebay.de/itm/394612086201?_skw=Nedis+USB+2.0-Verl%C3%A4ngerungskabel+A-Stecker&hash=item5be0b695b9%3Ag%3AR1gAAOSwJLVm2K4C&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiIl8uEGFhziFbcPir0YY00FVe8lWcnEoVuhu7JMXqLlOSKeZSTgERRfmoM1ser7poO3z%2FgHIWxNDcgnMUw6Gh7HyEBzLY7p6BPw6IOqGVX34tJ3NOahn%2FKvm8cfbnK%2FPkkgEraJPjkyimrbF4k2NBLvOE7KSIyEvdwxYvtaqUiWoUQMRSvxzApHOCvXNBUcziq52%2FuSne6CVX%2BITzRieFebZe6NS53S2vYGDwx0SBaJypM5YZDaNWLLAlvrTN3fnsR3U%2B6TYXjKf8kDU9ooQkboUqLUJnA9oBfLgOvAX4fUaYLiU1taR24TeGpJtO0lRu1YSFxRSvOV40Je5TPf6VSD&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/394612086201?_skw=Nedis+USB+2.0-Verl%C3%A4ngerungskabel+A-Stecker&hash=item5be0b695b9%3Ag%3AR1gAAOSwJLVm2K4C&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiIl8uEGFhziFbcPir0YY00FVe8lWcnEoVuhu7JMXqLlOSKeZSTgERRfmoM1ser7poO3z%2FgHIWxNDcgnMUw6Gh7HyEBzLY7p6BPw6IOqGVX34tJ3NOahn%2FKvm8cfbnK%2FPkloZTAWE58AvnKubLsvD2LP%2BoyNVWT2uM2DGoioY%2BdmZHKOqvwEhjAm4qXZ74NpP3pDteVAaOgJr%2BEWSDsX9moVPlzw95gSiprSUE4Dk9Ey2A0kRMFfm1jqcghToSIv8wSirQ7llNHtcSeyvs1H3kZaiEuZVC4IU2p1G8MAdF4TBnW%2BMCHFQH9JObw1w1mYs9lsPNb3vNdlXNhsAUtY1wMJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -9023,7 +8932,7 @@
         },
         {
           "name": "eBay",
-          "price": "39,99 €",
+          "price": "44,99 €",
           "link": "https://www.ebay.de/itm/900106815404?_skw=Magix+Photostory+Deluxe+2027&hash=itemd1928c07ac%3Ag%3AOxgAAeSweipq%7EV-t&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -9871,25 +9780,6 @@
         }
       ]
     },
-    "aoc-24g50f": {
-      "id": "aoc-24g50f",
-      "name": "AOC 24G50F",
-      "brand": "AOC",
-      "kategorie": "bildschirme",
-      "image": "https://media2.nbb-cdn.de/images/products/49ffca2cbd84ac0de28830dfb7e7a2cd961c80c1-3840x3840.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "85,98 €",
-          "link": "https://www.awin1.com/pclick.php?p=45938449353&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "94,99 €",
-          "link": "https://www.ebay.de/itm/206644103120?_skw=AOC+24G50F&hash=item301cf2c7d0%3Ag%3Am30AAeSw8OxrIZed&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "deepcool-cg530u-4f": {
       "id": "deepcool-cg530u-4f",
       "name": "DeepCool CG530U 4F",
@@ -10251,25 +10141,6 @@
           "name": "notebooksbilliger.de",
           "price": "318,80 €",
           "link": "https://www.awin1.com/pclick.php?p=36347762491&a=3110253&m=11348"
-        }
-      ]
-    },
-    "optoma-hz151x-full-hd-laser-beamer-mit-5-000": {
-      "id": "optoma-hz151x-full-hd-laser-beamer-mit-5-000",
-      "name": "Optoma HZ151X Full HD Laser Beamer mit 5.000",
-      "brand": "Optoma",
-      "kategorie": "projektoren",
-      "image": "https://media2.nbb-cdn.de/images/products/HZ151X-3-300dpi_7ef7.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "799,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=44691315256&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "872,99 €",
-          "link": "https://www.ebay.de/itm/880037836579?_skw=Optoma+HZ151X+Full+HD+Laser+Beamer+mit+5.000&hash=itemcce657b723%3Ag%3AxY8AAeSw9XNrH9cU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11645,7 +11516,7 @@
         {
           "name": "eBay",
           "price": "246,99 €",
-          "link": "https://www.ebay.de/itm/880039030346?_skw=MSI+PRO+16T+10M-228XDE+All-in-One&hash=itemcce669ee4a%3Ag%3Ab4EAAeSw5DVrIYn5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/880039030346?_skw=MSI+PRO+16T+10M-228XDE+All-in-One&hash=itemcce669ee4a%3Ag%3AD3YAAeSwC5RrJPQG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -12505,8 +12376,8 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "17,68 €",
-          "link": "https://www.ebay.de/itm/147712815050?_skw=Logitech+M240+Silent+Bluetooth-Maus+Rose&hash=item22645eafca%3Ag%3Amf8AAeSwxKprEdw%7E&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiLDhDAsSE7qzGMmxDx9xJ5Aee%2Bwai8vfykBRDUtSI0cbwLHbrAxYEfXM0ZDxKc8r9mHH2rIqx0VGOiWSkuDYyDlu58ZcuckfTzarA6KqSzmtaZZ1mmdSlBaLF7Mqrkq8AXa3%2F7DAmskM6R9ngDzIpHdYkpB4ALwrl2B1tFIPWNtoIcmUFcFbVgAxSJO%2BxBK0Ef5aWUqcQfbsstvam8Lo8WTFHSE6RjI4qQ1K5rndxrrL1mOVwTv56UzXiIYNHdFn4qBpPRBkWkI1PTz0lXKpw6VvHA6VqJDrE7FtPklGU6kmVamIR3WwmSp8kOS7Y07s080deNyZn4b0NizHJnGmM7f&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "17,35 €",
+          "link": "https://www.ebay.de/itm/920268939050?_skw=Logitech+M240+Silent+Bluetooth-Maus+Rose&hash=itemd6444d9f2a%3Ag%3Amn8AAeSwEUhrJSTv&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiKk9Wxz1pQYfPIrtj2fBGJB8IS%2Fqn305jmNIKa6NTHnX9%2Byp4ddOjPatklI6t8%2BHL5%2BVJhXSCC76gwEEW4UpDUHnUbwuy3myS8EmToUEOU9U4sQTasQVKITtOoOltcRaxgmNIuhydKDOl6fIKt14q4OTnXRf6Gm5IVH5llcOoziIh%2F0CXFskIENUfefFZB6RHaRWk6pe3M4EXejyi3fKZqCZdgZxlS4Y1AaJBZDR7g9e99l5k82SE1FBEgShqYeZMk7RHzLiHrB5gHVaygKv3Kb440wF8aQnXM7fw0%2Fh9fjMU%2BmA2GLlG3GdZgMeywGmAAxSMP0XsztUDp%2BClegf8w8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -12611,25 +12482,6 @@
           "name": "notebooksbilliger.de",
           "price": "839,00 €",
           "link": "https://www.awin1.com/pclick.php?p=42445768002&a=3110253&m=11348"
-        }
-      ]
-    },
-    "optoma-hz41hdr-full-hd-laser-beamer-mit-4-400": {
-      "id": "optoma-hz41hdr-full-hd-laser-beamer-mit-4-400",
-      "name": "Optoma HZ41HDR Full HD Laser Beamer mit 4.400",
-      "brand": "Optoma",
-      "kategorie": "projektoren",
-      "image": "https://media2.nbb-cdn.de/images/products/HZ41HDR-9-300dpi_6f30.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "649,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=44691315257&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "708,99 €",
-          "link": "https://www.ebay.de/itm/840045263357?_skw=Optoma+HZ41HDR+Full+HD+Laser+Beamer+mit+4.400&hash=itemc3969979fd%3Ag%3AIX0AAeSwLuRqvw79&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -12930,7 +12782,7 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "1182,69 €",
+          "price": "1207,69 €",
           "link": "https://www.ebay.de/itm/940158738808?_skw=MacBook+Pro&hash=itemdae5d3e178%3Ag%3AUYkAAeSw4cBrGqNZ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
@@ -13238,25 +13090,6 @@
         }
       ]
     },
-    "msi-geforce-gt-1030-2ghd4-lp-oc": {
-      "id": "msi-geforce-gt-1030-2ghd4-lp-oc",
-      "name": "MSI GeForce GT 1030 2GHD4 LP OC",
-      "brand": "MSI",
-      "kategorie": "grafikkarten",
-      "image": "https://media2.nbb-cdn.de/images/products/V809-2825R_01_0095.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "89,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=45858503262&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "121,04 €",
-          "link": "https://www.ebay.de/itm/157670394329?_skw=MSI+GeForce+GT+1030+2GHD4+LP+OC&hash=item24b5e349d9%3Ag%3Ax40AAeSwmE9qebQP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "lenovo-thinkpad-dual-mode-wireless-anc-8550-usb-a": {
       "id": "lenovo-thinkpad-dual-mode-wireless-anc-8550-usb-a",
       "name": "Lenovo ThinkPad Dual-Mode Wireless ANC 8550 USB-A",
@@ -13459,8 +13292,8 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "675,95 €",
-          "link": "https://www.ebay.de/itm/116704555506?_skw=Microsoft+Surface+Pro&hash=item1b2c2231f2%3Ag%3AfMsAAOSw4bVn0s5S&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLGwbPb6s9%2FUR%2F2Xrs%2F2OZQXCpd8teMgNT4NtLJuE9DkoMdOlVP%2BKCof%2Bp6ub7PcfnXFSSEQ5yIrbUP5dB4Gsp%2FSVf0ZUGSBfjQcPyKvkMylxhzSpboXdja3mtxIzNDZ%2FeZDEJ84BvD6vHn3azRigLKM0DsnTMwyI1m31nPHxeLwkhJMrYosqDGHKoNlAdfabzr5zGSJKQsIwthYmr7eXU1g%2BFWIuSStv99l4n103ZQatu1YarlfWuDZpa24pRuawOr82S26NO9T4eaUIiDYCCkUPWFxuuDck%2BFzhClGPfl4w%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "627,69 €",
+          "link": "https://www.ebay.de/itm/116846601143?_skw=Microsoft+Surface+Pro&hash=item1b3499a3b7%3Ag%3AnW8AAeSwqIpo%7Ek%7En&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -13592,8 +13425,8 @@
         },
         {
           "name": "eBay",
-          "price": "93,99 €",
-          "link": "https://www.ebay.de/itm/840044977559?_skw=MSI+B550M-P&hash=itemc396951d97%3Ag%3ArxgAAeSwvFJqkECZ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "161,99 €",
+          "link": "https://www.ebay.de/itm/287801072877?_skw=MSI+B550M-P&hash=item430247dced%3Ag%3AomsAAeSwGs5rIiaP&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIPpYiWlGeX6MC1b12hS6uu--%2BQf6FXJDayrg%2BJeUbQTfsoQnz4FS7Ce1LS0v2LqWIpii2lwyPs9sPjCHnfN6TEFaimcSLsZpcXRPG52JDS00yB6As8SnJ%2BttcUBQ1GjQoqXejRXdOkdBXzxIieGTINc89V5neio0JcmW9D2MJbZ9OcFeS1P2%2FEZFNe8%2Bqf9X5%2Bi%2FSJ60AaZICUxXk5gkaWN6AQ%2BeT1aqeXITwsgO%2F%2BAHgCY2apL2fDz6%2BC3bEl9ajHjf%2BoUEwUmk82qggqSDqVQkjgNLZq9X%2FwX66cecuKXA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -13605,14 +13438,14 @@
       "image": "https://media2.nbb-cdn.de/images/products/msi-pro_b850-p_wifi-box_cf2b.jpg?size=400",
       "shops": [
         {
+          "name": "eBay",
+          "price": "133,99 €",
+          "link": "https://www.ebay.de/itm/407438868366?_skw=MSI+PRO+B850-P+WIFI&hash=item5edd3fbf8e%3Ag%3AWpAAAeSwwR9rI24w&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
           "name": "notebooksbilliger.de",
           "price": "169,00 €",
           "link": "https://www.awin1.com/pclick.php?p=40102070396&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "184,99 €",
-          "link": "https://www.ebay.de/itm/206642917621?_skw=MSI+PRO+B850-P+WIFI&hash=item301ce0b0f5%3Ag%3A-NQAAeSwt6BrIZiF&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -13651,25 +13484,6 @@
           "name": "eBay",
           "price": "249,99 €",
           "link": "https://www.ebay.de/itm/128001609296?_skw=Reolink+Floodlight+Series+F850W&hash=item1dcd7d8e50%3Ag%3ADb4AAeSw03hqavka&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJubqr8kXPn9Y%2FoHVkgRczeKc9osyCR22G02DHdmqWW2Rk61XshT%2FoU1xySz%2BZQg0hhPAiu7ajoWgote%2BNGCObArmXX3nvNqJv5yL%2FAdt2O1cThUg9wmiEehBkWyXzUGQwK8hsBGO6WQP7j54YW8HEWbejP1kd9AY%2Fib8CfjDS0c9scSNvgcPeFOygH%2Fm8PWsiJPjEZCpJpI7pruqtXOtqYvTI0RIChSbAXgERVGoNObfXhF%2F5d4O8NjdqXiY4Uz08v6f45dK1PSDnPBluYbFo0iQMArg%2F8SoAKV2wRII61CWc1jIww8CZTzu2XjUy38YY%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
-    "optoma-h190x-heller-hd-ready-home-entertainment-projektor": {
-      "id": "optoma-h190x-heller-hd-ready-home-entertainment-projektor",
-      "name": "Optoma H190X heller HD ready Home Entertainment Projektor",
-      "brand": "Optoma",
-      "kategorie": "projektoren",
-      "image": "https://media2.nbb-cdn.de/images/products/H190X-1-300dpi_b5cd.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "299,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=41517786326&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "326,99 €",
-          "link": "https://www.ebay.de/itm/206643139158?_skw=Optoma+H190X+heller+HD+ready+Home+Entertainment+Projektor&hash=item301ce41256%3Ag%3AfI8AAeSw5DVrIYxV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -13819,7 +13633,7 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "1003,99 €",
+          "price": "953,99 €",
           "link": "https://www.ebay.de/itm/840118172879?_skw=Logitech+Rally+Bar+Huddle&hash=itemc39af1fccf%3Ag%3ALToAAeSwzqFq9JOI&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
@@ -14307,7 +14121,7 @@
         {
           "name": "eBay",
           "price": "59,95 €",
-          "link": "https://www.ebay.de/itm/267874076793?_skw=Motorola+moto+buds+2+Violet+Ice&hash=item3e5e8a0879%3Ag%3A1w0AAeSwO4lrIqPy&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/267874076793?_skw=Motorola+moto+buds+2+Violet+Ice&hash=item3e5e8a0879%3Ag%3Aw8wAAeSwG-RrI6iT&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -14584,7 +14398,7 @@
         {
           "name": "eBay",
           "price": "195,99 €",
-          "link": "https://www.ebay.de/itm/206643154677?_skw=MSI+MAG+B850+GAMING+PLUS+MAX+WIFI&hash=item301ce44ef5%3Ag%3ABkcAAeSw6w5rIZdz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/206643154677?_skw=MSI+MAG+B850+GAMING+PLUS+MAX+WIFI&hash=item301ce44ef5%3Ag%3Ai1kAAeSwGUlrJLsW&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -15101,210 +14915,200 @@
   },
   "beliebt": [
     {
-      "id": "acer-travelmate-x4",
-      "name": "Acer TravelMate X4",
-      "brand": "Acer",
+      "id": "aoc-24p3qw",
+      "name": "AOC 24P3QW",
+      "brand": "AOC",
+      "kategorie": "bildschirme",
+      "image": "https://media2.nbb-cdn.de/images/products/AOC_Q27P3QW_2_f078.png?size=400",
+      "shops": [
+        {
+          "name": "eBay",
+          "price": "207,17 €",
+          "link": "https://www.ebay.de/itm/206403649559?_skw=AOC+24P3QW&hash=item300e9dc017%3Ag%3A8JEAAeSwq6Vq1io7&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiIhRBAdq15HByrTNpAIhaW0K%2BA3SYbvT8hENrXrE2tHZoe2l1TlyHYU%2B7sdP5OYdygv5VjOKvcO%2BThVH380q2eOhfkgDUzwR33v75bEpaSSwqCJGxbc%2FTSIT2jmgfTp6FeNcQIJKEBHuTp9ID0aKKe%2BNxm3QKQgrI%2BArcwMbqvV5MHPZuhjjFrt8XNhD%2BV4KGFvUqctTkwsTVIQ%2BDxJv%2BeuaLiX6VOtntdoZs4uM0BiQ0fOZnLrBvk%2FSAR1gieyAuDloP6UkBwDIoJrndqXu7Ox0Ep1F7Jff8V9dm5swrr4DQ%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
+          "name": "notebooksbilliger.de",
+          "price": "235,13 €",
+          "link": "https://www.awin1.com/pclick.php?p=46373186142&a=3110253&m=11348"
+        }
+      ]
+    },
+    {
+      "id": "thermaltake-toughpower-xt-snow-850w",
+      "name": "Thermaltake Toughpower XT Snow 850W",
+      "brand": "Thermaltake",
+      "kategorie": "netzteile",
+      "image": "https://media2.nbb-cdn.de/images/products/thermaltake-PS-TPX-0850FNFAGE-W-05.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "91,37 €",
+          "link": "https://www.awin1.com/pclick.php?p=45116462386&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "99,05 €",
+          "link": "https://www.ebay.de/itm/358748989738?_skw=Thermaltake+Toughpower+XT+Snow+850W&hash=item53871b292a%3Ag%3APLYAAeSwJTxrFhrN&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    {
+      "id": "hp-zbook-ultra-16-g3a-e81p7es",
+      "name": "HP ZBook Ultra 16 G3a E81P7ES",
+      "brand": "HP",
       "kategorie": "laptops",
-      "image": "https://media2.nbb-cdn.de/images/products/Gemini_Generated_Image_g51horg51horg51h_b267.jpg?size=400",
+      "image": "https://media2.nbb-cdn.de/images/products/1127509/01_ZBook_Ultra_G3a_16_Sundae_EclipseGray_Front.png?size=400",
       "shops": [
         {
           "name": "notebooksbilliger.de",
-          "price": "1245,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=43965546607&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "1330,00 €",
-          "link": "https://www.ebay.de/itm/227664487427?_skw=Acer+TravelMate+X4&hash=item3501dc6403%3Ag%3AgjkAAeSwEndrIoMo&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "3999,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=46393622891&a=3110253&m=11348"
         }
       ]
     },
     {
-      "id": "trust-gaming-gxt498w-forta",
-      "name": "Trust Gaming GXT498W Forta",
-      "brand": "Trust",
-      "kategorie": "headset",
-      "image": "https://media2.nbb-cdn.de/images/products/TrustGXT416SZiroxHeadset-white-01_9da9.png?size=400",
+      "id": "d-link-dub-1312-lan-adapter-usb-3-0-auf-gigabit-ethernet",
+      "name": "D-Link DUB-1312 LAN-Adapter USB 3.0 auf Gigabit-Ethernet",
+      "brand": "D-Link",
+      "kategorie": "computer-setup-kabel",
+      "image": "https://media2.nbb-cdn.de/images/products/D-Link_DUB-1312_Hero_9f50.jpg?size=400",
       "shops": [
-        {
-          "name": "eBay",
-          "price": "33,19 €",
-          "link": "https://www.ebay.de/itm/287660779792?_skw=Trust+Gaming+GXT498W+Forta&hash=item42f9eb2910%3Ag%3AGa4AAeSwld9q12AJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
-        {
-          "name": "notebooksbilliger.de",
-          "price": "52,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=41750496144&a=3110253&m=11348"
-        }
-      ]
-    },
-    {
-      "id": "canon-pg-575",
-      "name": "Canon PG-575",
-      "brand": "Canon",
-      "kategorie": "druckerzubehoer",
-      "image": "https://media2.nbb-cdn.de/images/products/25519192_2cXUCtqxxkAgTE_9bb4.jpg?size=400",
-      "shops": [
-        {
-          "name": "eBay",
-          "price": "14,99 €",
-          "link": "https://www.ebay.de/itm/336944440478?_skw=Canon+PG-575&hash=item4e7374249e%3Ag%3AZbYAAeSwfhRrIkGK&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
         {
           "name": "notebooksbilliger.de",
           "price": "21,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=43971881255&a=3110253&m=11348"
-        }
-      ]
-    },
-    {
-      "id": "scuf-valor-tmr-xbox-controller-weiss",
-      "name": "SCUF VALOR TMR XBOX Controller weiß",
-      "brand": "SCUF",
-      "kategorie": "gaming-controller",
-      "image": "https://media2.nbb-cdn.de/images/products/Corsair-505-178-06-010-WW-01.webp?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "92,35 €",
-          "link": "https://www.awin1.com/pclick.php?p=45762434678&a=3110253&m=11348"
-        }
-      ]
-    },
-    {
-      "id": "buhl-data-tax-2024",
-      "name": "Buhl Data tax 2024",
-      "brand": "Buhl",
-      "kategorie": "software",
-      "image": "https://media2.nbb-cdn.de/images/products/155843-PS_tax-2024_Front_8088.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "16,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=36652567040&a=3110253&m=11348"
+          "link": "https://www.awin1.com/pclick.php?p=39670396114&a=3110253&m=11348"
         },
         {
           "name": "eBay",
-          "price": "237,90 €",
-          "link": "https://www.ebay.de/itm/117280144564?_skw=Buhl+Data+tax+2024&hash=item1b4e70fcb4%3Ag%3AazIAAeSwO9BrIrmb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "31,99 €",
+          "link": "https://www.ebay.de/itm/840045803421?_skw=D-Link+DUB-1312+LAN-Adapter+USB+3.0+auf+Gigabit-Ethernet&hash=itemc396a1b79d%3Ag%3AOCwAAeSwwcdrIXu6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
     {
-      "id": "razer-atlas",
-      "name": "Razer Atlas",
-      "brand": "Razer",
-      "kategorie": "mauspads",
-      "image": "https://media2.nbb-cdn.de/images/products/Atlas__2023__Black_Render_02_92ba.jpg?size=400",
+      "id": "icy-box-dockingstation",
+      "name": "ICY BOX Dockingstation",
+      "brand": "ICY",
+      "kategorie": "dockingstations",
+      "image": "https://media2.nbb-cdn.de/images/products/IB-DK408-C41-3_dda6.jpg?size=400",
       "shops": [
         {
           "name": "eBay",
-          "price": "85,99 €",
-          "link": "https://www.ebay.de/itm/377685546158?_skw=Razer+Atlas&hash=item57efd014ae%3Ag%3A%7Eu8AAeSwVbBq4x43&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "42,89 €",
+          "link": "https://www.ebay.de/itm/227666802318?_skw=ICY+BOX+Dockingstation&hash=item3501ffb68e%3Ag%3AyPQAAeSwks9rJxdc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
-          "price": "99,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=36353466476&a=3110253&m=11348"
+          "price": "102,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=36623152041&a=3110253&m=11348"
         }
       ]
     },
     {
-      "id": "delock-adapter-mini-displayport-stecker-dvi-buchse",
-      "name": "Delock Adapter mini Displayport Stecker > DVI Buchse",
-      "brand": "Delock",
-      "kategorie": "computer-setup-kabel",
-      "image": "https://media2.nbb-cdn.de/images/products/mini_DP_zu_DVI_1_2dae.jpg?size=400",
+      "id": "zyxel-nwa210be-wifi-7-access-point-be12300-dualband",
+      "name": "Zyxel NWA210BE WiFi 7 Access Point BE12300 Dualband",
+      "brand": "Zyxel",
+      "kategorie": "router",
+      "image": "https://media2.nbb-cdn.de/images/products/Zyxel-NWA210BE-Front_8e7c.jpg?size=400",
       "shops": [
         {
           "name": "notebooksbilliger.de",
-          "price": "4,95 €",
-          "link": "https://www.awin1.com/pclick.php?p=35505451406&a=3110253&m=11348"
+          "price": "229,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=43996819062&a=3110253&m=11348"
+        }
+      ]
+    },
+    {
+      "id": "trust-arys-2-0-stereolautsprecher-fuer-pc",
+      "name": "Trust Arys 2.0 Stereolautsprecher für PC&",
+      "brand": "Trust",
+      "kategorie": "lautsprecher",
+      "image": "https://media2.nbb-cdn.de/images/products/20179_trust_pictures_product_visual1_HIRES_REFLECT_c68d.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "39,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=23694224613&a=3110253&m=11348"
+        }
+      ]
+    },
+    {
+      "id": "synology-16gb-ddr4-2666-sodimm",
+      "name": "Synology 16GB DDR4-2666 SODIMM",
+      "brand": "Synology",
+      "kategorie": "ram",
+      "image": "https://media2.nbb-cdn.de/images/products/16G_ECC_SO_DIMM_009e.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "1499,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=34253808327&a=3110253&m=11348"
+        }
+      ]
+    },
+    {
+      "id": "western-digital-wd-red-plus-6tb",
+      "name": "Western Digital WD Red Plus 6TB",
+      "brand": "Western",
+      "kategorie": "speicherplatten",
+      "image": "https://media2.nbb-cdn.de/images/products/WD-Red-Plus_6TB_Front-Right_1_c659.jpg?size=400",
+      "shops": [
+        {
+          "name": "eBay",
+          "price": "325,33 €",
+          "link": "https://www.ebay.de/itm/168183424574?_skw=Western+Digital+WD+Red+Plus+6TB&hash=item272883663e%3Ag%3ANycAAeSwUp5qeedy&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
+          "name": "notebooksbilliger.de",
+          "price": "349,00 €",
+          "link": "https://www.awin1.com/pclick.php?p=36309664850&a=3110253&m=11348"
+        }
+      ]
+    },
+    {
+      "id": "logitech-signature-m650-l-wireless-mouse-for-business",
+      "name": "Logitech Signature M650 L Wireless Mouse for Business",
+      "brand": "Logitech",
+      "kategorie": "maeuse",
+      "image": "https://media2.nbb-cdn.de/images/products/996002_Bild1_1dad.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "36,15 €",
+          "link": "https://www.awin1.com/pclick.php?p=34253819893&a=3110253&m=11348"
+        }
+      ]
+    },
+    {
+      "id": "asrock-b550m-phantom-gaming-4",
+      "name": "ASRock B550M Phantom Gaming 4",
+      "brand": "ASRock",
+      "kategorie": "mainboards",
+      "image": "https://media2.nbb-cdn.de/images/products/B550M_Phantom_Gaming_4L1_42cb.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "82,37 €",
+          "link": "https://www.awin1.com/pclick.php?p=37758796509&a=3110253&m=11348"
         },
         {
           "name": "eBay",
-          "price": "12,00 €",
-          "link": "https://www.ebay.de/itm/176936304534?_skw=Delock+Adapter+mini+Displayport+Stecker+%3E+DVI+Buchse&hash=item293239bf96%3Ag%3AxVAAAOSw7WBn2sR%7E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "90,99 €",
+          "link": "https://www.ebay.de/itm/880039033528?_skw=ASRock+B550M+Phantom+Gaming+4&hash=itemcce669fab8%3Ag%3AZVkAAeSwfxVrIbM4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
     {
-      "id": "beats-studio-buds-wireless-in-ear",
-      "name": "Beats Studio Buds Wireless In-Ear",
-      "brand": "Beats",
-      "kategorie": "headset",
-      "image": "https://media2.nbb-cdn.de/images/products/MJ4Y3-507-NPI-RGB-Angle01_v65_ffa4.jpg?size=400",
+      "id": "skullcandy-push-720-open-ear-tws-black-silver",
+      "name": "Skullcandy Push 720 Open Ear TWS Black/Silver",
+      "brand": "Skullcandy",
+      "kategorie": "kopfhoerer",
+      "image": "https://media2.nbb-cdn.de/images/products/255379-5-1200Wx1200H_64d2.jpg?size=400",
       "shops": [
         {
           "name": "notebooksbilliger.de",
-          "price": "144,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=40452554036&a=3110253&m=11348"
-        }
-      ]
-    },
-    {
-      "id": "acer-h6533bdi-full-hd-beamer-mit-5-200-ansi",
-      "name": "Acer H6533BDi Full HD Beamer mit 5.200 ANSI",
-      "brand": "Acer",
-      "kategorie": "projektoren",
-      "image": "https://media2.nbb-cdn.de/images/products/1127589/Acer_Projector-H6533BDi__5.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "542,76 €",
-          "link": "https://www.awin1.com/pclick.php?p=46071385759&a=3110253&m=11348"
-        }
-      ]
-    },
-    {
-      "id": "acer-commercial-carry-case",
-      "name": "Acer Commercial Carry Case",
-      "brand": "Acer",
-      "kategorie": "laptop-taschen",
-      "image": "https://media2.nbb-cdn.de/images/products/1d3655d15f6b4dad8a81caf3e02780f9_6b53.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "14,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=37456588946&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "40,01 €",
-          "link": "https://www.ebay.de/itm/307293703788?_skw=Acer+Commercial+Carry+Case&hash=item478c21ce6c%3Ag%3Ar%7EgAAeSwsMhrAZge&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
-    {
-      "id": "lenovo-thinkstation-p3-tiny-30k5007mge",
-      "name": "Lenovo ThinkStation P3 Tiny 30K5007MGE",
-      "brand": "Lenovo",
-      "kategorie": "fertig-pcs",
-      "image": "https://media2.nbb-cdn.de/images/products/P3_Tiny_Gen2_Front1_NEW_7a6c.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "1499,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=45994097388&a=3110253&m=11348"
-        }
-      ]
-    },
-    {
-      "id": "noctua-nf-s12b-redux-1200-pwm-120mm",
-      "name": "Noctua NF-S12B redux-1200 PWM 120mm",
-      "brand": "Noctua",
-      "kategorie": "luefter",
-      "image": "https://media2.nbb-cdn.de/images/products/500/Noctua_NF-S12B_redux-1200_120mm_01_1_79a3_500.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "18,36 €",
-          "link": "https://www.awin1.com/pclick.php?p=45858503250&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "52,00 €",
-          "link": "https://www.ebay.de/itm/145871150635?_skw=Noctua+NF-S12B+redux-1200+PWM+120mm&hash=item21f6991e2b%3Ag%3AZ00AAeSwWvhrELJS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "108,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=44268050222&a=3110253&m=11348"
         }
       ]
     }
