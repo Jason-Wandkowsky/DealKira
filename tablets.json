@@ -4,7 +4,7 @@
     "name": "Galaxy Tab S11 Ultra",
     "brand": "Samsung",
     "series": "S",
-    "image": "https://media2.nbb-cdn.de/images/products/Samsung_Galaxy_Tab_S11_Ultra_Wi-Fi_SM-X930N_Gray_Front_S_Pen_Logoscreen_CMYK_951e.jpg?size=400",
+    "image": "",
     "shops": [
       {
         "name": "Amazon",
@@ -19,17 +19,8 @@
         "ebayItem": "v1|198881368529|0",
         "ebayTitel": "Samsung Galaxy Tab S11 Ultra 14,6 Zoll Wi‑Fi 12GB RAM 256MB Grau SM-X930",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
-      },
-      {
-        "name": "notebooksbilliger.de",
-        "price": "1199,00 €",
-        "link": "https://www.awin1.com/pclick.php?p=45223567036&a=3110253&m=11348",
-        "feed": "nbb",
-        "feedId": "45223567036",
-        "feedTitel": "Samsung Galaxy Tab S11 Ultra 5G Silver 14,6\" WQXGA+ Display/ Octa-Core/ 12 GB RAM / 256 GB Speicher"
       }
-    ],
-    "imageFeed": "nbb"
+    ]
   },
   {
     "id": "samsung-tab-s11",
@@ -68,11 +59,11 @@
       },
       {
         "name": "eBay",
-        "price": "851,00 €",
-        "link": "https://www.ebay.de/itm/377744100571?_skw=Samsung+Galaxy+Tab+S10+Ultra&hash=item57f34d8cdb%3Ag%3AlesAAOSwZXZoALtR&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKv1ySnvtNUqvnCl6fVYcZXa5HWaO0JY4GmjQlQdTp1RkA%2FhMj99Ui2ofa%2BzKtNy5xm1ZLRcaEvtgD08LqTLOHiq078J35PQznJzbuLgLujMD21wmIxrSHrZ3Um1Ix2K1y16ocMueEEg3QuVQ%2B%2B3BeX78EsWsraIYrZmwb5XwzC0sGrOW2g2tg1tGAAODmnr5jkSh4IEJ7gHUdSUAGFsxNIZvdWzzXdQMgs0MDTTR3dP%2Br0cBtp9IkRod9tECd1bzltiEH5C177FCFtkjhJIb2QkJ%2Fdb%2F7rVaAczIkIciNMLxqSL1F1zLBuCtOpwbDX1T4%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "899,00 €",
+        "link": "https://www.ebay.de/itm/318455035624?_skw=Samsung+Galaxy+Tab+S10+Ultra&hash=item4a256636e8%3Ag%3AfA8AAOSws6poG5Ql&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|377744100571|0",
-        "ebayTitel": "Samsung Galaxy Tab S10 Ultra 14.6 Zoll WiFi 1TB Moonstone Gray Neuwertig",
+        "ebayItem": "v1|318455035624|616864984562",
+        "ebayTitel": "Galaxy Tab S10 Ultra 1TB/512GB/256GB, Tablet-PC silber/Gray SM-X920",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ]
@@ -155,11 +146,11 @@
       },
       {
         "name": "eBay",
-        "price": "426,19 €",
-        "link": "https://www.ebay.de/itm/820477145158?_skw=Samsung+Galaxy+Tab+S10+FE&hash=itembf083fb046%3Ag%3AuU8AAeSwReBrHwvZ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "405,19 €",
+        "link": "https://www.ebay.de/itm/237262743991?_skw=Samsung+Galaxy+Tab+S10+FE&hash=item373df629b7%3Ag%3AAaMAAeSwD5Vq6vhj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|820477145158|0",
-        "ebayTitel": "Samsung Galaxy Tab S10 FE Wi-Fi 10.9 Zoll Tablet Gray 128 GB",
+        "ebayItem": "v1|237262743991|0",
+        "ebayTitel": "Samsung Galaxy Tab S10 FE SM-X520 grau gray in OVP 8 GB RAM 128 GB",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ]
@@ -202,7 +193,7 @@
       {
         "name": "eBay",
         "price": "524,50 €",
-        "link": "https://www.ebay.de/itm/920107736100?_skw=Samsung+Galaxy+Tab+S9&hash=itemd63ab1dc24%3Ag%3Ah-kAAeSwgyhq7FiD&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKjOzthgtVcoDCL6re%2FGwHHnS%2BM1jjhy5kGxnEm10r%2B9cKAfW6c1QJ2MRpUUFLtrnodTrbj0kfpArI1aaBckAQFXC4xEmUp4XJZeAhOQKaXQt6tiio7PPv3uzn0p8PbQGCeUGBM6iN4JqRXJU85beXA%2BXWArzu%2BApv7GDnj1oj4SsY%2B0m460tPYN8orjuK3vxMcVmr4unMTNOuwDDLKRu%2FS6ueenFzEmE8Ju6AYq08V6jcTCIzl5PUFkrF2FSDpRXThmxJZx%2BflEh3yrLtGhU5MEqhXWM%2FGofr5hrM6Yw3RELCEsDIQEiLVSspo%2F2M%2F9yM%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "link": "https://www.ebay.de/itm/920107736100?_skw=Samsung+Galaxy+Tab+S9&hash=itemd63ab1dc24%3Ag%3Ah-kAAeSwgyhq7FiD&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|920107736100|0",
         "ebayTitel": "Samsung X716B Galaxy Tab S9 11,0 Zoll AMOLED Display 5G 128 GB 8GB RAM 12MP grau",
@@ -224,11 +215,11 @@
       },
       {
         "name": "eBay",
-        "price": "186,19 €",
-        "link": "https://www.ebay.de/itm/880218217155?_skw=Samsung+Galaxy+Tab+A11%2B&hash=itemccf1181ac3%3Ag%3AuP4AAeSws3RrJWYL&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "174,95 €",
+        "link": "https://www.ebay.de/itm/267878314110?_skw=Samsung+Galaxy+Tab+A11%2B&hash=item3e5ecab07e%3Ag%3Aej4AAeSwfb1rKOdA&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|880218217155|0",
-        "ebayTitel": "Samsung Galaxy Tab A11 8,7\" Tablet 4GB/64GB Wi‑Fi+4G Grau SM‑X135F",
+        "ebayItem": "v1|267878314110|0",
+        "ebayTitel": "Samsung Galaxy Tab A11+ Tablet, 11 Zoll, 128GB, 6GB RAM, WiFi, Grau",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ]
@@ -247,11 +238,11 @@
       },
       {
         "name": "eBay",
-        "price": "105,45 €",
-        "link": "https://www.ebay.de/itm/237186060198?_skw=Samsung+Galaxy+Tab+A11&hash=item3739640fa6%3Ag%3AJZYAAeSwd2Zq-wOa&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "131,69 €",
+        "link": "https://www.ebay.de/itm/147738002715?_skw=Samsung+Galaxy+Tab+A11&hash=item2265df051b%3Ag%3AMxoAAeSwKWhrJmdK&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|237186060198|0",
-        "ebayTitel": "Samsung Galaxy Tab A11 Tablet Wi‑Fi 256 GB 8 Zoll Grau mit OVP",
+        "ebayItem": "v1|147738002715|0",
+        "ebayTitel": "Samsung Galaxy Tab A11 (Wi-Fi, 8,7 Zoll) 64 GB Gray NEU - OVP - versiegelt!",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ]
@@ -294,7 +285,7 @@
       {
         "name": "eBay",
         "price": "125,19 €",
-        "link": "https://www.ebay.de/itm/267855086654?_skw=Samsung+Galaxy+Tab+A9&hash=item3e5d68443e%3Ag%3Ag1YAAeSwm6prBd5k&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJMChlSdDRRl9M9dZTtYADsquXqfYB6q2xYCcM9PTb9UvB%2BgP2OpaUukEaP7ukMl6HKF%2FyyOAZfLyrOwkCGMULZVQuoVTm20M%2BXLs%2BZ5dZL3BPAyEHf6TpAiLA%2BToLWOi6pKRE0eARvzIb%2BdnWtFcKPEG4hXm2qnm5g7nUfWhkr%2Bs%2Fm3gMz3Y1j8%2BBa9neMCun7lFzCpS41QnwF9mxULukOg4eGTFPyYWf6TMZImie3NbgvI%2F0vtVE3uWMcMRgmOw1sY8EN3ZIic004PGJO8g%2BAdIu6efa%2B6%2Be63D03Hre%2FTQ%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "link": "https://www.ebay.de/itm/267855086654?_skw=Samsung+Galaxy+Tab+A9&hash=item3e5d68443e%3Ag%3Ag1YAAeSwm6prBd5k&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJMChlSdDRRl9M9dZTtYADsquXqfYB6q2xYCcM9PTb9UvB%2BgP2OpaUukEaP7ukMl6HKF%2FyyOAZfLyrOwkCGMULZVQuoVTm20M%2BXLs%2BZ5dZL3BPAyEHf6TpAiLA%2BToLWOi5NvEx36YKVvlGI5iTeVDZKYRYsYk%2BImjS9kLNZPO1NsYkXSmfR4nLx1BA8GuQ%2BGgkHb9EVPGywa85VLbgshXjW7B12jLf3RWAtwxFxGd5pOScrVnWa5k3lW1Zgg82WeVsb3YZwMQUwVlP9lE60TqWWbYfWvPWaoXaktq1gALYsrA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|267855086654|0",
         "ebayTitel": "Samsung Galaxy Tab A9 LTE 64GB – 8,7 Zoll – SM-X115 – getestet",
@@ -316,7 +307,7 @@
       },
       {
         "name": "eBay",
-        "price": "647,90 €",
+        "price": "642,90 €",
         "link": "https://www.ebay.de/itm/206763517932?_skw=Samsung+Galaxy+Tab+Active5&hash=item302410e7ec%3Ag%3AD60AAeSwoi5qZzRX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|206763517932|0",
@@ -386,7 +377,7 @@
       {
         "name": "eBay",
         "price": "719,99 €",
-        "link": "https://www.ebay.de/itm/178369484703?_skw=Apple+iPad+mini+%286.+Generation%29&hash=item2987a6579f%3Ag%3AfPsAAeSwQ7dqcFCp&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "link": "https://www.ebay.de/itm/178369484703?_skw=Apple+iPad+mini+%286.+Generation%29&hash=item2987a6579f%3Ag%3Am1cAAeSwOvRrKGa9&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|178369484703|0",
         "ebayTitel": "Apple iPad mini WiFi 64 GB Violett (2021, 6. Generation, MK7R3FD/A) #1907100",
@@ -417,7 +408,7 @@
       {
         "name": "eBay",
         "price": "531,19 €",
-        "link": "https://www.ebay.de/itm/940178257077?_skw=Apple+iPad+mini+%287.+Generation%29&hash=itemdae6fdb4b5%3Ag%3AMcIAAeSwqqFq470j&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJbwe6V7P65%2Bkw1QT59mFMUsz2DsDjoEyEqUZsylQywWzujga8Gx9qUTZ3kw6obiqbnuDY8y4dV6ZZUPpCywwIIOoHeKL9gP0f2NsQLMUSFT%2FtEOJy6dtL64D9v3VaiJsS69iUzgETZrCzxBk7i3b1RxqYYpo0mGHNbBDL%2FhvgOlKDkqruF8fsgbJi1qgpK3JA4rP5KjrKTbPWUnR6ChGc%2B%2BnkxmG4kSWK8vSr%2Bzpefm2TExOJPcPFZcdU53x0CTYJPiPX%2BzmL398UI0rsJqt4%2F7QHfzHoGCD6WMURYT2SQbNw8i16sHZQMa52ecy2y0AY%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "link": "https://www.ebay.de/itm/940178257077?_skw=Apple+iPad+mini+%287.+Generation%29&hash=itemdae6fdb4b5%3Ag%3AMcIAAeSwqqFq470j&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJbwe6V7P65%2Bkw1QT59mFMUsz2DsDjoEyEqUZsylQywWzujga8Gx9qUTZ3kw6obiqbnuDY8y4dV6ZZUPpCywwIIOoHeKL9gP0f2NsQLMUSFT%2FtEOJy6dtL64D9v3VaiJsSqnRuNk4dpiYZdFhsExLftdTOUFeiFeNQBSt0%2BMTUfmRRWQXPSGHx85VFxUEI1wUqEd1IUgMwur1SAOvG53g3kJh3AAwXEdWXCqp1vhu1%2F0bf8hacoNc6efUSBmYuJqoaSJmECE1MWc4jrI%2BnNyiqE4qkDzvbYqCAPds6G7LKs9RW5MOWBlDovRbdpcTtw78A%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|940178257077|0",
         "ebayTitel": "Apple iPad mini 8,3 Zoll 128 GB Wi‑Fi Tablet Silber 2024 Gen 7 Neu",
@@ -651,7 +642,7 @@
       },
       {
         "name": "notebooksbilliger.de",
-        "price": "369,00 €",
+        "price": "439,00 €",
         "link": "https://www.awin1.com/pclick.php?p=46306791972&a=3110253&m=11348",
         "feed": "nbb",
         "feedId": "46306791972",
@@ -757,7 +748,7 @@
       },
       {
         "name": "eBay",
-        "price": "692,00 €",
+        "price": "698,93 €",
         "link": "https://www.ebay.de/itm/820377415380?_skw=Lenovo+Yoga+Tab+plus&hash=itembf024deed4%3Ag%3A4DMAAOSwVJRnmLNP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|820377415380|0",
@@ -941,11 +932,11 @@
       },
       {
         "name": "eBay",
-        "price": "105,00 €",
-        "link": "https://www.ebay.de/itm/336944378737?_skw=Xiaomi+Redmi+Pad+2&hash=item4e73733371%3Ag%3AFoIAAeSwGuNrIjTE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "140,00 €",
+        "link": "https://www.ebay.de/itm/117575443830?_skw=Xiaomi+Redmi+Pad+2&hash=item1b600ae576%3Ag%3AVxoAAeSwz4xrJ4fK&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|336944378737|0",
-        "ebayTitel": "TABLET XIAOMI REDMI PAD2 9.7 64GB WiFi, GRAU",
+        "ebayItem": "v1|117575443830|0",
+        "ebayTitel": "Xiaomi Redmi Pad 2 9.7 64GB/4GB Tablet 9,7 Zoll 120 Hz Grau/Grey Neu&OVP✅",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ]
@@ -1057,11 +1048,11 @@
       },
       {
         "name": "eBay",
-        "price": "556,19 €",
-        "link": "https://www.ebay.de/itm/377727092285?_skw=OnePlus+Pad+4&hash=item57f24a063d%3Ag%3AekkAAeSw2UZrHWmd&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "655,20 €",
+        "link": "https://www.ebay.de/itm/407315401558?_skw=OnePlus+Pad+4&hash=item5ed5e3cb56%3Ag%3AtcMAAeSwWMNquowv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|377727092285|0",
-        "ebayTitel": "OnePlus Pad 4 256 GB Tablet 13,2 Zoll Display Wi‑Fi in Braun",
+        "ebayItem": "v1|407315401558|0",
+        "ebayTitel": "OnePlus Pad 4 512GB",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ]
@@ -1094,7 +1085,7 @@
       },
       {
         "name": "eBay",
-        "price": "625,85 €",
+        "price": "637,85 €",
         "link": "https://www.ebay.de/itm/198824401129?_skw=OnePlus+Pad+Go+2&hash=item2e4adb98e9%3Ag%3ADHYAAeSw6FJqY21C&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|198824401129|0",
@@ -1117,7 +1108,7 @@
       },
       {
         "name": "eBay",
-        "price": "625,85 €",
+        "price": "637,85 €",
         "link": "https://www.ebay.de/itm/198824401129?_skw=OnePlus+Pad+Go&hash=item2e4adb98e9%3Ag%3ADHYAAeSw6FJqY21C&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|198824401129|0",
@@ -1292,11 +1283,11 @@
       },
       {
         "name": "eBay",
-        "price": "536,19 €",
-        "link": "https://www.ebay.de/itm/840228586111?_skw=HONOR+MagicPad+4&hash=itemc3a186c27f%3Ag%3Ai2cAAeSwg2xrI9fg&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "683,85 €",
+        "link": "https://www.ebay.de/itm/147723059595?_skw=HONOR+MagicPad+4&hash=item2264fb018b%3Ag%3AKw4AAeSw83prGvCT&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|840228586111|0",
-        "ebayTitel": "HONOR MagicPad 4 Tablet 12,3 Zoll 512GB Wi‑Fi Grau 16gb Arbeitsspeicher",
+        "ebayItem": "v1|147723059595|0",
+        "ebayTitel": "Honor 5301ASEL MagicPad 4 Tablet",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ]
@@ -1694,7 +1685,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-256gb-silber-11-gen",
@@ -1719,7 +1710,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-512gb-blau-11-gen",
@@ -1744,7 +1735,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-512gb-gelb-11-gen",
@@ -1769,7 +1760,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-512gb-pink-11-gen",
@@ -1794,7 +1785,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-512gb-silber-11-gen",
@@ -1819,7 +1810,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-128gb-blau-11-gen",
@@ -1844,7 +1835,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-128gb-gelb-11-gen",
@@ -1869,7 +1860,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-128gb-pink-11-gen",
@@ -1894,7 +1885,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-128gb-silber-11-gen",
@@ -1919,7 +1910,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-256gb-blau-11-gen",
@@ -1944,7 +1935,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-256gb-gelb-11-gen",
@@ -1969,7 +1960,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-256gb-pink-11-gen",
@@ -1994,7 +1985,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-256gb-silber-11-gen",
@@ -2019,7 +2010,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-512gb-blau-11-gen",
@@ -2044,7 +2035,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-512gb-gelb-11-gen",
@@ -2069,7 +2060,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-512gb-pink-11-gen",
@@ -2094,7 +2085,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-11-wi-fi-plus-cellular-512gb-silber-11-gen",
@@ -2119,7 +2110,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-11-wi-fi-128gb-m3-space",
@@ -2145,15 +2136,15 @@
       },
       {
         "name": "eBay",
-        "price": "605,19 €",
-        "link": "https://www.ebay.de/itm/307332003820?_skw=Apple+iPad+Air+11+Wi-Fi+128GB+M3+Space&hash=item478e6a37ec%3Ag%3Ae4oAAeSwP0FrHXGi&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "635,17 €",
+        "link": "https://www.ebay.de/itm/940163864367?_skw=Apple+iPad+Air+11+Wi-Fi+128GB+M3+Space&hash=itemdae622172f%3Ag%3AaVEAAeSw4KhrHUzq&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|307332003820|0",
-        "ebayTitel": "Apple iPad Air 11\" Wi-Fi (M3) 128 GB Space Grau Gray, wie Neu, OVP 🎄",
+        "ebayItem": "v1|940163864367|0",
+        "ebayTitel": "Apple iPad Air 11 Zoll M3 – Wi-Fi – 128 GB – Space grey – Wie neu",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-11-wi-fi-1tb-m3-blau",
@@ -2178,7 +2169,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-11-wi-fi-1tb-m3-space",
@@ -2203,7 +2194,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-11-wi-fi-1tb-m3-violett",
@@ -2228,7 +2219,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-11-wi-fi-512gb-m3-violett",
@@ -2253,7 +2244,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-11-wi-fi-plus-cellular-1tb-m3-polarstern",
@@ -2278,7 +2269,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-11-wi-fi-plus-cellular-1tb-m3-space",
@@ -2303,7 +2294,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-11-wi-fi-plus-cellular-512gb-m3-blau",
@@ -2328,7 +2319,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-11-wi-fi-plus-cellular-512gb-m3-polarstern",
@@ -2353,7 +2344,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-11-wi-fi-plus-cellular-512gb-m3-violett",
@@ -2378,7 +2369,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-13-m4-wi-fi-plus-cellular",
@@ -2404,15 +2395,15 @@
       },
       {
         "name": "eBay",
-        "price": "856,19 €",
-        "link": "https://www.ebay.de/itm/336931216804?_skw=Apple+iPad+Air+13+M4+Wi-Fi+%2B+Cellular&hash=item4e72aa5da4%3Ag%3AFzoAAeSwuOBrFVID&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "979,00 €",
+        "link": "https://www.ebay.de/itm/198660044980?_skw=Apple+iPad+Air+13+M4+Wi-Fi+%2B+Cellular&hash=item2e410fb8b4%3Ag%3A284AAeSwOJBqssNi&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|336931216804|0",
-        "ebayTitel": "Apple iPad Air 13 Zoll (M4) 128 GB Wi‑Fi + 5G Cellular Tablet, blau",
+        "ebayItem": "v1|198660044980|0",
+        "ebayTitel": "Apple iPad Air 13 M4 2026 128GB Wi-Fi + Cellular A3462 Space Grey",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-13-wi-fi-1tb-m3-blau",
@@ -2437,7 +2428,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-13-wi-fi-512gb-m3-violett",
@@ -2462,7 +2453,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-13-wi-fi-plus-cellular-1tb-m3-blau",
@@ -2487,7 +2478,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-13-wi-fi-plus-cellular-1tb-m3-polarstern",
@@ -2512,7 +2503,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-13-wi-fi-plus-cellular-1tb-m3-violett",
@@ -2546,7 +2537,7 @@
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-13-wi-fi-plus-cellular-512gb-m3-blau",
@@ -2571,7 +2562,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-13-wi-fi-plus-cellular-512gb-m3-polarstern",
@@ -2596,7 +2587,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-air-13-wi-fi-plus-cellular-512gb-m3-violett",
@@ -2621,7 +2612,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-11-wi-fi-plus-cellular-1tb",
@@ -2646,7 +2637,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-11-wi-fi-1tb-silber-m5",
@@ -2671,7 +2662,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-11-wi-fi-1tb-space-schwarz",
@@ -2697,49 +2688,15 @@
       },
       {
         "name": "eBay",
-        "price": "2115,92 €",
-        "link": "https://www.ebay.de/itm/136640588460?_skw=Apple+iPad+Pro+11+Wi-Fi+1TB+Space+Schwarz&hash=item1fd069eaac%3Ag%3AU8kAAeSwe4hrIPF8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "2171,11 €",
+        "link": "https://www.ebay.de/itm/206602832502?_skw=Apple+iPad+Pro+11+Wi-Fi+1TB+Space+Schwarz&hash=item301a7d0a76%3Ag%3A-aUAAeSwTQVrH8f8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|136640588460|0",
-        "ebayTitel": "Apple iPad Pro (11\") Wi-Fi 1TB space schwarz",
+        "ebayItem": "v1|206602832502|0",
+        "ebayTitel": "Apple iPad Pro 11\" 2025 Wi-Fi 1TB Space Schwarz Nanotexturglas MDWR4TY/A",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ],
-    "ebayGesucht": "2026-12-17"
-  },
-  {
-    "id": "apple-ipad-pro-11-wi-fi-256gb-space-schwarz",
-    "name": "Apple iPad Pro 11 Wi-Fi 256GB Space Schwarz",
-    "brand": "Apple",
-    "image": "https://media2.nbb-cdn.de/images/products/iPad_Pro_11_M4_WiFi_Space_Black_PDP_Image_Position_1a__DEDE_0c9f.jpg?size=400",
-    "imageFeed": "nbb",
-    "importFeed": "nbb",
-    "shops": [
-      {
-        "name": "notebooksbilliger.de",
-        "price": "1159,00 €",
-        "link": "https://www.awin1.com/pclick.php?p=42831789546&a=3110253&m=11348",
-        "feed": "nbb",
-        "feedId": "42831789546",
-        "feedTitel": "Apple iPad Pro 11 Wi-Fi 256GB Space Schwarz M5"
-      },
-      {
-        "name": "Amazon",
-        "price": "",
-        "link": "https://www.amazon.de/s?k=Apple+iPad+Pro+11+Wi-Fi+256GB+Space+Schwarz&tag=amazonguy001-21",
-        "amazonSuche": true
-      },
-      {
-        "name": "eBay",
-        "price": "1099,00 €",
-        "link": "https://www.ebay.de/itm/820331117605?_skw=Apple+iPad+Pro+11+Wi-Fi+256GB+Space+Schwarz&hash=itembeff8b7c25%3Ag%3AXqUAAeSwNRxpC9zb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
-        "feed": "ebay",
-        "ebayItem": "v1|820331117605|0",
-        "ebayTitel": "Apple iPad Pro 11 2024 256GB Space Schwarz,  M4 , Wi Fi / Neu Versiegelt",
-        "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
-      }
-    ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-11-wi-fi-2tb-silber-m5",
@@ -2764,7 +2721,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-11-wi-fi-2tb-space-schwarz",
@@ -2789,7 +2746,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-11-wi-fi-512gb-silber-m5",
@@ -2814,7 +2771,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-11-wi-fi-512gb-space-schwarz",
@@ -2848,7 +2805,7 @@
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-13-wi-fi-1tb-silber-m5",
@@ -2873,7 +2830,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-13-wi-fi-1tb-space-schwarz",
@@ -2898,7 +2855,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-13-wi-fi-256gb-silber-m5",
@@ -2910,7 +2867,7 @@
     "shops": [
       {
         "name": "notebooksbilliger.de",
-        "price": "1499,00 €",
+        "price": "1459,00 €",
         "link": "https://www.awin1.com/pclick.php?p=42831789537&a=3110253&m=11348",
         "feed": "nbb",
         "feedId": "42831789537",
@@ -2924,15 +2881,15 @@
       },
       {
         "name": "eBay",
-        "price": "1635,99 €",
-        "link": "https://www.ebay.de/itm/840164934025?_skw=Apple+iPad+Pro+13+Wi-Fi+256GB+Silber+M5&hash=itemc39dbb8189%3Am%3Amiej23yBzU-NNr9iKTnOs3g&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "1549,97 €",
+        "link": "https://www.ebay.de/itm/237259970436?_skw=Apple+iPad+Pro+13+Wi-Fi+256GB+Silber+M5&hash=item373dcbd784%3Ag%3Ae2wAAeSwraZrJq4O&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|840164934025|0",
-        "ebayTitel": "Apple iPad Pro 13 Wi-Fi 256GB Silber M5",
+        "ebayItem": "v1|237259970436|0",
+        "ebayTitel": "Apple iPad Pro 13 M5 256GB Wi-Fi Silber 12GB RAM MDYK4TY/A VERSIEGELT | 19% MwSt",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-13-wi-fi-2tb-silber-m5",
@@ -2957,7 +2914,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-13-wi-fi-2tb-space-schwarz",
@@ -2982,7 +2939,7 @@
         "amazonSuche": true
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "lenovo-idea-tab-pro-gen-2-tb390fu-zahd0631se",
@@ -3019,7 +2976,7 @@
     "shops": [
       {
         "name": "notebooksbilliger.de",
-        "price": "359,00 €",
+        "price": "429,00 €",
         "link": "https://www.awin1.com/pclick.php?p=46289428775&a=3110253&m=11348",
         "feed": "nbb",
         "feedId": "46289428775",
@@ -3391,40 +3348,6 @@
     "ebayGesucht": "2026-12-20"
   },
   {
-    "id": "samsung-galaxy-tab-s11-ultra-5g-silver",
-    "name": "Samsung Galaxy Tab S11 Ultra 5G Silver",
-    "brand": "Samsung",
-    "image": "https://media2.nbb-cdn.de/images/products/Samsung_Galaxy_Tab_S11_Ultra_Wi-Fi_SM-X930N_Gray_Front_S_Pen_Logoscreen_CMYK_951e.jpg?size=400",
-    "imageFeed": "nbb",
-    "importFeed": "nbb",
-    "shops": [
-      {
-        "name": "notebooksbilliger.de",
-        "price": "1199,00 €",
-        "link": "https://www.awin1.com/pclick.php?p=45223567036&a=3110253&m=11348",
-        "feed": "nbb",
-        "feedId": "45223567036",
-        "feedTitel": "Samsung Galaxy Tab S11 Ultra 5G Silver 14,6\" WQXGA+ Display/ Octa-Core/ 12 GB RAM / 256 GB Speicher"
-      },
-      {
-        "name": "Amazon",
-        "price": "",
-        "link": "https://www.amazon.de/s?k=Samsung+Galaxy+Tab+S11+Ultra+5G+Silver&tag=amazonguy001-21",
-        "amazonSuche": true
-      },
-      {
-        "name": "eBay",
-        "price": "1156,69 €",
-        "link": "https://www.ebay.de/itm/336943646406?_skw=Samsung+Galaxy+Tab+S11+Ultra+5G+Silver&hash=item4e736806c6%3Ag%3A4z0AAeSwIPlrIXf-&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
-        "feed": "ebay",
-        "ebayItem": "v1|336943646406|0",
-        "ebayTitel": "Samsung Galaxy Tab S11 Ultra 5G (14,6\"), 1TB, 16GB Silver",
-        "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
-      }
-    ],
-    "ebayGesucht": "2026-12-16"
-  },
-  {
     "id": "apple-ipad-air-11-m4-wi-fi-plus-cellular",
     "name": "Apple iPad Air 11 M4 Wi-Fi + Cellular",
     "brand": "Apple",
@@ -3448,15 +3371,15 @@
       },
       {
         "name": "eBay",
-        "price": "677,69 €",
-        "link": "https://www.ebay.de/itm/227666387010?_skw=Apple+iPad+Air+11+M4+Wi-Fi+%2B+Cellular&hash=item3501f96042%3Ag%3An8gAAeSw1JZrJBE6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "786,19 €",
+        "link": "https://www.ebay.de/itm/960314304054?_skw=Apple+iPad+Air+11+M4+Wi-Fi+%2B+Cellular&hash=itemdf97316636%3Ag%3Aqn8AAeSwwORrIOSU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|227666387010|0",
-        "ebayTitel": "Apple iPad Air 11 Zoll (M4) – 128 GB – Wi-Fi + Cellular (5G) – Blau - NEU & OVP",
+        "ebayItem": "v1|960314304054|0",
+        "ebayTitel": "Apple iPad Air 11 Zoll (M4) 128 GB Wi‑Fi + Cellular Lila Tablet USB‑C",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ],
-    "ebayGesucht": "2026-12-17"
+    "ebayGesucht": "2026-12-21"
   },
   {
     "id": "apple-ipad-pro-11-wi-fi-256gb-silber-m5",
