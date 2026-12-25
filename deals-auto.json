@@ -1088,14 +1088,6 @@
       "preis": "7,99 €"
     },
     {
-      "vorher": "24,99 €",
-      "rabatt": 20,
-      "seit": "2026-12-16",
-      "id": "jlab-go-charge-bluetooth-maus",
-      "shop": "notebooksbilliger.de",
-      "preis": "19,99 €"
-    },
-    {
       "vorher": "49,99 €",
       "rabatt": 20,
       "seit": "2026-12-16",
@@ -1266,14 +1258,6 @@
       "id": "hp-410-slim-schwarz-bluetooth",
       "shop": "notebooksbilliger.de",
       "preis": "28,99 €"
-    },
-    {
-      "vorher": "26,01 €",
-      "rabatt": 19,
-      "seit": "2026-12-25",
-      "id": "deepcool-ag200",
-      "shop": "notebooksbilliger.de",
-      "preis": "21,05 €"
     },
     {
       "vorher": "3,90 €",
@@ -2533,15 +2517,6 @@
       "id": "satechi-onthego-foldable-stand-hub",
       "shop": "notebooksbilliger.de",
       "preis": "71,99 €"
-    },
-    {
-      "vorher": "58,24 €",
-      "rabatt": 10,
-      "seit": "2026-12-21",
-      "vergleich_ab": "2026-11-25",
-      "id": "deepcool-ak500-zero-dark",
-      "shop": "notebooksbilliger.de",
-      "preis": "52,21 €"
     },
     {
       "vorher": "19,99 €",
@@ -3897,14 +3872,6 @@
       "preis": "799,00 €"
     },
     {
-      "vorher": "1599,00 €",
-      "rabatt": 6,
-      "seit": "2026-12-01",
-      "id": "msi-prestige-16-ai-plus-c3mg-071",
-      "shop": "notebooksbilliger.de",
-      "preis": "1499,00 €"
-    },
-    {
       "vorher": "119,99 €",
       "rabatt": 5,
       "seit": "2026-11-28",
@@ -4139,6 +4106,14 @@
       "preis": "37,00 €"
     },
     {
+      "vorher": "66,99 €",
+      "rabatt": 5,
+      "seit": "2026-12-25",
+      "id": "asus-prime-h610m-a-csm",
+      "shop": "notebooksbilliger.de",
+      "preis": "63,78 €"
+    },
+    {
       "vorher": "188,31 €",
       "rabatt": 5,
       "seit": "2026-12-10",
@@ -4347,6 +4322,14 @@
       "id": "epson-workforce-wf-7840dtwf-tintenstrahl-multifunktionsgerae",
       "shop": "notebooksbilliger.de",
       "preis": "246,92 €"
+    },
+    {
+      "vorher": "26,01 €",
+      "rabatt": 5,
+      "seit": "2026-12-25",
+      "id": "deepcool-ag200",
+      "shop": "notebooksbilliger.de",
+      "preis": "24,63 €"
     }
   ],
   "angebote": [],
@@ -5407,11 +5390,6 @@
           "name": "notebooksbilliger.de",
           "price": "13,99 €",
           "link": "https://www.awin1.com/pclick.php?p=34878654687&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "22,99 €",
-          "link": "https://www.ebay.de/itm/880037259533?_skw=Icy+Box+IB-MSA102-VM+miniPC+Halterung+mit+VESA+100x100&hash=itemcce64ee90d%3Ag%3APbwAAeSwIPlrHenQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -5817,8 +5795,8 @@
         },
         {
           "name": "eBay",
-          "price": "446,11 €",
-          "link": "https://www.ebay.de/itm/318856595849?_skw=aosu+SolarCam+T2+Ultra&hash=item4a3d558989%3Ag%3AJb4AAeSwLB5qo%7Ekg&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiIYuxaSp0FSCA0sDOIcrBiR%2FJjgnrOm08ghsuw0uuPf7OoUB3861RYOFukEoBq37iwmWt7nq9VHqiDMhBRvvVbw8WvqLvj2OlK8T1ywdad05i56qAm61kI107E9LvCT8I1Ou5p1BrBnGhbfyObtQtQh6eWt86dloTPCyeMKhz19VKjxZ%2B4dNOCQ8ZVC%2FlLUJqrfqhUDJNeuIAo9C%2FOL08PFpWKjd6io7epUfWXPqUJNUrC%2FX483Na3Jo%2B6yFJ%2BFOQi8VmHSVEp4Xt4uo7lGvWmnn7HefMOe%2FX18w%2FpjsJ7TQqIlt8g%2B9t8hbuC1Z8uXfas%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "124,99 €",
+          "link": "https://www.ebay.de/itm/377661429668?_skw=aosu+SolarCam+T2+Ultra&hash=item57ee6017a4%3Ag%3AjYoAAeSwZHxrACUl&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -6726,25 +6704,6 @@
         }
       ]
     },
-    "jlab-go-charge-bluetooth-maus": {
-      "id": "jlab-go-charge-bluetooth-maus",
-      "name": "JLab GO Charge Bluetooth-Maus",
-      "brand": "JLab",
-      "kategorie": "maeuse",
-      "image": "https://media2.nbb-cdn.de/images/products/JLAB-IEUMGOCHRGMSRBLK124-01_7de7.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "19,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=36039836058&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "21,99 €",
-          "link": "https://www.ebay.de/itm/880204922563?_skw=JLab+GO+Charge+Bluetooth-Maus&hash=itemccf04d3ec3%3Ag%3AYUYAAeSwvK9rH7f5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "jlab-jbuds-ergonomic-wireless-mouse": {
       "id": "jlab-jbuds-ergonomic-wireless-mouse",
       "name": "Jlab JBuds Ergonomic Wireless Mouse",
@@ -7109,20 +7068,6 @@
         }
       ]
     },
-    "deepcool-ag200": {
-      "id": "deepcool-ag200",
-      "name": "DeepCool AG200",
-      "brand": "DeepCool",
-      "kategorie": "cpu-kuehler",
-      "image": "https://media2.nbb-cdn.de/images/products/DeepCoolAG200-R-AG200-BKNNMN-G-01_4ec3.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "21,05 €",
-          "link": "https://www.awin1.com/pclick.php?p=46655736876&a=3110253&m=11348"
-        }
-      ]
-    },
     "thermal-grizzly-fluessigmetall-applikatoren-3er-pack": {
       "id": "thermal-grizzly-fluessigmetall-applikatoren-3er-pack",
       "name": "Thermal Grizzly Flüssigmetall Applikatoren 3er-Pack",
@@ -7445,7 +7390,7 @@
         {
           "name": "eBay",
           "price": "29,00 €",
-          "link": "https://www.ebay.de/itm/880078142081?_skw=Noctua+NF-A12x25+PWM&hash=itemcce8beba81%3Ag%3AkZsAAeSwNLBq6ZIw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKGMXlW5SEFAxTKkBzZCKKejfzz3gW1zgTcWTn6%2BAdxy1B5uN%2BO3vmigqi9EIqaychBPuR2IO6EbAqPo8mj8tpBb2saBAK9zFPhqltoEjvXcaM89psV9GD93ObghSKTOZb98RIbDbpwj9vgMWr9L%2F6Mr%2B0zEA3Jp%2BILXJ5L7X9WxURhf25nGH8DIk2RnZKMfd0T8d5Z617atONiS1oWVw2L6j5bt5jG4vCBXgXiuEtRFyrr9Ekdahp2FqAbBc4IEhjXyliUCmMsd%2Bv9S1UEUwZjNtI6QMjYQHHoN5YwTZ9GOg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/880078142081?_skw=Noctua+NF-A12x25+PWM&hash=itemcce8beba81%3Ag%3AkZsAAeSwNLBq6ZIw&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiKGMXlW5SEFAxTKkBzZCKKejfzz3gW1zgTcWTn6%2BAdxy1B5uN%2BO3vmigqi9EIqaychBPuR2IO6EbAqPo8mj8tpBb2saBAK9zFPhqltoEjvXcaM89psV9GD93ObghSKTOZbgfbfM3I%2FGk3MkdrZ%2Fj%2FnJozEpVIQet0Zr69ACCUuEgFwWlxavdqP8IuRDYeMKrVp%2B9airlj09AF91K6TLLl6gFUNm%2Fh6%2FUaNI8bJWW8sePjWUmIx3HACthSlRk%2Fvr6bFUl%2F5O85HqxNU6Tejw7a62ZPnvpg15EyX1GRLEWr1KTA%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -8190,11 +8135,6 @@
           "name": "notebooksbilliger.de",
           "price": "19,99 €",
           "link": "https://www.awin1.com/pclick.php?p=40163008203&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "49,90 €",
-          "link": "https://www.ebay.de/itm/317590245507?_skw=Intenso+Over-Ear+TWS+True+Wireless+Kopfh%C3%B6rer+Bluetooth+5.3&hash=item49f1da9083%3Ag%3Aq%7EQAAeSwijNpJyPn&amdata=enc%3AAQAMAAABIDjpraP0y%2FlFjxwOn%2FEnhiKC6mxiU09l0wBVYuVQnKlKbD8OQ7opv038x6Q3YqKa3DztR260x%2Bt32BR%2F7ZeNFi98DQ4vTKmiF015zslfJ6fr7TIGmrx3nOO6CGIhKWoLuruueyZp3HlQ2gm%2Bw29XdR1z3Nn2O9oVBd2ewvmxcZehkl6nDMxmpahYisENJ7UUS0QqCEwuqEgHnUK5ZpoFNt3Hm0Fdt9el8eVzdVGjt0BN%2F94bC%2BDS7kKbHVH0P8LLP9qUY%2Fk27mD%2BsTbHseTHV5GuHYX8c98uGRoG7dH%2Frz21vRhFdKqdPLGNjObxksWD6SjFY32KIqG6ErS%2FtpawfTKcbk%2Fvj3U3OxNJhwPBF6aotMDiYw%2FyKDJha7Fnaatxaw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8232,7 +8172,7 @@
         {
           "name": "eBay",
           "price": "1427,99 €",
-          "link": "https://www.ebay.de/itm/880039569130?_skw=HyperX+OMEN+15-gb0150ng&hash=itemcce67226ea%3Ag%3AW-gAAeSwN%7ENrBvOk&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/880039569130?_skw=HyperX+OMEN+15-gb0150ng&hash=itemcce67226ea%3Ag%3AJrQAAeSw84NrJ8wv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8615,7 +8555,7 @@
         },
         {
           "name": "eBay",
-          "price": "14,59 €",
+          "price": "15,42 €",
           "link": "https://www.ebay.de/itm/940026124461?_skw=Intenso+USB-Kabel+A60C+Nylon+1m+schwarz&hash=itemdaddec58ad%3Ag%3A%7E2AAAeSwDY9q38pc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
@@ -8725,7 +8665,7 @@
         {
           "name": "eBay",
           "price": "1591,99 €",
-          "link": "https://www.ebay.de/itm/840046718846?_skw=HyperX+OMEN+15-gb0177ng&hash=itemc396afaf7e%3Ag%3AfwMAAeSwy9drBto5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/840046718846?_skw=HyperX+OMEN+15-gb0177ng&hash=itemc396afaf7e%3Ag%3Af1YAAeSw1w5rKQRQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8994,6 +8934,11 @@
           "name": "notebooksbilliger.de",
           "price": "7,99 €",
           "link": "https://www.awin1.com/pclick.php?p=44122792872&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "15,99 €",
+          "link": "https://www.ebay.de/itm/206644669304?_skw=Intenso+3er+Pack+USB+Adapter+A480C+USB-A+Buchse&hash=item301cfb6b78%3Ag%3ABl4AAeSw0lVrIdD1&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -9504,7 +9449,7 @@
         {
           "name": "eBay",
           "price": "1937,00 €",
-          "link": "https://www.ebay.de/itm/366839540275?_skw=HyperX+OMEN+15-gb0175ng&hash=item5569572a33%3Ag%3AtlAAAeSwGa5rJdR0&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/366839540275?_skw=HyperX+OMEN+15-gb0175ng&hash=item5569572a33%3Ag%3AqKIAAeSwg3ZrKxpM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -9870,25 +9815,6 @@
           "name": "eBay",
           "price": "82,15 €",
           "link": "https://www.ebay.de/itm/407343868923?_skw=Satechi+OntheGo+Foldable+Stand+Hub&hash=item5ed7962bfb%3Ag%3AqicAAeSw-UNrBZu7&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
-    "deepcool-ak500-zero-dark": {
-      "id": "deepcool-ak500-zero-dark",
-      "name": "DeepCool AK500 Zero Dark",
-      "brand": "DeepCool",
-      "kategorie": "cpu-kuehler",
-      "image": "https://media2.nbb-cdn.de/images/products/DeepCool-AK500-R-AK500-BKNNMT-G-1-01_b75f.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "52,21 €",
-          "link": "https://www.awin1.com/pclick.php?p=46934361077&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "58,33 €",
-          "link": "https://www.ebay.de/itm/168183364533?_skw=DeepCool+AK500+Zero+Dark&hash=item2728827bb5%3Ag%3AIswAAeSwsnZqedK5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -10481,14 +10407,14 @@
       "image": "https://media2.nbb-cdn.de/images/products/7806510_P2_b6c6.jpg?size=400",
       "shops": [
         {
-          "name": "eBay",
-          "price": "19,60 €",
-          "link": "https://www.ebay.de/itm/257901919990?_skw=Intenso+Power+Adapter+W65ACC+Gan&hash=item3c0c26fef6%3Ag%3Au%7EIAAeSw4KhrI-EN&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
-        {
           "name": "notebooksbilliger.de",
           "price": "23,99 €",
           "link": "https://www.awin1.com/pclick.php?p=42240227640&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "24,99 €",
+          "link": "https://www.ebay.de/itm/406201667251?_skw=Intenso+Power+Adapter+W65ACC+Gan&hash=item5e93818eb3%3Ag%3A6gQAAeSwfItowTSr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -10582,8 +10508,8 @@
         },
         {
           "name": "eBay",
-          "price": "75,90 €",
-          "link": "https://www.ebay.de/itm/287488913534?_skw=Jlab+Nightfall+Wireless&hash=item42efacb07e%3Ag%3A9KIAAeSwIedod3iv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "78,85 €",
+          "link": "https://www.ebay.de/itm/147722663179?_skw=Jlab+Nightfall+Wireless&hash=item2264f4f50b%3Ag%3AQQUAAeSw45hrGqsu&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11221,8 +11147,8 @@
         },
         {
           "name": "eBay",
-          "price": "136,92 €",
-          "link": "https://www.ebay.de/itm/178561301764?_skw=Jabra+Engage+50+II+Link&hash=item2993153d04%3Ag%3AC48AAeSwz5dqxP2i&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "133,11 €",
+          "link": "https://www.ebay.de/itm/137966980549?_skw=Jabra+Engage+50+II+Link&hash=item201f790dc5%3Ag%3AAqYAAOSwgvNoGGRw&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLBZmlWWpmkI0ba7JRlb2KBlOp97E36IGEOo5omaTII5poW9LmKGpufAb4uCedp%2BwBZ2AiGU%2BD34%2Fo8I9ca2YKFDsMZlPaFLqbI8aMezhgnvusok4Ap8SC0nlQwSFkopG8U%2FfGLIz%2FR9z2nJdX8tt0dCUF0pkTDziqEqp2kj8QSayOhy3SuLezfaWThDKfrpLLmwpmxWrfpvocb6GIRULw7CSt17hV%2Bt%2FlNFzgI%2FiYNFLtdRzW7p7v%2FZVNC%2BfnkMhmQ83CIxKi4s2AxOeojNOh%2BPycV09XuqRzMeeiehGTi67tPg9YsnnAkjaQ8OM%2BZgTM%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -12804,20 +12730,6 @@
         }
       ]
     },
-    "msi-prestige-16-ai-plus-c3mg-071": {
-      "id": "msi-prestige-16-ai-plus-c3mg-071",
-      "name": "MSI Prestige 16 AI+ C3MG-071",
-      "brand": "MSI",
-      "kategorie": "laptops",
-      "image": "https://media2.nbb-cdn.de/images/products/MSI-Prestige16-AI-C3MG-071-01_6862.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "1499,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=43690394474&a=3110253&m=11348"
-        }
-      ]
-    },
     "aosu-wirelesscam-lite-system-2-kameras": {
       "id": "aosu-wirelesscam-lite-system-2-kameras",
       "name": "aosu WirelessCam Lite System (2 Kameras)",
@@ -12903,8 +12815,8 @@
         },
         {
           "name": "eBay",
-          "price": "137,65 €",
-          "link": "https://www.ebay.de/itm/358863966827?_skw=Iiyama+XB2796HSC-B1&hash=item538df5926b%3Ag%3A7eMAAeSwzfhrIgCm&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "130,89 €",
+          "link": "https://www.ebay.de/itm/287080951959?_skw=Iiyama+XB2796HSC-B1&hash=item42d75bb097%3Ag%3AqgkAAeSwDdBpasPw&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -13281,6 +13193,25 @@
           "name": "eBay",
           "price": "49,74 €",
           "link": "https://www.ebay.de/itm/327493140263?_skw=Razer+Orochi+V2+White+Edition&hash=item4c401cbf27%3Ag%3A49QAAeSwDl5rI2Gd&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "asus-prime-h610m-a-csm": {
+      "id": "asus-prime-h610m-a-csm",
+      "name": "ASUS Prime H610M-A-CSM",
+      "brand": "ASUS",
+      "kategorie": "mainboards",
+      "image": "?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "63,78 €",
+          "link": "https://www.awin1.com/pclick.php?p=42480104998&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "77,00 €",
+          "link": "https://www.ebay.de/itm/307321835457?_skw=ASUS+Prime+H610M-A-CSM&hash=item478dcf0fc1%3Ag%3AehoAAeSwbIdrI9R8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -13725,6 +13656,20 @@
           "name": "notebooksbilliger.de",
           "price": "246,92 €",
           "link": "https://www.awin1.com/pclick.php?p=38698300877&a=3110253&m=11348"
+        }
+      ]
+    },
+    "deepcool-ag200": {
+      "id": "deepcool-ag200",
+      "name": "DeepCool AG200",
+      "brand": "DeepCool",
+      "kategorie": "cpu-kuehler",
+      "image": "https://media2.nbb-cdn.de/images/products/DeepCoolAG200-R-AG200-BKNNMN-G-01_4ec3.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "24,63 €",
+          "link": "https://www.awin1.com/pclick.php?p=46655736876&a=3110253&m=11348"
         }
       ]
     }
