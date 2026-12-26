@@ -610,14 +610,6 @@
       "preis": "30,99 €"
     },
     {
-      "vorher": "249,00 €",
-      "rabatt": 28,
-      "seit": "2026-12-18",
-      "id": "adobe-acrobat-pro",
-      "shop": "notebooksbilliger.de",
-      "preis": "179,00 €"
-    },
-    {
       "vorher": "73,65 €",
       "rabatt": 27,
       "seit": "2026-12-23",
@@ -3763,14 +3755,6 @@
       "preis": "1499,00 €"
     },
     {
-      "vorher": "88,77 €",
-      "rabatt": 6,
-      "seit": "2026-12-25",
-      "id": "thermaltake-th360-v2-ultra-argb",
-      "shop": "notebooksbilliger.de",
-      "preis": "83,19 €"
-    },
-    {
       "vorher": "3199,00 €",
       "rabatt": 6,
       "seit": "2026-12-16",
@@ -3834,6 +3818,22 @@
       "id": "asus-business-pa32qcv",
       "shop": "notebooksbilliger.de",
       "preis": "1199,00 €"
+    },
+    {
+      "vorher": "146,90 €",
+      "rabatt": 5,
+      "seit": "2026-12-26",
+      "id": "asus-business-va249qgs",
+      "shop": "notebooksbilliger.de",
+      "preis": "139,41 €"
+    },
+    {
+      "vorher": "518,90 €",
+      "rabatt": 5,
+      "seit": "2026-12-26",
+      "id": "asus-proart-pa147cdv-mobiler",
+      "shop": "notebooksbilliger.de",
+      "preis": "491,97 €"
     },
     {
       "vorher": "136,50 €",
@@ -3906,6 +3906,14 @@
       "id": "hp-poly-mission-825-stereo-headset-mit-usb-a-c",
       "shop": "notebooksbilliger.de",
       "preis": "99,99 €"
+    },
+    {
+      "vorher": "46,58 €",
+      "rabatt": 5,
+      "seit": "2026-12-21",
+      "id": "brennenstuhl-connect-premium-line-wifi-26-000a-ueberspannung",
+      "shop": "notebooksbilliger.de",
+      "preis": "44,03 €"
     },
     {
       "vorher": "41,99 €",
@@ -5569,25 +5577,6 @@
         }
       ]
     },
-    "adobe-acrobat-pro": {
-      "id": "adobe-acrobat-pro",
-      "name": "Adobe Acrobat Pro",
-      "brand": "Adobe",
-      "kategorie": "software",
-      "image": "https://media2.nbb-cdn.de/images/products/1128337/01_1200x1200_Adobe-AVG_TuneUp_Bundle_Q4_2026.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "179,00 €",
-          "link": "https://www.awin1.com/pclick.php?p=46187114249&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "299,00 €",
-          "link": "https://www.ebay.de/itm/176410116208?_skw=Adobe+Acrobat+Pro&hash=item2912dcc070%3Ag%3ATl4AAOSwisxmYEcy&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "thermaltake-pcie-4-0-x16-extender-90": {
       "id": "thermaltake-pcie-4-0-x16-extender-90",
       "name": "Thermaltake PCIe 4.0 x16 Extender 90°",
@@ -6474,7 +6463,7 @@
         {
           "name": "eBay",
           "price": "175,99 €",
-          "link": "https://www.ebay.de/itm/840043962042?_skw=ASUS+ROG+Azoth+RGB&hash=itemc396859eba%3Ag%3AWCQAAeSwcAdrKMsE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/840043962042?_skw=ASUS+ROG+Azoth+RGB&hash=itemc396859eba%3Ag%3ABGIAAeSw3MJrLfU7&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -7429,8 +7418,8 @@
         },
         {
           "name": "eBay",
-          "price": "178,51 €",
-          "link": "https://www.ebay.de/itm/307337681451?_skw=Logitech+MX+Mechanical+Wireless+Illuminated+Performance&hash=item478ec0da2b%3Ag%3AKFkAAeSwmytrI79D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "169,99 €",
+          "link": "https://www.ebay.de/itm/840044087894?_skw=Logitech+MX+Mechanical+Wireless+Illuminated+Performance&hash=itemc396878a56%3Ag%3AWUYAAeSw6jprK89q&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8306,7 +8295,7 @@
         {
           "name": "eBay",
           "price": "199,99 €",
-          "link": "https://www.ebay.de/itm/206644365082?_skw=ASUS+ROG+Azoth+White+RGB&hash=item301cf6c71a%3Ag%3ApRsAAeSwZLVrFg%7EJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/206644365082?_skw=ASUS+ROG+Azoth+White+RGB&hash=item301cf6c71a%3Ag%3AavgAAeSwkGhrLfS4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -8581,7 +8570,7 @@
         {
           "name": "eBay",
           "price": "99,99 €",
-          "link": "https://www.ebay.de/itm/206644404600?_skw=ASUS+ROG+Keris+II+Ace+Wireless+AimPoint+Black&hash=item301cf76178%3Ag%3AQ%7EgAAeSwIVxrKMrA&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/206644404600?_skw=ASUS+ROG+Keris+II+Ace+Wireless+AimPoint+Black&hash=item301cf76178%3Ag%3A8vcAAeSwp1prLbuf&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -9422,7 +9411,7 @@
         {
           "name": "eBay",
           "price": "91,15 €",
-          "link": "https://www.ebay.de/itm/860023678580?_skw=ASUS+Prime+H610M-K+ARGB&hash=itemc83d67e674%3Ag%3AFukAAOSwMlti2RMt&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLqfTw55sSSDHAahbO9IVVje6czh1qOgmhAedqAS3hX6kFlBlMbQ1bVESmH6Z1XkMwXn1yzsoGbcgy8pWtz%2FmlDNII9D6tHN352%2F2FyBjJAAn%2FqKjFAjFc4ZfyK91VSXnl7c5pKoG3os7J9S6VDtwpRJ6V1zFyTrEfSrFfJSyBx5z0Zv0%2F9tPHaTJWdljsYz963H%2FM7TWJUQVyOobL%2BEdwOdODyZi5hhAyxGcZSueWlVYbkGp5tqQUdB%2Fq6%2FECavv%2Bfu0Vz5a6gLIY1FSG4LeBVTe9wbOFduumvpQoKLToUSQ%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/860023678580?_skw=ASUS+Prime+H610M-K+ARGB&hash=itemc83d67e674%3Ag%3AFukAAOSwMlti2RMt&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLqfTw55sSSDHAahbO9IVVje6czh1qOgmhAedqAS3hX6kFlBlMbQ1bVESmH6Z1XkMwXn1yzsoGbcgy8pWtz%2FmlDNII9D6tHN352%2F2FyBjJAAn%2FqKjFAjFc4ZfyK91VSXnlF7gOK4giUQH1Rrto7I6nz%2Bw%2BBPfUSJ2pXOLCvCktFN70qzfPoQkm%2FkpLUybjUxKmaMNmPytvTpm3m1W8uY2DDyKCqhKRQEtPoQALS4GxRpfYq35Thcv%2F0Ef2sJ9GTA%2FqHgqEt6tk3cpMl5K4%2FzRawZ36ynMQkTK0%2BafaHQXwKHw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -9748,8 +9737,8 @@
         },
         {
           "name": "eBay",
-          "price": "744,93 €",
-          "link": "https://www.ebay.de/itm/327253691520?_skw=ASUS+ProArt+PA27UCGE&hash=item4c31d70c80%3Ag%3AT6IAAeSwiYNrI8QQ&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiK2Gj%2FJW8lZjzpMpGMOHfgViAJHyG5EjApC5g08o7dsQD%2Bs625X57oT328HxsFu%2F6IwHkRjdQE%2BbtNUhyCMPsB9GEjVc63%2B9j5nQAy8%2FuMa3rgO2qIcZIAoEQlPjW6eJAjycOgmarOIOXtmngeKeCGKNF%2FRS5mHURTPONj1oxewtBKq0PgBVWgWvVQ6JCdf%2FE4h52v%2BzIQmseqtKwnWLbVEw3XUHilNUUqJI%2FARSRikzU7XLNO2fpTAIiLmaw85rlAZZPylrgVVPCLt0mrFQ674tjqNmFZp20aBun3S5Xmhtg%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "681,82 €",
+          "link": "https://www.ebay.de/itm/336689537071?_skw=ASUS+ProArt+PA27UCGE&hash=item4e6442a02f%3Ag%3AdmAAAeSwn2JqV1yV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -11611,8 +11600,8 @@
         },
         {
           "name": "eBay",
-          "price": "520,99 €",
-          "link": "https://www.ebay.de/itm/327472277042?_skw=Gigabyte+GO27Q32&hash=item4c3ede6632%3Ag%3ASxYAAeSwRkVrIN0b&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "532,99 €",
+          "link": "https://www.ebay.de/itm/880151504861?_skw=Gigabyte+GO27Q32&hash=itemcced1e27dd%3Ag%3A%7E%7EAAAeSwka9rK915&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -12443,25 +12432,6 @@
         }
       ]
     },
-    "thermaltake-th360-v2-ultra-argb": {
-      "id": "thermaltake-th360-v2-ultra-argb",
-      "name": "Thermaltake TH360 V2 Ultra ARGB",
-      "brand": "Thermaltake",
-      "kategorie": "wasserkuehlung",
-      "image": "https://media2.nbb-cdn.de/images/products/CL-W384-PL12SW-A_03_eaad.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "83,19 €",
-          "link": "https://www.awin1.com/pclick.php?p=44329185690&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "105,27 €",
-          "link": "https://www.ebay.de/itm/900174505195?_skw=Thermaltake+TH360+V2+Ultra+ARGB&hash=itemd19694e4eb%3Ag%3AzEQAAeSww59rI1vU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "hp-hyperx-omen-16-ak1170ng": {
       "id": "hp-hyperx-omen-16-ak1170ng",
       "name": "HP HyperX OMEN 16-ak1170ng",
@@ -12604,6 +12574,39 @@
         }
       ]
     },
+    "asus-business-va249qgs": {
+      "id": "asus-business-va249qgs",
+      "name": "ASUS Business VA249QGS",
+      "brand": "ASUS",
+      "kategorie": "bildschirme",
+      "image": "https://media2.nbb-cdn.de/images/products/va249qg-282886608-90lm02w1-b01371-webp_1751910235_800x800_92a1.webp?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "139,41 €",
+          "link": "https://www.awin1.com/pclick.php?p=43621996487&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "153,49 €",
+          "link": "https://www.ebay.de/itm/388830686913?_skw=ASUS+Business+VA249QGS&hash=item5a881d6ec1%3Ag%3A-TIAAeSw5wZonEI8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "asus-proart-pa147cdv-mobiler": {
+      "id": "asus-proart-pa147cdv-mobiler",
+      "name": "ASUS ProArt PA147CDV Mobiler",
+      "brand": "ASUS",
+      "kategorie": "bildschirme",
+      "image": "https://media2.nbb-cdn.de/images/products/ASUS_PA147CDV_1_f7a6.png?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "491,97 €",
+          "link": "https://www.awin1.com/pclick.php?p=44193636949&a=3110253&m=11348"
+        }
+      ]
+    },
     "iiyama-xb2796hsc-b1": {
       "id": "iiyama-xb2796hsc-b1",
       "name": "Iiyama XB2796HSC-B1",
@@ -12722,8 +12725,8 @@
         },
         {
           "name": "eBay",
-          "price": "111,99 €",
-          "link": "https://www.ebay.de/itm/237206955661?_skw=ASUS+ProArt+PA401+Wood+TG+PWM&hash=item373aa2e68d%3Ag%3A67sAAeSwv6prByZ%7E&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKMh8WvobXFrztixHiAVZV%2FbqnWzhicZ3gmO6sxeqDlx61%2ByQwPin14NS3q5ZscIKUMn9K%2F12irz5Oq6LHFWxXGpyIe55%2FwEEqL0hPfXcJ%2Fj3ZVFnKsIaMwFXWQeQMzMoGhXczrrubxw94CDaXKswjPPIFqIdf82711zx0l2EOwnWyJnnEev5uBa2ji1NSiqd1tw1%2FAluAZzCLaBpKUPhEQgKtoM1EJfPKrQ27Unu9zvGRHR1eY8wqBMO9YlsaIA%2FEkvwtAky3NsIvO0rTA%2BS7xU0lLsnwsYm8dHtvcj1a6Nyy7aSZiiPS94lEnV4aHtm8%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "117,21 €",
+          "link": "https://www.ebay.de/itm/800236452276?_skw=ASUS+ProArt+PA401+Wood+TG+PWM&hash=itemba51cf39b4%3Ag%3AcVgAAeSwCJJq9KXb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -12762,6 +12765,20 @@
           "name": "eBay",
           "price": "116,99 €",
           "link": "https://www.ebay.de/itm/188622422240?_skw=HP+Poly+Mission+825+Stereo-Headset+mit+USB-A%2FC&hash=item2beac5c0e0%3Ag%3AOdoAAeSwNCRrKLwv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "brennenstuhl-connect-premium-line-wifi-26-000a-ueberspannung": {
+      "id": "brennenstuhl-connect-premium-line-wifi-26-000a-ueberspannung",
+      "name": "brennenstuhl®Connect Premium-Line WiFi 26.000A Überspannungs",
+      "brand": "brennenstuhl®Connect",
+      "kategorie": "heimautomatisierung",
+      "image": "https://media2.nbb-cdn.de/images/products/4007123691388_1951160611____product__________028767______xx.300dpi-3111f.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "44,03 €",
+          "link": "https://www.awin1.com/pclick.php?p=45044129388&a=3110253&m=11348"
         }
       ]
     },
@@ -13254,8 +13271,8 @@
       "shops": [
         {
           "name": "eBay",
-          "price": "107,69 €",
-          "link": "https://www.ebay.de/itm/257298391697?_skw=Logitech+Rally+Kit&hash=item3be82de291%3Ag%3AeE4AAeSw3xRpXr2Q&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "119,00 €",
+          "link": "https://www.ebay.de/itm/960280421181?_skw=Logitech+Rally+Kit&hash=itemdf952c633d%3Ag%3AyAgAAeSwZcFprYOX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         },
         {
           "name": "notebooksbilliger.de",
@@ -13516,8 +13533,8 @@
         },
         {
           "name": "eBay",
-          "price": "20,99 €",
-          "link": "https://www.ebay.de/itm/206642953695?_skw=Logitech+M190+Wireless+Mouse&hash=item301ce13ddf%3Ag%3AE3UAAeSwlVRrJMm6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "21,90 €",
+          "link": "https://www.ebay.de/itm/326416533717?_skw=Logitech+M190+Wireless+Mouse&hash=item4bfff108d5%3Ag%3AoYoAAOSw83lnk1x2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
