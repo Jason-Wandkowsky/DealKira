@@ -119,7 +119,7 @@
     "name": "Galaxy Tab S10 FE",
     "brand": "Samsung",
     "series": "S",
-    "image": "https://media2.nbb-cdn.de/images/products/48462795-85e4-4345-b6c0-9ea6d45598a4_cropped.jpg_2880_f7ab.avif?size=400",
+    "image": "",
     "shops": [
       {
         "name": "Amazon",
@@ -134,17 +134,8 @@
         "ebayItem": "v1|267880613195|0",
         "ebayTitel": "Samsung Galaxy Tab S10FE 128GB",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
-      },
-      {
-        "name": "notebooksbilliger.de",
-        "price": "619,00 €",
-        "link": "https://www.awin1.com/pclick.php?p=47204169574&a=3110253&m=11348",
-        "feed": "nbb",
-        "feedId": "47204169574",
-        "feedTitel": "Samsung Galaxy Tab S10 FE 5G Blue 10,9\" WQXGA+ Display / Octa-Cora / 12GB RAM / 256GB Speicher / Android / inkl. S-Pen"
       }
-    ],
-    "imageFeed": "nbb"
+    ]
   },
   {
     "id": "samsung-tab-s9-ultra",
@@ -230,7 +221,7 @@
       {
         "name": "eBay",
         "price": "148,51 €",
-        "link": "https://www.ebay.de/itm/206772456585?_skw=Samsung+Galaxy+Tab+A11&hash=item3024994c89%3Am%3AmOUr-L0e45vYGlfwVixEPkw&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI7U2H0VoN88HacGmDdn0bOlmVG6MjTskvpIcmX9e914Za%2FC6wG4nXVQqB%2BV7iJv%2BXQj0yYI1%2FF4RSjNL2kSViNfQWcRhPsUsIXnws4kYRisY8VN--pgHzPTF0yBAOEpkzvW8CxYw9jkYHdkoX01h8%2BJStQoGyjZwlZHzD1GmhDmdhKZU%2BNje5eUw%2FdB7JZJb7IlRqK2Jr4YvxzX%2Foq8ETZbvTRtQuyOTtB9yRYHO7%2FHHonwfQhrn2ChalGOGsL9JVM2L7Dl2WsvRSvUEYXS5p0m2ES376e2R%2BDcGpRQZH5ed4mvk2v1fZ2yK5YiBCTz94%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "link": "https://www.ebay.de/itm/206772456585?_skw=Samsung+Galaxy+Tab+A11&hash=item3024994c89%3Am%3AmOUr-L0e45vYGlfwVixEPkw&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiI7U2H0VoN88HacGmDdn0bOlmVG6MjTskvpIcmX9e914Za%2FC6wG4nXVQqB%2BV7iJv%2BXQj0yYI1%2FF4RSjNL2kSViNfQWcRhPsUsIXnws4kYRisY8VN--pgHzPTF0yBAOEpkyJIX98J3Ng5LViuUBaFMOCIV6mW1JKzvdShNNgtICw6MvQpbTau7cAIp6NxxtF4xuecNwixYZI0SyppQIHDBh4KKkU%2FyUEv3EROQGqsRuUTrYs7GkIUVPuWd5xjUVqs5ZmoIXwdEcV%2B35gvQYajfIE9H43hcCD7UQItfPIE1xM6XLgsCvIvKjFFjcvx5gJyaI%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|206772456585|0",
         "ebayTitel": "Samsung Galaxy Tab A11 WiFi Tablet 8,7 Zoll 64GB Silber Android MT8781",
@@ -285,7 +276,7 @@
       {
         "name": "eBay",
         "price": "125,19 €",
-        "link": "https://www.ebay.de/itm/267855086654?_skw=Samsung+Galaxy+Tab+A9&hash=item3e5d68443e%3Ag%3Ag1YAAeSwm6prBd5k&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJMChlSdDRRl9M9dZTtYADsquXqfYB6q2xYCcM9PTb9UvB%2BgP2OpaUukEaP7ukMl6HKF%2FyyOAZfLyrOwkCGMULZVQuoVTm20M%2BXLs%2BZ5dZL3BPAyEHf6TpAiLA%2BToLWOi6vTIQnDykLKeiDggZkWxE%2FvMBzyotauUHiT1NN134GrqFG4oGg%2FouuM6Crh%2BjGkS6C76toZXyTiOLSj1jhOaPZxZYQiR%2B90UkBqSDlpU4FxnEK3jWbxyW06uHooBi0EQai%2F0u%2FIsm0ncHVCewvj8v8E8i%2BUHeZ%2Bv3iArkefrGuiw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "link": "https://www.ebay.de/itm/267855086654?_skw=Samsung+Galaxy+Tab+A9&hash=item3e5d68443e%3Ag%3Ag1YAAeSwm6prBd5k&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiJMChlSdDRRl9M9dZTtYADsquXqfYB6q2xYCcM9PTb9UvB%2BgP2OpaUukEaP7ukMl6HKF%2FyyOAZfLyrOwkCGMULZVQuoVTm20M%2BXLs%2BZ5dZL3BPAyEHf6TpAiLA%2BToLWOi65sWu5LVtOCL9K%2F1X%2F7j480Haf%2BhHJsajs4KtndYrL4v%2BxH2MjC7H2eN7nuin6RI%2F0GcF6CBZ2mvTbdvA5EBolLKvrWreROlJ6%2BhI32lW0x8BuhOVBEzGcRmbWaipoUVW063%2BloZBDZu8u6rK1MYj%2FO%2F3%2Bqfl9akVMBm28TG1Pqw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|267855086654|0",
         "ebayTitel": "Samsung Galaxy Tab A9 LTE 64GB – 8,7 Zoll – SM-X115 – getestet",
@@ -353,11 +344,11 @@
       },
       {
         "name": "eBay",
-        "price": "479,00 €",
-        "link": "https://www.ebay.de/itm/366056874591?_skw=Apple+iPad+%2811.+Generation%29&hash=item553ab0a25f%3Ag%3AieAAAeSw-qlrL8lo&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "474,98 €",
+        "link": "https://www.ebay.de/itm/287824816730?_skw=Apple+iPad+%2811.+Generation%29&hash=item4303b22a5a%3Ag%3AFyUAAeSw6IFrNOiR&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKSPWrtpyN4yfiRW9gIfX3yGJ1U0sJ9uDraXAdO1JvGqnZSQjSnd0Bf8hg%2Bfs0F3ESBY5jLQwA8RsOf8uF5DPxbPLi%2BYlI3YUMtVy95HvwmKs4odKNvbQnTKGBWJtK9430FMUIjVxZhfbDlGQTFOUtSR5v%2BaI7Ur4a7co5HQOqaCh01qkZGjvPJ0SJYQPY7shWMDgoHUK1GBFEIrzRoOpdyyDebEICulFx436Fnf6tuOTr0eUnIOOqtHXmATOACtzUs1%2BhS7rXvoXpfzuAbw2Eyzg%2B32FEVglc6m3qvHu93BYo7oXWoW198wjcdQwclfw0%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|366056874591|0",
-        "ebayTitel": "Apple iPad 11. Generation (2025) – 128 GB – Wi‑Fi – Blau  – Neu & versiegelt",
+        "ebayItem": "v1|287824816730|0",
+        "ebayTitel": "Apple iPad 11 2025 128GB gelb Zoll Wi-Fi Tablet ",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
     ]
@@ -400,7 +391,7 @@
       {
         "name": "eBay",
         "price": "531,19 €",
-        "link": "https://www.ebay.de/itm/940178257077?_skw=Apple+iPad+mini+%287.+Generation%29&hash=itemdae6fdb4b5%3Ag%3AMcIAAeSwqqFq470j&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJbwe6V7P65%2Bkw1QT59mFMUsz2DsDjoEyEqUZsylQywWzujga8Gx9qUTZ3kw6obiqbnuDY8y4dV6ZZUPpCywwIIOoHeKL9gP0f2NsQLMUSFT%2FtEOJy6dtL64D9v3VaiJsShhpKAp1ndEJ3M18fMvrZ2RG%2Bf%2BHfHml7W4ySDGegZd3dxtPe1o1mJqkOnIM7dUbuZ9iuX8DN9txgyCUz6JkQmhSmu2mSOgwaiAcuo%2FEqo4M5VWLKyXurYDy1jAzMQXy2xLqT%2BHIXIT2LAexm1%2BZORpfMk14vq4mFvoMTldCav8fUwa7WDz9NO4tNmOxa6VC0%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "link": "https://www.ebay.de/itm/940178257077?_skw=Apple+iPad+mini+%287.+Generation%29&hash=itemdae6fdb4b5%3Ag%3AMcIAAeSwqqFq470j&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJbwe6V7P65%2Bkw1QT59mFMUsz2DsDjoEyEqUZsylQywWzujga8Gx9qUTZ3kw6obiqbnuDY8y4dV6ZZUPpCywwIIOoHeKL9gP0f2NsQLMUSFT%2FtEOJy6dtL64D9v3VaiJsSZPpaBxptx2JXLb5fUtV6wi273t2ysSexaJfVkss36F7u8HnDBD8Hh8PjtRNat17lZshWjk5H0ND%2FwqKyPSA9LG97tz8osvWAAKhr2z4hmNRZDF%2B8ogyLDj1GvPFl%2B0pL0rsjN%2FksyKKXsg0lB0e1LU%2BTwf6mh40Syr8qNTiEKpNEq3Q5zDYeATblGqEKUYA8%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|940178257077|0",
         "ebayTitel": "Apple iPad mini 8,3 Zoll 128 GB Wi‑Fi Tablet Silber 2024 Gen 7 Neu",
@@ -423,7 +414,7 @@
       {
         "name": "eBay",
         "price": "456,19 €",
-        "link": "https://www.ebay.de/itm/920282847818?_skw=Apple+iPad+Air+%285.+Generation%29&hash=itemd64521da4a%3Ag%3AemgAAeSwq2hrKpfK&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJ%2F1hNOyeDmbOSPqAJvpYhSXkC3r464dvzZ0AM6AFrv8MzYhzQHo%2BY7VoaoG5KI4govLe4qAiX6NkYuR22Bpaww8fCQZNxkYWjsD7hnShExjpkI%2FAMRn1DmEpRBjl7KpKaRFLkny656pseOcHXT5JyeGIHVJsPn8FRIrQEls3Wa2%2F1LAmxGSE0BnSI9pvip13ubK7pd5PWZtF6kWRaCWgbZjySgDmVpF6mNyB8MBsqWk5OjDHQg7klAwto8XmhdXurbGkonm4FoHxl4H8%2B6PscYvBY0q5O%2FaZcAoQpzo8afIq%2FjPboptNrEZTgv3tP3QSU%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "link": "https://www.ebay.de/itm/920282847818?_skw=Apple+iPad+Air+%285.+Generation%29&hash=itemd64521da4a%3Ag%3AemgAAeSwq2hrKpfK&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJ%2F1hNOyeDmbOSPqAJvpYhSXkC3r464dvzZ0AM6AFrv8MzYhzQHo%2BY7VoaoG5KI4govLe4qAiX6NkYuR22Bpaww8fCQZNxkYWjsD7hnShExjpkI%2FAMRn1DmEpRBjl7KpKYOwYgj54cNaV0o0CvXbgJvCdRjDCnl0e0MwszkeLIzwK3EWIiJzfnm6pikUsKEqMyjJ5LX79fXZg7rIxVaZH4kzXZJBMTf8QMJFz2gVya8Z4xECILGDqQ%2B4k%2BR1gY9wjMtsbnEqZtt0CgoZ%2BcG1SduoMYagNdyPjVWXpzTsBToShfBVN4eIRgSUumW0GDQTB4%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|920282847818|0",
         "ebayTitel": "Apple iPad Air 5. Gen. M1 64GB Blau – NEU (siehe Beschreibung) Austauschgerät",
@@ -445,7 +436,7 @@
       },
       {
         "name": "eBay",
-        "price": "463,96 €",
+        "price": "465,84 €",
         "link": "https://www.ebay.de/itm/177599115913?_skw=Apple+iPad+Air+11%22+%28M2%29&hash=item2959bb7289%3Ag%3AOyoAAeSw9QBpEkX2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|177599115913|0",
@@ -601,12 +592,12 @@
       },
       {
         "name": "eBay",
-        "price": "231,16 €",
-        "link": "https://www.ebay.de/itm/267873882169?_skw=Lenovo+Tab+M11&hash=item3e5e871039%3Ag%3Ac5QAAeSwo1tq7zb8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "price": "263,50 €",
+        "link": "https://www.ebay.de/itm/388301205709?_skw=Lenovo+Tab+M11&hash=item5a688e30cd%3Ag%3AyeEAAeSw8wdoBpO7&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|267873882169|0",
-        "ebayTitel": "Lenovo Tab M11 128GB Grau 11 Zoll 8GB RAM WIFI / inkl. Tab Pen TB330FU NEU",
-        "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
+        "ebayItem": "v1|388301205709|0",
+        "ebayTitel": "Lenovo Tab M11 mit Lenovo Digital Pen, Tablet, 128 GB, 11 Zoll, Luna Grey ",
+        "ebayKat": "171485:Tablets & eBook Readers,58058:Computers/Tablets & Networking"
       }
     ]
   },
@@ -625,10 +616,10 @@
       {
         "name": "eBay",
         "price": "259,00 €",
-        "link": "https://www.ebay.de/itm/880242462007?_skw=Lenovo+Tab+Plus&hash=itemccf28a0d37%3Ag%3AppMAAeSwEPFrM335&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "link": "https://www.ebay.de/itm/880242462007?_skw=Lenovo+Tab+Plus&hash=itemccf28a0d37%3Ag%3ATAUAAeSw8aBrNM8J&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
         "ebayItem": "v1|880242462007|0",
-        "ebayTitel": "Lenovo Tab Plus, 11,5 Zoll, 2K, IPS, 90 Hz, Luna Grey + Moto Buds #2739092",
+        "ebayTitel": "Lenovo Tab Plus, 11,5 Zoll, 2K, IPS, 90 Hz, Luna Grey + Moto Buds #1906936",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       },
       {
@@ -694,9 +685,9 @@
       {
         "name": "eBay",
         "price": "159,00 €",
-        "link": "https://www.ebay.de/itm/147735086254?_skw=Lenovo+Idea+Tab&hash=item2265b284ae%3Ag%3ANsQAAeSwKPtrJXcP&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
+        "link": "https://www.ebay.de/itm/227646422696?_skw=Lenovo+Idea+Tab&hash=item3500c8bea8%3Ag%3AjrIAAeSwm11rEseI&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
         "feed": "ebay",
-        "ebayItem": "v1|147735086254|0",
+        "ebayItem": "v1|227646422696|0",
         "ebayTitel": "Lenovo Idea Tab 11 Zoll Tablet Grau 128 GB (2.560 x 1.600 Pixel)",
         "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
       }
@@ -3285,39 +3276,5 @@
       }
     ],
     "ebayGesucht": "2026-12-26"
-  },
-  {
-    "id": "apple-ipad-pro-13-wi-fi-256gb-silber-m5",
-    "name": "Apple iPad Pro 13 Wi-Fi 256GB Silber M5",
-    "brand": "Apple",
-    "image": "https://media2.nbb-cdn.de/images/products/iPad_Pro_13_M4_WiFi_Space_Black_PDP_Image_Position_1a__DEDE_cc48.jpg?size=400",
-    "imageFeed": "nbb",
-    "importFeed": "nbb",
-    "shops": [
-      {
-        "name": "notebooksbilliger.de",
-        "price": "1399,00 €",
-        "link": "https://www.awin1.com/pclick.php?p=42831789537&a=3110253&m=11348",
-        "feed": "nbb",
-        "feedId": "42831789537",
-        "feedTitel": "Apple iPad Pro 13 Wi-Fi 256GB Silber M5"
-      },
-      {
-        "name": "Amazon",
-        "price": "",
-        "link": "https://www.amazon.de/s?k=Apple+iPad+Pro+13+Wi-Fi+256GB+Silber+M5&tag=amazonguy001-21",
-        "amazonSuche": true
-      },
-      {
-        "name": "eBay",
-        "price": "1549,97 €",
-        "link": "https://www.ebay.de/itm/237259970436?_skw=Apple+iPad+Pro+13+Wi-Fi+256GB+Silber+M5&hash=item373dcbd784%3Ag%3Ae2wAAeSwraZrJq4O&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049",
-        "feed": "ebay",
-        "ebayItem": "v1|237259970436|0",
-        "ebayTitel": "Apple iPad Pro 13 M5 256GB Wi-Fi Silber 12GB RAM MDYK4TY/A VERSIEGELT | 19% MwSt",
-        "ebayKat": "171485:Tablets & eBook-Reader,58058:Computer, Tablets & Netzwerk"
-      }
-    ],
-    "ebayGesucht": "2026-12-29"
   }
 ]
