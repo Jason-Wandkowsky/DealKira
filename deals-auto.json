@@ -378,6 +378,14 @@
       "preis": "446,00 €"
     },
     {
+      "vorher": "69,90 €",
+      "rabatt": 28,
+      "seit": "2026-12-31",
+      "id": "phanteks-xt-m3-rgb-weiss",
+      "shop": "notebooksbilliger.de",
+      "preis": "49,99 €"
+    },
+    {
       "vorher": "10,99 €",
       "rabatt": 27,
       "seit": "2026-12-29",
@@ -424,6 +432,14 @@
       "id": "lenovo-l27-4r",
       "shop": "notebooksbilliger.de",
       "preis": "109,00 €"
+    },
+    {
+      "vorher": "18,99 €",
+      "rabatt": 26,
+      "seit": "2027-01-01",
+      "id": "delock-kabelkanal-mit-deckel-selbstklebend-22-x-15",
+      "shop": "notebooksbilliger.de",
+      "preis": "13,99 €"
     },
     {
       "vorher": "89,90 €",
@@ -1039,14 +1055,6 @@
       "preis": "143,99 €"
     },
     {
-      "vorher": "168,57 €",
-      "rabatt": 15,
-      "seit": "2026-12-18",
-      "id": "fractal-design-summit-chalk-white-solid",
-      "shop": "notebooksbilliger.de",
-      "preis": "143,99 €"
-    },
-    {
       "vorher": "199,99 €",
       "rabatt": 15,
       "seit": "2026-12-25",
@@ -1393,14 +1401,6 @@
       "preis": "126,60 €"
     },
     {
-      "vorher": "1611,94 €",
-      "rabatt": 12,
-      "seit": "2026-12-24",
-      "id": "ugreen-nasync-dxp8800-ultra-8-bay-nas",
-      "shop": "notebooksbilliger.de",
-      "preis": "1423,99 €"
-    },
-    {
       "vorher": "16,99 €",
       "rabatt": 12,
       "seit": "2026-12-10",
@@ -1513,6 +1513,14 @@
       "id": "be-quiet-pure-base-501-lx-white",
       "shop": "notebooksbilliger.de",
       "preis": "84,90 €"
+    },
+    {
+      "vorher": "112,90 €",
+      "rabatt": 11,
+      "seit": "2027-01-01",
+      "id": "sharkoon-rebel-c70m-rgb",
+      "shop": "notebooksbilliger.de",
+      "preis": "100,26 €"
     },
     {
       "vorher": "32,97 €",
@@ -2314,14 +2322,6 @@
       "preis": "93,90 €"
     },
     {
-      "vorher": "4935,98 €",
-      "rabatt": 6,
-      "seit": "2026-12-11",
-      "id": "eizo-coloredge-cg3100x",
-      "shop": "notebooksbilliger.de",
-      "preis": "4636,99 €"
-    },
-    {
       "vorher": "217,89 €",
       "rabatt": 6,
       "seit": "2026-12-08",
@@ -2440,6 +2440,14 @@
       "id": "razer-viper-v4-pro",
       "shop": "notebooksbilliger.de",
       "preis": "139,90 €"
+    },
+    {
+      "vorher": "110,38 €",
+      "rabatt": 6,
+      "seit": "2027-01-01",
+      "id": "asus-prime-a620m-a-csm",
+      "shop": "notebooksbilliger.de",
+      "preis": "103,99 €"
     },
     {
       "vorher": "254,70 €",
@@ -2833,14 +2841,6 @@
       "id": "kaspersky-premium-total-security-10-geraete",
       "shop": "notebooksbilliger.de",
       "preis": "37,99 €"
-    },
-    {
-      "vorher": "159,49 €",
-      "rabatt": 5,
-      "seit": "2026-12-16",
-      "id": "intenso-mi500",
-      "shop": "notebooksbilliger.de",
-      "preis": "150,95 €"
     },
     {
       "vorher": "7,69 €",
@@ -3691,6 +3691,20 @@
         }
       ]
     },
+    "phanteks-xt-m3-rgb-weiss": {
+      "id": "phanteks-xt-m3-rgb-weiss",
+      "name": "Phanteks XT M3 RGB weiß",
+      "brand": "Phanteks",
+      "kategorie": "gehaeuse",
+      "image": "https://media2.nbb-cdn.de/images/products/GEPH-204_1a721aab9d93cc147c322deb76c83e23dc85a21b_9342.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "49,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=44723177352&a=3110253&m=11348"
+        }
+      ]
+    },
     "intenso-usb-kabel-a315c-nylon-1": {
       "id": "intenso-usb-kabel-a315c-nylon-1",
       "name": "Intenso USB-Kabel A315C Nylon 1",
@@ -3792,6 +3806,25 @@
           "name": "eBay",
           "price": "121,19 €",
           "link": "https://www.ebay.de/itm/128219573606?_skw=Lenovo+L27-4r&hash=item1dda7b6d66%3Ag%3AytUAAeSwMsBrMx%7Ev&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        }
+      ]
+    },
+    "delock-kabelkanal-mit-deckel-selbstklebend-22-x-15": {
+      "id": "delock-kabelkanal-mit-deckel-selbstklebend-22-x-15",
+      "name": "Delock Kabelkanal mit Deckel selbstklebend 22 x 15",
+      "brand": "Delock",
+      "kategorie": "kabel-management",
+      "image": "https://media2.nbb-cdn.de/images/products/6135d772784104.83987176_79bf.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "13,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=38032250904&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "25,99 €",
+          "link": "https://www.ebay.de/itm/940027604813?_skw=Delock+Kabelkanal+mit+Deckel+selbstklebend+22+x+15&hash=itemdade02ef4d%3Ag%3AGwYAAeSwa1Fq39A3&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -4211,8 +4244,8 @@
         },
         {
           "name": "eBay",
-          "price": "7,32 €",
-          "link": "https://www.ebay.de/itm/267776927453?_skw=Nedis+Telefonkabel&hash=item3e58bfa6dd%3Ag%3A63gAAeSwvr5qnDF0&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "9,59 €",
+          "link": "https://www.ebay.de/itm/158260966338?_skw=Nedis+Telefonkabel&hash=item24d916b3c2%3Ag%3AhuUAAeSw72hqnDGO&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -5139,25 +5172,6 @@
         }
       ]
     },
-    "fractal-design-summit-chalk-white-solid": {
-      "id": "fractal-design-summit-chalk-white-solid",
-      "name": "Fractal Design Summit Chalk White Solid",
-      "brand": "Fractal",
-      "kategorie": "gehaeuse",
-      "image": "https://media2.nbb-cdn.de/images/products/Summit_White_Oak_Solid_Left-Front.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "143,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=45930279005&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "208,77 €",
-          "link": "https://www.ebay.de/itm/960065820653?_skw=Fractal+Design+Summit+Chalk+White+Solid&hash=itemdf8861d7ed%3Ag%3AQnAAAeSwsw5qz05c&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "steelseries-arctis-nova-7p-wireless-gen-2-magenta": {
       "id": "steelseries-arctis-nova-7p-wireless-gen-2-magenta",
       "name": "Steelseries Arctis Nova 7P Wireless Gen 2 Magenta",
@@ -5244,7 +5258,7 @@
         {
           "name": "eBay",
           "price": "24,99 €",
-          "link": "https://www.ebay.de/itm/206714154176?_skw=Nedis+USB+2.0-Verl%C3%A4ngerungskabel+A-Stecker&hash=item30211facc0%3Ag%3ADKkAAeSwvTRq%7E6Em&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiJz%2FTekAA5A%2BDEJlKatiWY6o2ApXWh0FrSYi%2BzgtdJYgkWosQOnutZjfYVwhLsqQeeLl5cm3JB5rH5DyBhcfroZUWhVh4fQ3IjovyinqWERwLDRdrhIK%2B9ERV5UaouODAmV7fFn4T2K6p5PXhWhSacakdneuOkWEI7vL%2BtE%2Br%2Bs4XDR1q8zfjXCCtdDgUQ%2Bh7913ldpAxc8YFbX9m4vF5DcF1aXAULl58B2TUXUXDLwJGRB5omOj4FhF710lcron%2BYxO6BGMwNsbBkyvMHrZUU8zHTaGyliCuPRfj01aqM1UvV0Pd600E4p7jo1h3iDPr04YBVJyrAl5%2BSR3AYqcR7P&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/206714154176?_skw=Nedis+USB+2.0-Verl%C3%A4ngerungskabel+A-Stecker&hash=item30211facc0%3Ag%3ADKkAAeSwvTRq%7E6Em&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiJz%2FTekAA5A%2BDEJlKatiWY6o2ApXWh0FrSYi%2BzgtdJYgkWosQOnutZjfYVwhLsqQeeLl5cm3JB5rH5DyBhcfroZUWhVh4fQ3IjovyinqWERwLDRdrhIK%2B9ERV5UaouODAk2ivsU594IWNC1U6iW91P6Z%2FxHX7XzQ5bfid%2BC52RMufviZfVM9Av40Qv0W74IvH6HXn0g2Xqk9JuZi%2B027r2Y4zbFjxnVYT7rQGyTbrH3ZWP8nUAujKI%2F3dVJYqkGTjwrGgGS47BegQ7g%2FJB4FPeYlRjl00vyks1SsVZS6b0OYIGaKVWBvbytf8fuS%2BTb5cAHtPI4Pa8R7rUvjc7tqJlE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -5608,7 +5622,7 @@
         {
           "name": "eBay",
           "price": "294,14 €",
-          "link": "https://www.ebay.de/itm/198485814861?_skw=Netgear+WAX620+WiFi+6+Access+Point+%5BDual-Band&hash=item2e36ad2e4d%3Ag%3AJ4wAAeSw--xrLzd%7E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "link": "https://www.ebay.de/itm/198485814861?_skw=Netgear+WAX620+WiFi+6+Access+Point+%5BDual-Band&hash=item2e36ad2e4d%3Ag%3AWc8AAeSwhSxrMIZR&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -5900,20 +5914,6 @@
         }
       ]
     },
-    "ugreen-nasync-dxp8800-ultra-8-bay-nas": {
-      "id": "ugreen-nasync-dxp8800-ultra-8-bay-nas",
-      "name": "Ugreen NASync DXP8800 Ultra 8-Bay NAS",
-      "brand": "Ugreen",
-      "kategorie": "nas",
-      "image": "https://media2.nbb-cdn.de/images/products/1129079/04-DXP8800_Ultra-Front-1600_1600.jpg?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "1423,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=46687559541&a=3110253&m=11348"
-        }
-      ]
-    },
     "intenso-usb-kabel-c60c-nylon-4ermix-1x0": {
       "id": "intenso-usb-kabel-c60c-nylon-4ermix-1x0",
       "name": "Intenso USB-Kabel C60C Nylon 4erMix 1x0",
@@ -6027,8 +6027,8 @@
         },
         {
           "name": "eBay",
-          "price": "195,09 €",
-          "link": "https://www.ebay.de/itm/307316802823?_skw=Philips+273S1&hash=item478d824507%3Ag%3AXe4AAeSwLQRrI%7ELj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+          "price": "166,25 €",
+          "link": "https://www.ebay.de/itm/800596699061?_skw=Philips+273S1&hash=itemba674827b5%3Ag%3Amu0AAeSwPq1rN9s6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -6162,6 +6162,25 @@
           "name": "notebooksbilliger.de",
           "price": "84,90 €",
           "link": "https://www.awin1.com/pclick.php?p=40664715867&a=3110253&m=11348"
+        }
+      ]
+    },
+    "sharkoon-rebel-c70m-rgb": {
+      "id": "sharkoon-rebel-c70m-rgb",
+      "name": "Sharkoon Rebel C70M RGB",
+      "brand": "Sharkoon",
+      "kategorie": "gehaeuse",
+      "image": "https://media2.nbb-cdn.de/images/products/Rebel_C70M_RGB_01_8f89.jpg?size=400",
+      "shops": [
+        {
+          "name": "notebooksbilliger.de",
+          "price": "100,26 €",
+          "link": "https://www.awin1.com/pclick.php?p=43707131410&a=3110253&m=11348"
+        },
+        {
+          "name": "eBay",
+          "price": "127,89 €",
+          "link": "https://www.ebay.de/itm/266658093565?_skw=Sharkoon+Rebel+C70M+RGB&hash=item3e160f99fd%3Ag%3Ahr0AAOSw9D5lwWWb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
         }
       ]
     },
@@ -7886,25 +7905,6 @@
         }
       ]
     },
-    "eizo-coloredge-cg3100x": {
-      "id": "eizo-coloredge-cg3100x",
-      "name": "EIZO ColorEdge CG3100X",
-      "brand": "EIZO",
-      "kategorie": "bildschirme",
-      "image": "https://media2.nbb-cdn.de/images/products/EIZO-CG3100X-01_e5ba.png?size=400",
-      "shops": [
-        {
-          "name": "notebooksbilliger.de",
-          "price": "4636,99 €",
-          "link": "https://www.awin1.com/pclick.php?p=45997643992&a=3110253&m=11348"
-        },
-        {
-          "name": "eBay",
-          "price": "5020,99 €",
-          "link": "https://www.ebay.de/itm/206108445221?_skw=EIZO+ColorEdge+CG3100X&hash=item2ffd054a25%3Ag%3AGj0AAeSw%7EepppygN&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        }
-      ]
-    },
     "philips-243b9-office": {
       "id": "philips-243b9-office",
       "name": "Philips 243B9 Office",
@@ -8157,6 +8157,25 @@
           "name": "notebooksbilliger.de",
           "price": "139,90 €",
           "link": "https://www.awin1.com/pclick.php?p=44289055997&a=3110253&m=11348"
+        }
+      ]
+    },
+    "asus-prime-a620m-a-csm": {
+      "id": "asus-prime-a620m-a-csm",
+      "name": "ASUS Prime A620M-A-CSM",
+      "brand": "ASUS",
+      "kategorie": "mainboards",
+      "image": "https://media2.nbb-cdn.de/images/products/01_mATX-PRIME-A620M-A-CSM-with-box-AURA_22a6.png?size=400",
+      "shops": [
+        {
+          "name": "eBay",
+          "price": "89,69 €",
+          "link": "https://www.ebay.de/itm/267870554632?_skw=ASUS+Prime+A620M-A-CSM&hash=item3e5e544a08%3Ag%3AMZ0AAeSwkQ1rHRL-&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
+        },
+        {
+          "name": "notebooksbilliger.de",
+          "price": "103,99 €",
+          "link": "https://www.awin1.com/pclick.php?p=43484322670&a=3110253&m=11348"
         }
       ]
     },
@@ -8986,25 +9005,6 @@
         }
       ]
     },
-    "intenso-mi500": {
-      "id": "intenso-mi500",
-      "name": "Intenso MI500",
-      "brand": "Intenso",
-      "kategorie": "speicherplatten",
-      "image": "https://media2.nbb-cdn.de/images/products/Intenso-MI500-1TB-Front_ab64.jpg?size=400",
-      "shops": [
-        {
-          "name": "eBay",
-          "price": "109,40 €",
-          "link": "https://www.ebay.de/itm/267842217249?_skw=Intenso+MI500&hash=item3e5ca3e521%3Ag%3AhwgAAeSw8OFq2oeu&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339218072&customid=&toolid=10049"
-        },
-        {
-          "name": "notebooksbilliger.de",
-          "price": "150,95 €",
-          "link": "https://www.awin1.com/pclick.php?p=39621568650&a=3110253&m=11348"
-        }
-      ]
-    },
     "arctic-m2-pro-black": {
       "id": "arctic-m2-pro-black",
       "name": "Arctic M2 PRO Black",
@@ -9276,7 +9276,7 @@
       "shops": [
         {
           "name": "notebooksbilliger.de",
-          "price": "179,46 €",
+          "price": "179,43 €",
           "link": "https://www.awin1.com/pclick.php?p=44366160510&a=3110253&m=11348"
         },
         {
